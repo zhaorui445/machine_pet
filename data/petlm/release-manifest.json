@@ -1,19 +1,19 @@
 {
-  "date": "2026-11-20",
+  "date": "2026-11-23",
   "format": "machine_pet_public_data_export_v1",
-  "rows": 574,
+  "rows": 708,
   "screening_exclusions": 1,
   "fineweb2_rows": 0,
   "files": {
     "data/petlm/approved-prose/train.jsonl": {
-      "sha256": "4d6b2b343413189c06c001cbdcf5be6723bbe291c43ac0c89aa28cd6a912d3ba",
-      "size_bytes": 177832,
-      "rows": 121
+      "sha256": "4c6e53788d95aaa54eb6c40abf9ad7ca5c00d06cd811363a12ea35a6da6f401f",
+      "size_bytes": 284536,
+      "rows": 199
     },
     "data/petlm/approved-prose/validation.jsonl": {
-      "sha256": "48bab37169002968cfa6252815d685db6a1117e73c6210e7d68dd3759c4d3674",
-      "size_bytes": 107442,
-      "rows": 78
+      "sha256": "c3d1a8436588033d0628d8ef50701584021b852af90721419d8fa2535c07199e",
+      "size_bytes": 183219,
+      "rows": 134
     },
     "data/petlm/dialogue/direct-answer-development-reviewed-r1/development.jsonl": {
       "sha256": "507dc94af191fbdb8800a513ded38605840a2a25af8b0b7a391b293abdc1fe9c",
@@ -59,6 +59,62 @@
       "sha256": "1f5610f007843c1a9dee6b526c7ecbf2990627c7a26b497b9d25f224c3f9baad",
       "size_bytes": 8127,
       "rows": null
+    },
+    "data/petlm/approved-prose/LICENSE-D2L-APACHE-2.0": {
+      "rows": null,
+      "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
+      "size_bytes": 11357
     }
-  }
+  },
+  "latest_prose_update": {
+    "through_batch": "R45",
+    "added": {
+      "train": {
+        "rows": 78,
+        "tokens": 20369
+      },
+      "validation": {
+        "rows": 56,
+        "tokens": 7636
+      }
+    },
+    "by_batch": {
+      "R16": 16,
+      "R17": 13,
+      "R18": 12,
+      "R19": 7,
+      "R20": 2,
+      "R21": 5,
+      "R22": 9,
+      "R23": 4,
+      "R24": 3,
+      "R25": 5,
+      "R27": 4,
+      "R28": 6,
+      "R29": 3,
+      "R30": 3,
+      "R31": 2,
+      "R32": 4,
+      "R33": 1,
+      "R34": 3,
+      "R35": 4,
+      "R36": 3,
+      "R38": 2,
+      "R39": 3,
+      "R40": 3,
+      "R41": 4,
+      "R42": 4,
+      "R43": 5,
+      "R44": 1,
+      "R45": 3
+    },
+    "exclusions": {
+      "license_or_provenance": 2,
+      "duplicate_secondary": 0
+    },
+    "validation_visibility": "public_reference_not_blind",
+    "corpus_admitted": false,
+    "training_started": false
+  },
+  "hash_basis": "Git repository bytes (LF)"
 }

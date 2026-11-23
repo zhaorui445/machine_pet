@@ -1,0 +1,4 @@
+/data/petlm/approved-prose/* text eol=lf
+/data/petlm/dialogue/** text eol=lf
+/data/petlm/local-assets.json text eol=lf
+/data/petlm/release-manifest.json text eol=lf
