@@ -1,0 +1,126 @@
+{
+  "date": "2026-11-29",
+  "project": "小满对话模型",
+  "source": "E:/机器",
+  "public_supplement_code_files": 81,
+  "cd_content_audit": {
+    "duplicate_verified_at_E": {
+      "files": 10175,
+      "bytes": 326807239778
+    },
+    "supplement_required": {
+      "files": 89,
+      "bytes": 46332281048
+    },
+    "duplicate_verified_in_release": {
+      "files": 2,
+      "bytes": 38338
+    }
+  },
+  "small_private_supplement": {
+    "original_files": 72,
+    "unique_files": 56,
+    "source_bytes": 584805,
+    "archive_bytes": 223925
+  },
+  "historical_checkpoint_recovery": {
+    "repairs": [
+      {
+        "original_path": "data/petlm/models/chinese-v26r1-base-adapt-7500/latest.pt",
+        "action": "retained_distinct_older_checkpoint",
+        "old_sha256": "049bd075d2751b83a6960f2a03f6f1ef7c790f5ba9be4894999d41d1a3ae5488",
+        "retained_path": "_legacy/历史权重补全-20261129/data/petlm/models/chinese-v26r1-base-adapt-7500/latest.pt",
+        "retained_sha256": "ed7e84d939de8f8594fe560ae11243b35015168c2f0c6c27eac698d7fdd47bbd",
+        "retained_bytes": 2725402819,
+        "retained_mtime_ns": 1794388720319445300,
+        "independent_backup": "07_补充历史权重/01_chinese-v26r1-base-adapt-7500_latest.zip"
+      },
+      {
+        "original_path": "data/petlm/models/dialogue-v24-natural-approved-sft/latest.pt",
+        "action": "replaced_structurally_invalid_checkpoint",
+        "old_sha256": "99983d4dba3ec5946ccb4d8ec3065a01fef027df1c4534935ace71bfa2adc27d",
+        "retained_path": "data/petlm/models/dialogue-v24-natural-approved-sft/latest.pt",
+        "retained_sha256": "2c5f205d285d8a7b19a6b75ecffef7582d14d8ab38ede52cc0aa1978a94d89ea",
+        "retained_bytes": 2725406595,
+        "retained_mtime_ns": 1794025113001829400,
+        "independent_backup": "07_补充历史权重/02_dialogue-v24-natural-approved-sft_latest.zip"
+      },
+      {
+        "original_path": "data/petlm/models/dialogue-v25-natural-approved-sft/best.pt",
+        "action": "replaced_structurally_invalid_checkpoint",
+        "old_sha256": "aa3fb9763169952486277e39ee0c7196afc44e02ff504386c9413e90500d2b2c",
+        "retained_path": "data/petlm/models/dialogue-v25-natural-approved-sft/best.pt",
+        "retained_sha256": "a54f02bbb4109b9258c2509494ba5e4439f22f6c7da34c405c7ba5125052f274",
+        "retained_bytes": 2725380051,
+        "retained_mtime_ns": 1794025677102485000,
+        "independent_backup": "07_补充历史权重/03_dialogue-v25-natural-approved-sft_best.zip"
+      },
+      {
+        "original_path": "data/petlm/models/dialogue-v25-natural-approved-sft/latest.pt",
+        "action": "replaced_structurally_invalid_checkpoint",
+        "old_sha256": "88b3b2edb8dd8739c0701e37c10ecc50dbc2a323c6dd19bb029c6dde76db83a7",
+        "retained_path": "data/petlm/models/dialogue-v25-natural-approved-sft/latest.pt",
+        "retained_sha256": "29addf150f2568e7feef9b48aa3ca4f58fbcc94c6809b3e9f19c7432edc6ee14",
+        "retained_bytes": 2725406659,
+        "retained_mtime_ns": 1794025925594185500,
+        "independent_backup": "07_补充历史权重/04_dialogue-v25-natural-approved-sft_latest.zip"
+      },
+      {
+        "original_path": "data/petlm/models/dialogue-v26-balanced-sft/best.pt",
+        "action": "replaced_structurally_invalid_checkpoint",
+        "old_sha256": "772b8286f8350c9ee78c7a865001b89174b4a41c6e3e4fca5f6a7b27fdffe189",
+        "retained_path": "data/petlm/models/dialogue-v26-balanced-sft/best.pt",
+        "retained_sha256": "b9b368385bdc58802f109564ce4cb76c8118058978606063dd2000550a8e0e62",
+        "retained_bytes": 2725380051,
+        "retained_mtime_ns": 1794029099148403700,
+        "independent_backup": "07_补充历史权重/05_dialogue-v26-balanced-sft_best.zip"
+      },
+      {
+        "original_path": "data/petlm/models/dialogue-v26-balanced-sft/latest.pt",
+        "action": "replaced_structurally_invalid_checkpoint",
+        "old_sha256": "eef37e48e2cea67452540f3d6d6338094258458c240f4d68a99112eb3a14af01",
+        "retained_path": "data/petlm/models/dialogue-v26-balanced-sft/latest.pt",
+        "retained_sha256": "ec8504fc2bf3e0a41a1fb15f94675991d6ebf03080796fcd0a9a02cac5b26482",
+        "retained_bytes": 2725406659,
+        "retained_mtime_ns": 1794029137155089900,
+        "independent_backup": "07_补充历史权重/06_dialogue-v26-balanced-sft_latest.zip"
+      },
+      {
+        "original_path": "data/petlm/models/dialogue-v27-hardening-sft/best.pt",
+        "action": "replaced_structurally_invalid_checkpoint",
+        "old_sha256": "f663878c66afd3d95b8dfa6f0d72794058e637d6cd4dbd244a7cf891a73e65d6",
+        "retained_path": "data/petlm/models/dialogue-v27-hardening-sft/best.pt",
+        "retained_sha256": "4c65787a1b6721fb598bb8823e0d514f6e39bb8cb6d7f1a3dcc536c6f2c4daf0",
+        "retained_bytes": 2725380051,
+        "retained_mtime_ns": 1794040837678358700,
+        "independent_backup": "07_补充历史权重/07_dialogue-v27-hardening-sft_best.zip"
+      },
+      {
+        "original_path": "data/petlm/models/dialogue-v27-hardening-sft/latest.pt",
+        "action": "replaced_structurally_invalid_checkpoint",
+        "old_sha256": "e49267d5f26da3b82ecfc82b6d396195451cdb60d6faa996f0ba6efab0442cd9",
+        "retained_path": "data/petlm/models/dialogue-v27-hardening-sft/latest.pt",
+        "retained_sha256": "8e0e6ba6869a31f8acc2eff402d60fc29cab1e4ffc7bf94d51fd2cd03f171452",
+        "retained_bytes": 2725406595,
+        "retained_mtime_ns": 1794040840085637100,
+        "independent_backup": "07_补充历史权重/08_dialogue-v27-hardening-sft_latest.zip"
+      },
+      {
+        "original_path": "data/petlm/models/dialogue-v28-hardening-short-sft/best.pt",
+        "action": "replaced_structurally_invalid_checkpoint",
+        "old_sha256": "b9b5dd504cf13a04e46cac4e7ff5b12bc8eb9db7f1e0e027e2405aafbd0de770",
+        "retained_path": "data/petlm/models/dialogue-v28-hardening-short-sft/best.pt",
+        "retained_sha256": "91af1218620dcb29e35b12cb3c1cc2a96bac5d00852f9919ab0d1fb1a8d3c5c5",
+        "retained_bytes": 2725380051,
+        "retained_mtime_ns": 1794041090493215000,
+        "independent_backup": "07_补充历史权重/09_dialogue-v28-hardening-short-sft_best.zip"
+      }
+    ]
+  },
+  "historical_policy": "Retained locally and listed, per the selected current-version-first scope. Nine distinct historical checkpoints have separate local backup; eight invalid E-drive copies were repaired.",
+  "cleanup_status": "waiting_for_cloud_sync",
+  "backup_directories": {
+    "onedrive": "D:/Onedrive/小满对话模型/2026-11-29",
+    "independent_local": "D:/小满独立备份/小满对话模型/2026-11-29"
+  }
+}

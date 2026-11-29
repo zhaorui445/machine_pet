@@ -15,5 +15,9 @@
     "round_trip",
     "duplicate_reconstruction",
     "refuse_overwrite"
-  ]
+  ],
+  "original_model_source_hashes_checked": 4,
+  "NF4_cache_files_checked": 13,
+  "recovered_checkpoint_zip_crc_checks": 9,
+  "supplement_code_syntax_checks": 81
 }

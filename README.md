@@ -36,3 +36,5 @@
 [数据发布说明](DATA_RELEASE.md) · [最新审核数据](data/petlm/dialogue/xiaoman-r53-approved-public/manifest.json) · [历史开发起点](docs/历史开发起点.md)
 
 归档只保存版本与证据，不改变审核结论，不自动触发训练。冻结盲测、用户聊天数据库、账号配置及密钥未放入公开仓库。第三方模型与语料沿用各自原许可。
+
+[存储与查重记录](docs/存储与清理记录.md)
