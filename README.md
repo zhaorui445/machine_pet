@@ -21,7 +21,7 @@
 
 ## 启动
 
-1. 安装 Python 3.11，并创建项目 `.venv`；按 `requirements-gpu.txt`、`requirements-training.txt` 和 `requirements.txt` 配置原有环境。当前 Qwen 额外依赖随私人归档保存。
+1. 安装 Python 3.11，并创建项目 `.venv`；按 `requirements-gpu.txt`、`requirements-training.txt` 和 `requirements.txt` 配置原有环境。当前 Qwen 额外依赖随私人归档保存，完整版本记录见 `requirements-runtime-lock.txt`。
 2. 按 [归档与恢复说明](docs/归档与恢复.md) 恢复模型、数据与依赖到仓库根目录。仅克隆 GitHub 不能运行完整本地模型。
 3. Windows 下双击 `启动小满.cmd`，或执行：
 
