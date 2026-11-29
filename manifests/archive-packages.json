@@ -17,7 +17,9 @@
       "archive_contents_verified": true,
       "backup_verified": true,
       "onedrive_local_copy_verified": true,
-      "cloud_upload_verified": false
+      "cloud_upload_verified": true,
+      "cloud_verification_method": "OneDrive client reports uploaded and synchronized; Shell provider state 2. Local SHA-256 verified separately; no independent cloud download hash verification.",
+      "cloud_verified_at": "2026-11-29T15:27:30+08:00"
     },
     {
       "path": "02_训练数据/小满对话模型_2026-11-29_训练数据.zip",
@@ -26,7 +28,9 @@
       "archive_contents_verified": true,
       "backup_verified": true,
       "onedrive_local_copy_verified": true,
-      "cloud_upload_verified": false
+      "cloud_upload_verified": true,
+      "cloud_verification_method": "OneDrive client reports uploaded and synchronized; Shell provider state 2. Local SHA-256 verified separately; no independent cloud download hash verification.",
+      "cloud_verified_at": "2026-11-29T15:27:30+08:00"
     },
     {
       "path": "03_软件依赖/小满对话模型_2026-11-29_软件依赖.zip",
@@ -35,7 +39,9 @@
       "archive_contents_verified": true,
       "backup_verified": true,
       "onedrive_local_copy_verified": true,
-      "cloud_upload_verified": false
+      "cloud_upload_verified": true,
+      "cloud_verification_method": "OneDrive client reports uploaded and synchronized; Shell provider state 2. Local SHA-256 verified separately; no independent cloud download hash verification.",
+      "cloud_verified_at": "2026-11-29T15:27:30+08:00"
     }
   ],
   "full_manifest": "Private archive: 04_清单与校验/归档文件清单.json"

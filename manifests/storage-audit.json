@@ -118,9 +118,26 @@
     ]
   },
   "historical_policy": "Retained locally and listed, per the selected current-version-first scope. Nine distinct historical checkpoints have separate local backup; eight invalid E-drive copies were repaired.",
-  "cleanup_status": "waiting_for_cloud_sync",
+  "cleanup_status": "complete",
   "backup_directories": {
     "onedrive": "D:/Onedrive/小满对话模型/2026-11-29",
     "independent_local": "D:/小满独立备份/小满对话模型/2026-11-29"
+  },
+  "cleanup": {
+    "date": "2026-11-29",
+    "removed_audited_files": 10265,
+    "removed_unused_environments": 5,
+    "bytes_removed": 382961796078,
+    "source_project_preserved": "E:\\机器",
+    "retained_count": 1,
+    "failure_count": 0
+  },
+  "obsolete_archive_directories": {
+    "status": "retained_policy_block",
+    "directories": [
+      "C:/Users/Lenovo/OneDrive/小满项目归档",
+      "D:/Onedrive/小满项目归档"
+    ],
+    "reason": "Automatic safety policy rejected recursive removal. Each directory previously contained only one 1738-byte README and empty folders; main project cleanup completed separately."
   }
 }
