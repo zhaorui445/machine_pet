@@ -1,0 +1,19 @@
+{
+  "date": "2026-11-29",
+  "main_software_tests": {
+    "passed": 123,
+    "failed": 0
+  },
+  "current_candidate_tests": {
+    "passed": 123,
+    "failed": 0
+  },
+  "python_syntax_errors": 0,
+  "public_data_rows": 720,
+  "secret_or_forbidden_files": [],
+  "restore_checks": [
+    "round_trip",
+    "duplicate_reconstruction",
+    "refuse_overwrite"
+  ]
+}

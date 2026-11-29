@@ -6,6 +6,44 @@
 
 ## 启动
 
+### 小满儿童和成人试聊
+
+Windows 桌面上双击「小满」，程序会启动本地模型并打开独立聊天窗口。第一次进入需要选择儿童版或成人版。窗口顶部可以切换对话风格和离线或联网状态。两项设置都会保存在本机，初始搜索设置是离线。
+
+在 VS Code 打开 `E:\机器`，在第一个 PowerShell 终端启动经过复测的本地模型。首次校验和加载权重需要几分钟。
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 -m petlm.try_current_chat serve
+```
+
+在另一个终端启动聊天页面。
+
+```powershell
+.\.venv\Scripts\python.exe -X utf8 virtual_pet/app.py --port 8768 --data-dir data/petlm/previews/xiaoman-audience-r1 --qwen-receipt-preview --status-candidate --writing-candidate --source-candidate --grounded-writing --practical-followup --care-advice --care-revision --care-contract --causal-sentence --current-question --web-search
+```
+
+打开 <http://127.0.0.1:8768>，点击聊天区顶部的儿童版或成人版。两个模式共用本机对话模型，切换后按选择的风格生成下一条回复。
+
+切换到「联网」后，可以说「上网查：NASA 机智号第一次飞行是哪一天？」。在支持的领域，涉及公开记录、精确时间或模型明确表示不确定的问题也会触发查询。回答会给出来源，摘要无法确认时会说明资料不足。默认可查 NASA 航天资料和 GitHub 公开仓库，儿童版使用 NASA 资料。成人版和原有对话风格可通过 `XIAOMAN_BRAVE_API_KEY` 启用 Brave 通用网页搜索。离线时使用本地模型，浏览器语音识别关闭，有本机中文语音时仍可朗读。
+
+搜索只向所选服务发送当前提炼的公开关键词。聊天历史、记忆和提醒保存在本机。这里的联网功能用于查资料和显示来源，模型推理仍在本机完成。
+
+时钟与计时可离线使用。可以问「现在几点了」，说「倒计时1分30秒」「倒计时还剩多久」「取消倒计时」，或在右侧直接设置。右侧时钟下拉框可以切换本机、上海、东京、伦敦、纽约等时区，也可输入任意 IANA 时区名称；点击“查询时间”后显示所选时区的当前时间，页面时钟也会跟随选择更新。到点会在小满窗口提示，请保持窗口开启。
+
+联网后可以在右侧输入任意公开城市名称，选择现在、今天、明天、后天或未来三天，再点击“查询天气”；也可说「上海明天的天气」「北京未来三天天气」「深圳现在气温」。天气数据来自 Open-Meteo，查询仅发送城市名称和预报日期（服务端再用城市名定位坐标），不会发送聊天历史或本机记忆。离线模式下天气查询按钮会停用，并提示切换联网模式。
+
+### 本地 Qwen 集成预览
+
+在本机 Qwen 试聊服务（127.0.0.1:8766）已运行时，从本目录运行：
+
+```powershell
+& 'C:\Users\Lenovo\Documents\ChatGPT\机器\.venv\Scripts\python.exe' .\app.py --qwen-preview --port 8768 --data-dir data/qwen-integrated-preview
+```
+
+打开 <http://127.0.0.1:8768>。普通对话由本机 Qwen 底座处理。记忆和提醒由应用执行并返回实际结果；聊天支持「记住：……」「你记住了什么？」「5分钟后提醒我……」，修改和删除可在面板操作。试聊库与原有宠物数据库分开。模型服务断开时，面板操作仍可使用。
+
+### 原有模式
+
 在 VS Code 中打开 `virtual-pet.code-workspace`，在“运行和调试”选择“虚拟宠物：启动（本地 v6r5）”并按 F5。首次加载会校验冻结清单中的文件哈希，再加载基础模型和适配器；RTX 5060 等 CUDA 显卡可用于本地生成。
 
 也可在项目根目录运行：
@@ -49,3 +87,13 @@ v6r5 内部验收中，保护应用严格通过 320/320；纯模型严格通过 
 ```
 
 集成测试使用临时 SQLite 数据库和模拟本地生成器，不加载真实模型、不调用网络或收费接口。语音输入需要在目标浏览器中由用户授权后手动验证。
+# 应用生成回执的候选模式
+
+R18（2026-11-25）：修复页面报告/复述指令误判，并补充未知设备识别。应用65项、状态机16项测试通过，11项记忆与操作检查通过；新题仍有人数、最新状态和安全建议失败，整体未验收通过。报告：`data/petlm/experiments/xiaoman-r18-text-acceptance/score-report.md`。
+
+R17（2026-11-25）：补充记忆独立标记的授权/撤销/删除验证，边界与格式改进通过62项应用测试和16项状态机测试。新题复验仍有安全及状态复述失败，整体未过线；详细结果见 `data/petlm/experiments/xiaoman-r17-text-acceptance/score-report.md`。不自动切换试聊入口。
+
+2026-11-25：新增 `--qwen-receipt-preview`，在独立数据目录试验。成功回执由本地存储操作提交结果生成；未支持或未执行的自然语言操作返回 `not_executed`，模型不写入记忆。
+
+R16 复验未通过整体文字门槛。尚有状态复述误挡、无工具承诺及安全建议问题，保留原试聊入口。详细结果见项目 `data/petlm/experiments/xiaoman-r16-text-acceptance/score-report.md`。
+

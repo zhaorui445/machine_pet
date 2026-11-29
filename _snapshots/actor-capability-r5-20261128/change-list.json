@@ -1,0 +1,38 @@
+[
+  {
+    "path": "candidate\\virtual_pet\\app.py",
+    "change": "modified"
+  },
+  {
+    "path": "candidate\\virtual_pet\\dialogue_evidence.py",
+    "change": "modified"
+  },
+  {
+    "path": "candidate\\virtual_pet\\ingredient_plans.py",
+    "change": "new"
+  },
+  {
+    "path": "candidate\\virtual_pet\\operation_intent.py",
+    "change": "new"
+  },
+  {
+    "path": "candidate\\virtual_pet\\qwen_preview.py",
+    "change": "modified"
+  },
+  {
+    "path": "candidate\\virtual_pet\\receipt_boundary.py",
+    "change": "modified"
+  },
+  {
+    "path": "candidate\\virtual_pet\\recommendation_contract.py",
+    "change": "modified"
+  },
+  {
+    "path": "candidate\\virtual_pet\\recommendation_guard.py",
+    "change": "modified"
+  },
+  {
+    "path": "candidate\\virtual_pet\\request_contract.py",
+    "change": "modified"
+  }
+]

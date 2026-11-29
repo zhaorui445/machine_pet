@@ -1,0 +1,17 @@
+{
+  "project": "小满对话模型",
+  "date": "2026-11-29",
+  "serving_base": {
+    "repo": "Qwen/Qwen3-4B-Instruct-2507",
+    "revision": "cdbee75f17c01a7cc42f958dc650907174af0554",
+    "path": "data/petlm/experiments/xiaoman-qwen-last-answer-r1/base"
+  },
+  "serving_cache": "data/petlm/runtime/inference-cache/qwen3-4b-nf4-v1",
+  "latest_training_artifact": {
+    "path": "data/petlm/experiments/xiaoman-r53-first-block",
+    "status": "archive_only_failed_release_gate",
+    "used_by_default": false
+  },
+  "desktop_entry": "virtual_pet/desktop.pyw --candidate",
+  "candidate_software": "_snapshots/actor-capability-r5-20261128/candidate/virtual_pet"
+}

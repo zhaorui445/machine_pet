@@ -19,6 +19,7 @@ opencc-python-reimplemented==0.1.7
 packaging==26.3
 pillow==13.0.0
 protobuf==7.36.2
+pyarrow==26.0.1
 python-dotenv==1.2.4
 sentencepiece==0.2.2
 sympy==1.14.0

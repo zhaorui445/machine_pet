@@ -10,8 +10,6 @@ class PrepareV6R2DevelopmentOnlyTests(unittest.TestCase):
         root=Path(__file__).parents[1]
         reviewed=root/'data'/'petlm'/'dialogue'/'human-review-v6r2-final'
         tokenizer=root/'data'/'petlm'/'tokens-chinese-v17-stage7-24k'/'tokenizer.model'
-        if not (reviewed/'manifest.json').is_file() or not tokenizer.is_file():
-            self.skipTest('Requires the local reviewed corpus and tokenizer')
         with tempfile.TemporaryDirectory() as directory:
             report=build(reviewed,tokenizer,Path(directory)/'prepared')
             self.assertIn('Internal-test and frozen files were not read',report['isolation'])

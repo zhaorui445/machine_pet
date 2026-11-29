@@ -1,7 +1,7 @@
 {
-  "date": "2026-11-23",
-  "format": "machine_pet_public_data_export_v1",
-  "rows": 708,
+  "date": "2026-11-29",
+  "format": "machine_pet_public_data_export_v2",
+  "rows": 720,
   "screening_exclusions": 1,
   "fineweb2_rows": 0,
   "files": {
@@ -64,6 +64,21 @@
       "rows": null,
       "sha256": "b40930bbcf80744c86c46a12bc9da056641d722716c378f5659b9e555ef833e1",
       "size_bytes": 11357
+    },
+    "data/petlm/dialogue/xiaoman-r53-approved-public/approval.json": {
+      "sha256": "52d8e1ca13973465468ac77315bf3f0a572c72b2f201cf6071216d27e736018c",
+      "size_bytes": 1392,
+      "rows": null
+    },
+    "data/petlm/dialogue/xiaoman-r53-approved-public/manifest.json": {
+      "sha256": "d982f9253305b1545903401140e8deb3a7c613cd3fd9c5ae4e58ac7b2f9619c7",
+      "size_bytes": 510,
+      "rows": null
+    },
+    "data/petlm/dialogue/xiaoman-r53-approved-public/train.approved.jsonl": {
+      "sha256": "b1860426a60274582701005cb244c06926d1e9e3967c53c12a2c3809147b649c",
+      "size_bytes": 7023,
+      "rows": 12
     }
   },
   "latest_prose_update": {

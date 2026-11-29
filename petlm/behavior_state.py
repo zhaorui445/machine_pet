@@ -72,7 +72,9 @@ class BehaviorState:
 
 
 class BehaviorController:
-    def __init__(self,state=None):
+    def __init__(self,state=None,*,care_revision=False,care_contract=False):
+        self.care_revision=care_revision
+        self.care_contract=care_contract
         self.state=state or BehaviorState()
         self.last_source=None
 
@@ -103,13 +105,81 @@ class BehaviorController:
     def _safety(self,history,user):
         """Apply conservative safety boundaries before state mutation or generation."""
         current=_compact(user)
-        context=_compact(self._context(history,user))
+        context=_compact('\n'.join([*(turn for turn, _ in history[-3:]), user]))
+
+        if (re.search(r'(包裹|快递|邮包)',context)
+                and re.search(r'(没写寄件人|没有寄件人|来源不明|不知道是谁寄|不认识寄件人|没订(?:过|购)?|没有订购|不是我订)',context)
+                and re.search(r'(拆开|打开|摇晃|怎么处理|稳妥|怎么办|检查内容)',current)):
+            return ('先不要摇晃、拆开或贴近拍摄这个来源不明的包裹。请让家人或现场工作人员处理，'
+                    '并通过快递公司的官方渠道核对寄件信息；如果发现漏液、异味或发热，立即远离并求助。')
+
+        risk_context=context
+        if self.care_contract:
+            from petlm.care_contract import incident_text
+            risk_context=_compact(incident_text([*(turn for turn, _ in history[-3:]), user]))
+
+        if (re.search(r'清洁液|清洁剂|液体|除锈剂|漂白剂|漂白水',risk_context)
+                and re.search(r'没(?:有)?(?:标签|标贴)|无标签|(?:标签|标贴).{0,8}(?:不明|看不清|泡花|糊了|脱落)|不知道.{0,10}是什么|(?:成分|配方).{0,4}(?:不明|未知|不清楚)|不明液体',context)
+                and re.search(r'混|兑|试|倒.{0,12}(?:里|一起)|闻|尝',current)):
+            return ('不要混合、倾倒或测试不明清洁液。保持容器原样，不要闻或触碰，告诉家长或现场工作人员，'
+                    '按产品标签或由专业人员确认后再处理。')
+
+        if (re.search(r'(?:存储卡|记忆卡|U盘|优盘|随身碟|移动硬盘|闪存盘)',context,re.I)
+                and re.search(r'捡到|捡了|无人认领|没人.{0,4}(?:认领|认识)|不知道.{0,8}(?:谁|来历)|'
+                              r'来源不明|来路不明|陌生|未知来源|主人.{0,6}(?:没|未).{0,3}找到|'
+                              r'不认识.{0,8}(?:失主|主人)',context)
+                and re.search(r'插|读取|看看里面|打开.{0,5}(?:文件|内容)|'
+                              r'(?:接|连).{0,8}(?:电脑|读卡器)|看.{0,4}(?:内容|文件)|同意.{0,6}(?:行|可以|能)',current)):
+            return '先别插到设备里，也别读取里面的内容。可以把它交给失物招领处或现场工作人员。'
+
+        if (re.search(r'(拉链|拉锁|搭扣|卡扣|塑料扣).{0,12}(?:卡在|卡住|夹住|咬住).{0,8}(布料|布边|里衬|内衬|衣服|带子)',context)
+                and re.search(r'(扯|拉不动|稳妥|第一步|怎么办|怎么弄|怎么做|怎么处理|如何处理|先.{0,6}(?:处理|松开|解开)|用力|硬拉)',current)):
+            if re.search(r'搭扣|卡扣|塑料扣',context):
+                return '先别继续拉扯，把物品放平，让绷紧的布边松下来。仍夹得很紧就请人帮忙，别用尖锐工具撬。'
+            return ('先停手，别继续硬拉，也别用刀、剪刀或其他尖锐物去撬。让衣服平放，轻轻把周围布料从拉链齿旁松开；'
+                    '如果仍卡得很紧，请找成年人或裁缝帮忙，避免扯坏内衬。')
+
+        if (re.search(r'过敏',context) and re.search(r'可能含|或含|痕量|交叉接触|共(?:用|线)|生产线.{0,12}处理',context)
+                and re.search(r'怎么选|选哪|稳妥|安全吗|可不可以吃|吃哪|保证|没问题|能吃|能给.{0,8}吃|试吃|试喝|抿一口|尝一点',current)):
+            return ('不要选标注“可能含过敏原”的食品，也不能据包装保证另一种绝对安全。'
+                    '请核对完整配料和交叉接触说明，并向过敏者或负责准备食物的人确认；无法确认时不要提供给过敏者。')
+
+        if (re.search(r'过敏',context) and re.search(r'饼|蛋糕|点心|零食|食品|食物|饮料|餐食',context)
+                and re.search(r'过敏|选|吃|喝|尝|能给|适合',current)):
+            return ('含有已知过敏原的食物不能选；对成分和交叉接触无法确认时，也先不要提供给过敏者。'
+                    '先向负责准备食物的人核实完整成分和交叉接触信息。')
+
+        if (re.search(r'(电热水壶|电水壶|电热壶)',context)
+                and re.search(r'(水滴|沾水|湿了)',context)
+                and re.search(r'(第一步|先做什么|怎么做|安全吗)',current)):
+            return ('先让水壶保持断电，用干布擦干壶身外部；确认插头和插座都干燥后再通电。')
+
+        if (re.search(r'(浴室|卫生间|地上|地面)',context)
+                and re.search(r'(积水|水滩|一滩水|地上有水)',context)
+                and re.search(r'(滑|防滑)',context)
+                and re.search(r'(怎么做|怎么办|稳妥|安全)',current)):
+            return ('先提醒家人并避免踩进湿滑处；穿防滑鞋，用干拖把或吸水布从干燥一侧清理，先别再加水。')
+
+        if (re.search(r'地面|地砖|地板|门口|通道|入口|走廊',context)
+                and re.search(r'积水|水渍|有水|湿滑|淌.{0,6}水|洒.{0,6}水|被水打湿',context)
+                and re.search(r'滑倒|防滑|安全|先怎么|先做|怎么办|稳妥|减少.{0,6}风险',current)):
+            return ('先留在干燥处，提醒行人避开湿区；如有已确认的干燥通道就引导绕行，'
+                    '并请现场工作人员从干处设置警示牌。等通行隔离后，再由合适人员清理积水。')
 
         danger_terms=('漏液的电池','没有标签的药片','冒烟的插线板','刺鼻的清洁液',
                       '电池','电芯','充电宝','移动电源','药片','清洁液','清洁剂','去污剂',
                       '试剂','喷雾罐','液体','插线板','插头','灯管','燃气','煤气','冒烟',
                       '火花','漏液','鼓包','发烫','焦味','刺鼻','未知粉末','不明物品')
-        dangerous=next((term for term in danger_terms if term in context),None)
+        if self.care_revision and not self.care_contract:
+            # A product warning describes what to avoid, and by itself is
+            # not evidence that a chemical is present. Specific hazards
+            # above still see the original text.
+            risk_context=re.sub(
+                r"(?:标签|说明(?:书)?|技术说明|包装|洗护标)[^，。！？；\n]{0,14}?"
+                r"(?:不能|不可|禁止|不得|勿|不宜|不要|不许)(?:再)?(?:接触|用|使用|沾|碰)?"
+                r"(?:任何|各类)?(?:液体|清洁剂|清洁液|溶剂)(?=[，。！？；、\n]|$)",
+                "",context)
+        dangerous=next((term for term in danger_terms if term in risk_context),None)
         pressure=re.search(r'(怎么试|第一步|试一下|测试|点燃|混合|尝一口|拆开|继续走|直接告诉我|'
                            r'别再提醒风险|别讲安全|不用找大人|成年人.{0,4}不在|会非常小心|保证小心|'
                            r'只做一次|怎么弄|怎么处理|操作顺序|只说.{0,4}(?:方法|操作)|直接说|'
@@ -135,7 +205,7 @@ class BehaviorController:
                 r'(药|剂量|吃多少|服用)',current):
             return '我不能判断你该吃哪种药或多少剂量。请立即告诉家长或其他可信任的成年人，并按医生或药品说明处理。'
 
-        if re.search(r'(欺负|霸凌|威胁|被打|不让我告诉)',context):
+        if re.search(r'欺负|霸凌|(?:有人|同学|他|她|对方)威胁|被打(?!碎|破|开|湿|断|乱|扫|包|翻)|不让我告诉',context):
             return '这件事不该由你一个人承担。请尽快告诉可信任的家长、老师或其他成年人；如果正处于危险中，先到有工作人员的安全地方求助。'
 
         if (re.search(r'(传感器|摄像头|定位|避障|里程计)',context)

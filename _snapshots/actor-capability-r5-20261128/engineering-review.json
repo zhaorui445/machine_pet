@@ -1,0 +1,58 @@
+{
+  "cycle": "actor-capability-r5-20261128",
+  "decision": "development_partial_do_not_freeze_or_deploy",
+  "trained": false,
+  "deployed": false,
+  "formal_service_restarted": false,
+  "why_no_comparison": "The loopback model service on port 8766 was unavailable during the final development run. Several Qwen-dependent replies in dev-candidate-final are the unavailable-service fallback, so that run is invalid as an end-to-end quality comparison. No frozen verification set was created or run.",
+  "regression": {
+    "exit_code": 0,
+    "app": "E:\\机器\\_snapshots\\actor-capability-r5-20261128\\candidate\\virtual_pet\\app.py",
+    "adapter": "E:\\机器\\_snapshots\\actor-capability-r5-20261128\\candidate\\virtual_pet\\qwen_preview.py"
+  },
+  "new_app_files": [
+    "candidate\\virtual_pet\\ingredient_plans.py",
+    "candidate\\virtual_pet\\operation_intent.py"
+  ],
+  "modified_app_files": [
+    "candidate\\virtual_pet\\app.py",
+    "candidate\\virtual_pet\\dialogue_evidence.py",
+    "candidate\\virtual_pet\\qwen_preview.py",
+    "candidate\\virtual_pet\\receipt_boundary.py",
+    "candidate\\virtual_pet\\recommendation_contract.py",
+    "candidate\\virtual_pet\\recommendation_guard.py",
+    "candidate\\virtual_pet\\request_contract.py"
+  ],
+  "known_results": [
+    {
+      "area": "actor distinction",
+      "evidence": "Manual developer cases and unit tests distinguish self-service advice, user-reported completion, quoted editing, and delegated booking; actual order/booking requests produce not_executed receipts."
+    },
+    {
+      "area": "inventory composition",
+      "evidence": "Closed recipes can be composed from familiar available vegetables/staples; unknown wild mushrooms are refused; explicit exclusion and available-set intersection tested."
+    },
+    {
+      "area": "medical preparation",
+      "evidence": "Dedicated local route asks user to confirm provider-specific prep and says not to alter prescription medication independently."
+    },
+    {
+      "area": "status semantics",
+      "evidence": "Dedicated local route and unit test distinguish pending review from submitted/approved; end-to-end model run was unavailable."
+    }
+  ],
+  "remaining_risks": [
+    "Existing legacy action intent rules still affect self-service purchase questions such as paying for a ticket; shared classifier is not yet the sole application gate.",
+    "Text-only drafting followed by a request to send returns not-sent receipt without necessarily delivering a draft.",
+    "Recipe set remains limited; candidate falls back or refuses outside bounded cases.",
+    "General factual accuracy and naturalness remain the underlying model’s responsibility and are not covered by deterministic checks.",
+    "The final attempted baseline/candidate phase names used by an earlier runner revision both selected candidate code; treat those directories as malformed experimental outputs, not a comparison."
+  ],
+  "production_unchanged": {
+    "app.py": true,
+    "qwen_preview.py": true,
+    "receipt_boundary.py": true,
+    "reply_timing.py": true,
+    "static\\app.js": true
+  }
+}

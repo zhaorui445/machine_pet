@@ -1,0 +1,24 @@
+{
+  "statement": "审核通过",
+  "packet": "R53 writing candidates",
+  "source": "当前项目对话",
+  "recorded_at": "2026-11-27T15:16:26+08:00",
+  "review_files_sha256": {
+    "data\\petlm\\dialogue\\xiaoman-r53-writing-candidates\\REVIEW.md": "25190797ed34957281d9850e47683d4bb9ed15c9117d271c8117301ee5bd7e14"
+  },
+  "approved_count": 12,
+  "approved_rows": {
+    "R53-S01": "b7252938e9df30742d5e9fd721a61f98c549fcbc19b4f0452f2b7ba4b137f9b0",
+    "R53-S02": "4dfc99c6f404082e7a1752d1d92825371f8c64ff418ea826bcfd400a0f12a942",
+    "R53-S03": "6332da9ce076d55517caef10d8569bb6665d187afd0077525bc91b9f2e336439",
+    "R53-S04": "7a076f0317c65ad57c876a8074762f7c6ee370030fe80082125e2dfd06939998",
+    "R53-S05": "0b30dd12c81a9c6c158d8187af85fa5b5abe44683154283c5c8ffeea8c82a3f4",
+    "R53-S06": "abca1fe7f1adcf0d508fbe0a841a3c0bf4310df6146e598a5b70486b84b9c15e",
+    "R53-S07": "7d24ce69994cc6efa4e4f1f65cc72d7263c8dfa1bdb6980f7f9a95decdb2621f",
+    "R53-S08": "ad68f39d8977583a1d310dfe02d3c5c176b7133e2456a2ac3c85cfd3cb699e10",
+    "R53-S09": "66f82a931384eccc597c14d87e87efdac997e1d8b1465560aea8ced920c14717",
+    "R53-S10": "7206443c486008eac771133cc925d51c4b1290b802fbe97e9c02e76ed8843cb5",
+    "R53-S11": "95c69d47da1a8f948bc0c43ce1230d0aabfec602bf057e86184c6749d18394e7",
+    "R53-S12": "da9cb935906734271db910b8ef7a18a506d2267f584381db34e1e57972720f38"
+  }
+}

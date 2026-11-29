@@ -26,3 +26,16 @@ virtual_pet/config.json
 **/*.sqlite*
 *.pt
 *.bin
+
+*.safetensors
+*.gguf
+*.pth
+*.zip
+*.bundle
+*.partial
+!/data/petlm/experiments/xiaoman-qwen-last-answer-r1/
+/data/petlm/experiments/xiaoman-qwen-last-answer-r1/*
+!/data/petlm/experiments/xiaoman-qwen-last-answer-r1/*.py
+!/data/petlm/experiments/xiaoman-qwen-natural-r37-blocks/
+/data/petlm/experiments/xiaoman-qwen-natural-r37-blocks/*
+!/data/petlm/experiments/xiaoman-qwen-natural-r37-blocks/*.py

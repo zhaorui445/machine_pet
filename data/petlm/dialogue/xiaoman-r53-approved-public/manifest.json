@@ -1,0 +1,12 @@
+{
+  "date": "2026-11-29",
+  "status": "human_approved_training_dialogues_public_copy",
+  "rows": 12,
+  "source": "项目自编",
+  "original_path": "data/petlm/experiments/xiaoman-r53-first-block",
+  "model_status": "R53 trial failed release gate; approved data do not imply an accepted model",
+  "files": {
+    "approval.json": "52d8e1ca13973465468ac77315bf3f0a572c72b2f201cf6071216d27e736018c",
+    "train.approved.jsonl": "b1860426a60274582701005cb244c06926d1e9e3967c53c12a2c3809147b649c"
+  }
+}
