@@ -56,8 +56,8 @@
       "rows": 30
     },
     "data/petlm/local-assets.json": {
-      "sha256": "1f5610f007843c1a9dee6b526c7ecbf2990627c7a26b497b9d25f224c3f9baad",
-      "size_bytes": 8127,
+      "sha256": "85e35388fa4bca242ed5a3ae6d580c9a049d0055604a72d848caa0526ce45282",
+      "size_bytes": 11218,
       "rows": null
     },
     "data/petlm/approved-prose/LICENSE-D2L-APACHE-2.0": {

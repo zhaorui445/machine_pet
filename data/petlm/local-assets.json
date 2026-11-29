@@ -1,344 +1,469 @@
 {
-  "status": "local inventory only; these counts do not imply that all files are valid or distributable",
-  "total_directory_bytes": 188435947225,
-  "files_over_100_mib": 182,
+  "date": "2026-11-29",
+  "status": "Current inventory; historical files remain local unless listed in the private archive manifest.",
+  "total_directory_bytes": 219855527534,
   "groups": [
     {
+      "folder": "data/gpu-check/report.json",
+      "files": 1,
+      "bytes": 738,
+      "selected_files": 0
+    },
+    {
+      "folder": "data/gpu-check/synthetic-checkpoint.pt",
+      "files": 1,
+      "bytes": 5680095,
+      "selected_files": 0
+    },
+    {
+      "folder": "data/gpu-check/runs",
+      "files": 5,
+      "bytes": 4460,
+      "selected_files": 0
+    },
+    {
+      "folder": "data/petlm/adaptation-test.log",
+      "files": 1,
+      "bytes": 32408,
+      "selected_files": 0
+    },
+    {
+      "folder": "data/petlm/continuation-test.log",
+      "files": 1,
+      "bytes": 31115,
+      "selected_files": 0
+    },
+    {
+      "folder": "data/petlm/corpus.sqlite",
+      "files": 1,
+      "bytes": 2679820288,
+      "selected_files": 0
+    },
+    {
+      "folder": "data/petlm/download-status.json",
+      "files": 1,
+      "bytes": 1031,
+      "selected_files": 0
+    },
+    {
+      "folder": "data/petlm/smoke-verification.log",
+      "files": 1,
+      "bytes": 29942,
+      "selected_files": 0
+    },
+    {
+      "folder": "data/petlm/tokenizer-three-source.log",
+      "files": 1,
+      "bytes": 51157,
+      "selected_files": 0
+    },
+    {
+      "folder": "data/petlm/tokenizer.log",
+      "files": 1,
+      "bytes": 51742,
+      "selected_files": 0
+    },
+    {
       "folder": "data/petlm/dialogue",
-      "file_count": 1007,
-      "bytes": 2187133315
+      "files": 1150,
+      "bytes": 2189038168,
+      "selected_files": 121
     },
     {
       "folder": "data/petlm/evaluation",
-      "file_count": 357,
-      "bytes": 12263345
+      "files": 357,
+      "bytes": 12263345,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/evaluations",
-      "file_count": 150,
-      "bytes": 5221106
+      "files": 150,
+      "bytes": 5221106,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/experiments",
-      "file_count": 3633,
-      "bytes": 3057585762
+      "files": 21616,
+      "bytes": 25657969963,
+      "selected_files": 19722
     },
     {
       "folder": "data/petlm/models",
-      "file_count": 439,
-      "bytes": 155709820936
+      "files": 439,
+      "bytes": 155709820936,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared",
-      "file_count": 5,
-      "bytes": 12617140
+      "files": 5,
+      "bytes": 12617140,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v17-stage1-verified",
-      "file_count": 5,
-      "bytes": 405791699
+      "files": 5,
+      "bytes": 405791699,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v17-stage2-verified",
-      "file_count": 5,
-      "bytes": 371356263
+      "files": 5,
+      "bytes": 371356263,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v17-stage3-final",
-      "file_count": 5,
-      "bytes": 370004065
+      "files": 5,
+      "bytes": 370004065,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v17-stage4-final",
-      "file_count": 5,
-      "bytes": 367572189
+      "files": 5,
+      "bytes": 367572189,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v17-stage5-final",
-      "file_count": 5,
-      "bytes": 367572189
+      "files": 5,
+      "bytes": 367572189,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v17-stage6-final",
-      "file_count": 5,
-      "bytes": 369091420
+      "files": 5,
+      "bytes": 369091420,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v17-stage7-final",
-      "file_count": 5,
-      "bytes": 369106959
+      "files": 5,
+      "bytes": 369106959,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v17-stage8-final",
-      "file_count": 5,
-      "bytes": 461706632
+      "files": 5,
+      "bytes": 461706632,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v18-strict",
-      "file_count": 5,
-      "bytes": 382889479
+      "files": 5,
+      "bytes": 382889479,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v18-strict2",
-      "file_count": 5,
-      "bytes": 358656885
+      "files": 5,
+      "bytes": 358656885,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v19-strict",
-      "file_count": 5,
-      "bytes": 359879109
+      "files": 5,
+      "bytes": 359879109,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v20-strict",
-      "file_count": 5,
-      "bytes": 366119202
+      "files": 5,
+      "bytes": 366119202,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v21-strict",
-      "file_count": 5,
-      "bytes": 373449477
+      "files": 5,
+      "bytes": 373449477,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v22-strict",
-      "file_count": 5,
-      "bytes": 557400247
+      "files": 5,
+      "bytes": 557400247,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v23-strict",
-      "file_count": 5,
-      "bytes": 557386855
+      "files": 5,
+      "bytes": 557386855,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v24-strict",
-      "file_count": 5,
-      "bytes": 762614912
+      "files": 5,
+      "bytes": 762614912,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v25-strict",
-      "file_count": 5,
-      "bytes": 988723021
+      "files": 5,
+      "bytes": 988723021,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v26-strict",
-      "file_count": 8,
-      "bytes": 1289459521
+      "files": 8,
+      "bytes": 1289459521,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v26r1-plus-fineweb-527000-531999-unreviewed",
-      "file_count": 8,
-      "bytes": 1300509994
+      "files": 8,
+      "bytes": 1300509994,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v26r1-strict",
-      "file_count": 8,
-      "bytes": 1289284993
+      "files": 8,
+      "bytes": 1289284993,
+      "selected_files": 7
     },
     {
       "folder": "data/petlm/prepared-chinese-v3",
-      "file_count": 5,
-      "bytes": 57200041
+      "files": 5,
+      "bytes": 57200041,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v4",
-      "file_count": 5,
-      "bytes": 28887579
+      "files": 5,
+      "bytes": 28887579,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v5",
-      "file_count": 5,
-      "bytes": 54996601
+      "files": 5,
+      "bytes": 54996601,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v6",
-      "file_count": 5,
-      "bytes": 88262952
+      "files": 5,
+      "bytes": 88262952,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v7",
-      "file_count": 5,
-      "bytes": 118296367
+      "files": 5,
+      "bytes": 118296367,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v8",
-      "file_count": 5,
-      "bytes": 187416820
+      "files": 5,
+      "bytes": 187416820,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v8-50m",
-      "file_count": 5,
-      "bytes": 219832617
+      "files": 5,
+      "bytes": 219832617,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v8-50m-final",
-      "file_count": 5,
-      "bytes": 225275341
+      "files": 5,
+      "bytes": 225275341,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-chinese-v8-50m-frozen",
-      "file_count": 5,
-      "bytes": 224985022
+      "files": 5,
+      "bytes": 224985022,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-curated-baseline",
-      "file_count": 5,
-      "bytes": 7825514
+      "files": 5,
+      "bytes": 7825514,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-curated-expanded",
-      "file_count": 5,
-      "bytes": 24101928
+      "files": 5,
+      "bytes": 24101928,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-curated-wiki-expanded",
-      "file_count": 5,
-      "bytes": 94231584
+      "files": 5,
+      "bytes": 94231584,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/prepared-three-source",
-      "file_count": 5,
-      "bytes": 16670046
+      "files": 5,
+      "bytes": 16670046,
+      "selected_files": 0
+    },
+    {
+      "folder": "data/petlm/previews",
+      "files": 352,
+      "bytes": 10395495,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/raw",
-      "file_count": 6270,
-      "bytes": 5204300071
+      "files": 6262,
+      "bytes": 8656320193,
+      "selected_files": 0
+    },
+    {
+      "folder": "data/petlm/runtime",
+      "files": 14,
+      "bytes": 2669172662,
+      "selected_files": 14
     },
     {
       "folder": "data/petlm/synthetic-verification",
-      "file_count": 69,
-      "bytes": 2150361502
+      "files": 69,
+      "bytes": 2150361502,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens",
-      "file_count": 5,
-      "bytes": 14352574
+      "files": 5,
+      "bytes": 14352574,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v17-stage1-24k",
-      "file_count": 2,
-      "bytes": 9873195
-    },
-    {
-      "folder": "data/petlm/tokens-chinese-v17-stage3-24k",
-      "file_count": 0,
-      "bytes": 0
+      "files": 2,
+      "bytes": 9873195,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v17-stage7-24k",
-      "file_count": 5,
-      "bytes": 346211215
+      "files": 5,
+      "bytes": 346211215,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v17-stage8-24k",
-      "file_count": 5,
-      "bytes": 429795280
+      "files": 5,
+      "bytes": 429795280,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v18-strict-24k",
-      "file_count": 5,
-      "bytes": 362236438
+      "files": 5,
+      "bytes": 362236438,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v18-strict2-24k",
-      "file_count": 5,
-      "bytes": 340031943
+      "files": 5,
+      "bytes": 340031943,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v19-strict-24k",
-      "file_count": 5,
-      "bytes": 341106904
+      "files": 5,
+      "bytes": 341106904,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v20-strict-24k",
-      "file_count": 5,
-      "bytes": 346671485
+      "files": 5,
+      "bytes": 346671485,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v21-strict-24k",
-      "file_count": 5,
-      "bytes": 353182533
+      "files": 5,
+      "bytes": 353182533,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v23-strict-24k",
-      "file_count": 5,
-      "bytes": 515561480
+      "files": 5,
+      "bytes": 515561480,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v24-strict-24k",
-      "file_count": 5,
-      "bytes": 696560715
+      "files": 5,
+      "bytes": 696560715,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v25-strict-24k",
-      "file_count": 5,
-      "bytes": 897558146
+      "files": 5,
+      "bytes": 897558146,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v26r1-strict-24k",
-      "file_count": 5,
-      "bytes": 1093307186
+      "files": 5,
+      "bytes": 1093307186,
+      "selected_files": 5
     },
     {
       "folder": "data/petlm/tokens-chinese-v3",
-      "file_count": 5,
-      "bytes": 57233812
+      "files": 5,
+      "bytes": 57233812,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v5",
-      "file_count": 5,
-      "bytes": 53520729
+      "files": 5,
+      "bytes": 53520729,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v6",
-      "file_count": 5,
-      "bytes": 88120995
+      "files": 5,
+      "bytes": 88120995,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v7",
-      "file_count": 5,
-      "bytes": 117916536
+      "files": 5,
+      "bytes": 117916536,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v8",
-      "file_count": 5,
-      "bytes": 187656621
+      "files": 5,
+      "bytes": 187656621,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v8-50m",
-      "file_count": 5,
-      "bytes": 220929573
+      "files": 5,
+      "bytes": 220929573,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v8-50m-final",
-      "file_count": 5,
-      "bytes": 226511577
+      "files": 5,
+      "bytes": 226511577,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-chinese-v8-50m-frozen",
-      "file_count": 5,
-      "bytes": 226348238
+      "files": 5,
+      "bytes": 226348238,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-curated-expanded",
-      "file_count": 5,
-      "bytes": 27144742
+      "files": 5,
+      "bytes": 27144742,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-curated-wiki-expanded",
-      "file_count": 5,
-      "bytes": 109400135
+      "files": 5,
+      "bytes": 109400135,
+      "selected_files": 0
     },
     {
       "folder": "data/petlm/tokens-three-source",
-      "file_count": 5,
-      "bytes": 18854473
+      "files": 5,
+      "bytes": 18854473,
+      "selected_files": 0
     }
-  ],
-  "local_only": [
-    "source downloads and mixed-license corpora",
-    "frozen evaluation prompts and answer keys",
-    "weights and large token snapshots",
-    "unreviewed or superseded data",
-    "local settings and SQLite state"
   ]
 }

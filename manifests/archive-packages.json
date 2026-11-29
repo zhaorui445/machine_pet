@@ -1,0 +1,42 @@
+{
+  "project": "小满对话模型",
+  "release": "2026-11-29",
+  "summary": {
+    "source_files": 19869,
+    "unique_files": 12408,
+    "duplicate_files": 7461,
+    "source_bytes": 20086850648,
+    "unique_bytes": 19522234296,
+    "archive_bytes": 14855462449
+  },
+  "packages": [
+    {
+      "path": "01_模型权重/小满对话模型_2026-11-29_模型权重.zip",
+      "bytes": 10798785743,
+      "sha256": "5ebd1c065f0435343ad7b23880a79bff44fa2b28cf6f215f780c3caff7bc666e",
+      "archive_contents_verified": true,
+      "backup_verified": true,
+      "onedrive_local_copy_verified": true,
+      "cloud_upload_verified": false
+    },
+    {
+      "path": "02_训练数据/小满对话模型_2026-11-29_训练数据.zip",
+      "bytes": 3982861131,
+      "sha256": "cf006bb7995dfe610d44437423843b6eeb5a885f77fe3d1a891cc05a8f1bf581",
+      "archive_contents_verified": true,
+      "backup_verified": true,
+      "onedrive_local_copy_verified": true,
+      "cloud_upload_verified": false
+    },
+    {
+      "path": "03_软件依赖/小满对话模型_2026-11-29_软件依赖.zip",
+      "bytes": 73815575,
+      "sha256": "48f59cedfe1c39d47af9eed83cb428c63123c6b05571c8a01f8c126b80864e0a",
+      "archive_contents_verified": true,
+      "backup_verified": true,
+      "onedrive_local_copy_verified": true,
+      "cloud_upload_verified": false
+    }
+  ],
+  "full_manifest": "Private archive: 04_清单与校验/归档文件清单.json"
+}

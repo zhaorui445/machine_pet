@@ -1,0 +1,410 @@
+{
+  "date": "2026-11-29",
+  "files": [
+    {
+      "source": "C_original/scripts/acquire_antdesign_docs_validation.py",
+      "sha256": "9561ba01631eb023093c031e7c6291012a3fdef549aecca5722133eda084ff4c",
+      "published_as": "scripts/acquire_antdesign_docs_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_apisix_docs_validation.py",
+      "sha256": "8313d95acec16841160a216ce5413251fc3a49d81ef6562b6a6e50e239971dbb",
+      "published_as": "scripts/acquire_apisix_docs_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_ccby_pilot_r1.py",
+      "sha256": "ee40c356d4801c04a357af8a3859bb568c6c7ba04438b585c91a423587bf36de",
+      "published_as": "scripts/acquire_ccby_pilot_r1.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_ccby_pilot_r2.py",
+      "sha256": "210bfc9aad39cc6b768c50c7f854c52ffc810b0ccd01184ce8a1e231ee76b63b",
+      "published_as": "scripts/acquire_ccby_pilot_r2.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_ccby_validation_r3.py",
+      "sha256": "60891e7057041e11ad8a1f4cfeda4009f2fef81b49b325ae54998b8ec13733e4",
+      "published_as": "scripts/acquire_ccby_validation_r3.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_composing_programs_zh_validation.py",
+      "sha256": "17671b9b3101d2f7524df48565586dccce157f220485b42ce7fdc25013486845",
+      "published_as": "scripts/acquire_composing_programs_zh_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_dolphinscheduler_docs_validation.py",
+      "sha256": "4e53ff87b060cc944eefffb5aac98c1dc1fa1655b7c2179f6d0848ac24c044e5",
+      "published_as": "scripts/acquire_dolphinscheduler_docs_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_doris_docs_validation.py",
+      "sha256": "0a407ea51f107ab1380f2b00ec924c577743ab6e6fe5f17e9a8229f2e361a7a0",
+      "published_as": "scripts/acquire_doris_docs_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_dubbo_docs_validation.py",
+      "sha256": "a480d258b42de5e3d2f5048247b3929ca1ac117784054ff9f485d356c2b6c103",
+      "published_as": "scripts/acquire_dubbo_docs_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_echarts_docs_validation.py",
+      "sha256": "44ccb66950677ed317f192add47cc3d319133ceb65ed77f3bfd3fa91fb33999f",
+      "published_as": "scripts/acquire_echarts_docs_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_flink_docs_validation.py",
+      "sha256": "1fd4b0b9ce7d89b5285c90e412f0b7785691c5f2e4fe6719fe3339a1c2a2ebe5",
+      "published_as": "scripts/acquire_flink_docs_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_glide_docs_validation_r1.py",
+      "sha256": "089973e9907c22eb918f178204662b8cee4b4efc54081f5ac935ffebb08bf4cb",
+      "published_as": "scripts/acquire_glide_docs_validation_r1.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_javaguide_validation.py",
+      "sha256": "27e8815f6ee2a9b2f9eded9ae1428482b9430842c052d09a3ee4eb0f5e5d8761",
+      "published_as": "scripts/acquire_javaguide_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_joyful_pandas_validation.py",
+      "sha256": "d66c41f3dbad0d05cf217af5216de8039ad796d3cdeaa9de24db19561494597e",
+      "published_as": "scripts/acquire_joyful_pandas_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_kubernetes_docs_validation.py",
+      "sha256": "e0403334e1e077c958cc954b4b654372539a44c2148f6282105525b9c8d489a2",
+      "published_as": "scripts/acquire_kubernetes_docs_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_macos_beginner_validation_r1.py",
+      "sha256": "b2df9f5fb10daffe257ba25506e729c25aeffb1d7bbda4fd38901c516284c40c",
+      "published_as": "scripts/acquire_macos_beginner_validation_r1.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_mdn_docs_validation.py",
+      "sha256": "3b3d3ec3f6549f3691fc49f3b14a441a07b0d5b8280c8b8b85bd5b270ecde889",
+      "published_as": "scripts/acquire_mdn_docs_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_methodology_handbook_validation_r1.py",
+      "sha256": "9f747788716c00e52585ecafdb91a8eef8f3754b5a9188472a9f6af1736d35fa",
+      "published_as": "scripts/acquire_methodology_handbook_validation_r1.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_missing_semester_cn_validation.py",
+      "sha256": "d01df8d0615353bbfc04fcb474ccc3aa6eddd5175eb39b2be6d029e31f6c8798",
+      "published_as": "scripts/acquire_missing_semester_cn_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_mmdetection_docs_validation.py",
+      "sha256": "08d4d4b9beac9e3509a2abd0b0b1a3646bfea65935a4bae32baa1432b62bd18b",
+      "published_as": "scripts/acquire_mmdetection_docs_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_openharmony_docs_validation.py",
+      "sha256": "33d7e26b01b50df30c085bddc631e8bc1c1256100abe5d128ea41fdd0757f2c0",
+      "published_as": "scripts/acquire_openharmony_docs_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_otel_docs_validation.py",
+      "sha256": "f3e3895748f8d844264bbe8924c6e9154b66437a700ffedd9abc91c3f07eecb2",
+      "published_as": "scripts/acquire_otel_docs_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_paddle_docs_validation.py",
+      "sha256": "bd685487f728b967fac146772227747ecaf17daac9a84f708dc15f11a1e2d124",
+      "published_as": "scripts/acquire_paddle_docs_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_pingcap_docs_cn_validation.py",
+      "sha256": "cc728d92fb8a36a05cd7e0411dde9737b37d9b5fc5f75597ebb4455ec3b1feca",
+      "published_as": "scripts/acquire_pingcap_docs_cn_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_progit_zh_validation.py",
+      "sha256": "b36bb5349abfb6a9539265bd54b5f4957d6c28bbd063f3166075f4a1a2a8e077",
+      "published_as": "scripts/acquire_progit_zh_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_pure_math_primer_validation.py",
+      "sha256": "4ff4ebbd4004e78490eada80f4f84ad2c3d20e9a08317f7d6b1daed385731006",
+      "published_as": "scripts/acquire_pure_math_primer_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_react_docs_validation.py",
+      "sha256": "ca489bdcc28b0082968452c4e48ee32ec979de75b843985f75ee9258ee8a2e2a",
+      "published_as": "scripts/acquire_react_docs_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_rocketmq_docs_validation.py",
+      "sha256": "4e2281043558c18c851233a4d442114145a8829d0536ad0f3777190baf5dd52c",
+      "published_as": "scripts/acquire_rocketmq_docs_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_rust_book_validation.py",
+      "sha256": "3dea1186e6b2e5efdd7425da527de2cffcf37a3fd4e5af1200ec88c63ff88d11",
+      "published_as": "scripts/acquire_rust_book_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_rust_by_example_cn_validation.py",
+      "sha256": "542116ac01d92e079d006d97b8020ea671524ef4770bcee1bdeec1725a25a8f3",
+      "published_as": "scripts/acquire_rust_by_example_cn_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_seatunnel_docs_validation.py",
+      "sha256": "f0407be7359aedfc7f66269f0b843774275d0fa770e8fd8c7a30914692ad25b9",
+      "published_as": "scripts/acquire_seatunnel_docs_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_tensorflow_docs_l10n_validation.py",
+      "sha256": "74a124cda7c680d68d3669cdf3e443cdef28a87aad86ad233d9f3f733380bdd9",
+      "published_as": "scripts/acquire_tensorflow_docs_l10n_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_vite_docs_cn_validation.py",
+      "sha256": "5e8b3f2a6ba29a614bcdff70d3cc9f28879f5a9962b32c34ae531880cc4c43cf",
+      "published_as": "scripts/acquire_vite_docs_cn_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_vue_docs_validation.py",
+      "sha256": "377ec5005a385ca3d45680198a945fd698dc13b2c6c02ff5bd2d44e09d24c917",
+      "published_as": "scripts/acquire_vue_docs_validation.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_wikimedia_r2.py",
+      "sha256": "73534f04134d0a9971ca5e8e6ca6cee810e55ee6027f2b3eff71fce6343e1eed",
+      "published_as": "scripts/acquire_wikimedia_r2.py"
+    },
+    {
+      "source": "C_original/scripts/acquire_xiangshan_innovation_validation_r1.py",
+      "sha256": "f98691f44fed5ac0aa46bac7c889b404a07dc19c7b2c5ad337965e17a3e8695f",
+      "published_as": "scripts/acquire_xiangshan_innovation_validation_r1.py"
+    },
+    {
+      "source": "C_original/scripts/approve_antdesign_docs_validation_r1.py",
+      "sha256": "31ffeeb4d6ff608948831c31f9d51e8528b80e6f1aa3cb2a3e497a331af9b87f",
+      "published_as": "scripts/approve_antdesign_docs_validation_r1.py"
+    },
+    {
+      "source": "C_original/scripts/approve_ccby_pilot_r1.py",
+      "sha256": "f4b39d0060f68845d4800d4cf4ee3a4d809f04064b2ff3b4a641fb0b613957a1",
+      "published_as": "scripts/approve_ccby_pilot_r1.py"
+    },
+    {
+      "source": "C_original/scripts/approve_ccby_pilot_r2b.py",
+      "sha256": "984d7cd7bd46a4c8442a04055ded83ba5e839a42890b14a82a7bb980a0887b56",
+      "published_as": "scripts/approve_ccby_pilot_r2b.py"
+    },
+    {
+      "source": "C_original/scripts/approve_ccby_validation_r3.py",
+      "sha256": "71356be31f534e149cbad9bc2dde49fbf9fda8ade96af32cae25fe54df937dd2",
+      "published_as": "scripts/approve_ccby_validation_r3.py"
+    },
+    {
+      "source": "C_original/scripts/approve_dubbo_docs_validation_r1b.py",
+      "sha256": "c451fa5e5637ad966ae14f5963aa7ec4abf15a476c1567b3dcca7474be1709da",
+      "published_as": "scripts/approve_dubbo_docs_validation_r1b.py"
+    },
+    {
+      "source": "C_original/scripts/approve_echarts_docs_validation_r1c.py",
+      "sha256": "0a640f7f66112bf2d3cb1a0284ba2ca14f213d2c24d909a3a3c932352e8a4015",
+      "published_as": "scripts/approve_echarts_docs_validation_r1c.py"
+    },
+    {
+      "source": "C_original/scripts/approve_mdn_docs_validation_r1b.py",
+      "sha256": "c509724b9a4653ec304fb35a138984cd4f91cc292991ac2e51919ed9e96bf8de",
+      "published_as": "scripts/approve_mdn_docs_validation_r1b.py"
+    },
+    {
+      "source": "C_original/scripts/approve_openharmony_docs_validation_r1d.py",
+      "sha256": "5a9d082387e421404c4f33429a365bf3b856609944aa4d77095d51e82a0d751d",
+      "published_as": "scripts/approve_openharmony_docs_validation_r1d.py"
+    },
+    {
+      "source": "C_original/scripts/approve_pingcap_docs_cn_validation_r1d.py",
+      "sha256": "6792e2b93f22dd26ea45b6f04f086b37383708c7aa3565c14678a6d88524940d",
+      "published_as": "scripts/approve_pingcap_docs_cn_validation_r1d.py"
+    },
+    {
+      "source": "C_original/scripts/approve_react_docs_validation_r1c.py",
+      "sha256": "24691ffa5aa29de59e969238bb11c7b7ce37f9dd8f278a5f75a542fed942b10e",
+      "published_as": "scripts/approve_react_docs_validation_r1c.py"
+    },
+    {
+      "source": "C_original/scripts/approve_rocketmq_docs_validation_r1b.py",
+      "sha256": "551df56fea43942bf8cd34bb7c5f61116134e0ba3fc5a83d8335ef3ca78201e9",
+      "published_as": "scripts/approve_rocketmq_docs_validation_r1b.py"
+    },
+    {
+      "source": "C_original/scripts/approve_tensorflow_docs_l10n_validation_r1.py",
+      "sha256": "dbd6deae7f75d55031278b8c0b8d3805e00aaef1711476ba4713e25a808df90c",
+      "published_as": "scripts/approve_tensorflow_docs_l10n_validation_r1.py"
+    },
+    {
+      "source": "C_original/scripts/approve_validation_batch.py",
+      "sha256": "af2006f6245b98ebb02ac0a05cffa43e3d9b0d6729bebf01cbde6774bc8fee39",
+      "published_as": "scripts/approve_validation_batch.py"
+    },
+    {
+      "source": "C_original/scripts/approve_vite_docs_validation_r1.py",
+      "sha256": "89a1a6288c8ab7ce6269b094ec0663237a671e9e433132fbbfa6295be3d06a0b",
+      "published_as": "scripts/approve_vite_docs_validation_r1.py"
+    },
+    {
+      "source": "C_original/scripts/approve_vue_docs_validation_r1d.py",
+      "sha256": "36a6a0eea1510b1171638577ec741d7673b9317a6db67363804abd749f247880",
+      "published_as": "scripts/approve_vue_docs_validation_r1d.py"
+    },
+    {
+      "source": "C_original/scripts/approve_wikimedia_r2.py",
+      "sha256": "b98b690e76f979a2afef7c5f236083a0e17bdd827fdb8ed467ae24b471900c33",
+      "published_as": "scripts/approve_wikimedia_r2.py"
+    },
+    {
+      "source": "C_original/scripts/approve_wikimedia_r2e.py",
+      "sha256": "80270cee4ae77201a7af914e2b3aab4a2f93763a168f24c5e60eed7845fb4705",
+      "published_as": "scripts/approve_wikimedia_r2e.py"
+    },
+    {
+      "source": "C_original/scripts/approve_wikimedia_r2f.py",
+      "sha256": "f6bc40b17c116725d929e37f4ae7886f4855d28fed7a2a8e047b4a9561a3ce1c",
+      "published_as": "scripts/approve_wikimedia_r2f.py"
+    },
+    {
+      "source": "C_original/scripts/build_fresh_wikimedia_review.py",
+      "sha256": "6e1096bfcb39ecf8c10728325b7c29d7957267543bbce8ea6019f3722f806d49",
+      "published_as": "scripts/build_fresh_wikimedia_review.py"
+    },
+    {
+      "source": "C_original/scripts/build_fresh_wikimedia_review_r2f.py",
+      "sha256": "b66b30fd2eb892e4b1c2290516425fd8ada9e396cb2c34e8663fd7d0b219d2b6",
+      "published_as": "scripts/build_fresh_wikimedia_review_r2f.py"
+    },
+    {
+      "source": "C_original/scripts/finalize_ccby_pilot_r2b.py",
+      "sha256": "516d4d8b0a30ac2c4e9fcbb4a8203ec6e676351d4fbf291eba1c199fec4f9335",
+      "published_as": "scripts/finalize_ccby_pilot_r2b.py"
+    },
+    {
+      "source": "C_original/scripts/fix_ccby_source_partition_r1.py",
+      "sha256": "9487bd5bc630ddc75a437bdada9901bf41af2723254b42c8fa2160e6f2fb5018",
+      "published_as": "scripts/fix_ccby_source_partition_r1.py"
+    },
+    {
+      "source": "C_original/scripts/record_foundation_pilot_approval.py",
+      "sha256": "e065e16fba4596a170e958920e48c2fa9cb41235d335d76e0a97c4dc9f1a9d27",
+      "published_as": "scripts/record_foundation_pilot_approval.py"
+    },
+    {
+      "source": "C_original/scripts/register_ccby_pending_r1.py",
+      "sha256": "6775d41ddaf2648b3d01de6660b7c2ad863a1e32144e1aa1cd441894229b2bcc",
+      "published_as": "scripts/register_ccby_pending_r1.py"
+    },
+    {
+      "source": "C_original/scripts/register_ccby_pending_r2b.py",
+      "sha256": "80232e31d10a789cf4234b75a51f1210c88241867d455531affedc5063ff2f00",
+      "published_as": "scripts/register_ccby_pending_r2b.py"
+    },
+    {
+      "source": "C_original/scripts/register_ccby_validation_r3.py",
+      "sha256": "24c887d99d2bf481f3938f7b20cfcf5387320aa438008318d53315802253f6f6",
+      "published_as": "scripts/register_ccby_validation_r3.py"
+    },
+    {
+      "source": "C_original/scripts/register_glide_docs_validation_pending.py",
+      "sha256": "1c33e34f6c92e7f6808fa053d0a7879b21beadadf4c9a534b9700801aad6371b",
+      "published_as": "scripts/register_glide_docs_validation_pending.py"
+    },
+    {
+      "source": "C_original/scripts/register_javaguide_validation_pending.py",
+      "sha256": "683a7b78c398c8cb195e78fc580def0c0f5462fb0aece95b01d484104b023b93",
+      "published_as": "scripts/register_javaguide_validation_pending.py"
+    },
+    {
+      "source": "C_original/scripts/register_macos_beginner_validation_pending.py",
+      "sha256": "c404c708d7d6282a5fee3d80ce6b3bb8af92e0912b11a6fa7e5756bad1652a61",
+      "published_as": "scripts/register_macos_beginner_validation_pending.py"
+    },
+    {
+      "source": "C_original/scripts/register_mdn_docs_validation_pending.py",
+      "sha256": "cbc5360c3f374fe240039eb00e20468964757c2ec6f52eca869e0b14f2aff051",
+      "published_as": "scripts/register_mdn_docs_validation_pending.py"
+    },
+    {
+      "source": "C_original/scripts/register_missing_semester_cn_validation_pending.py",
+      "sha256": "a6955345fc701db98e99bdc5030e7022a3d43b7c1520655bf2daedab33fffe25",
+      "published_as": "scripts/register_missing_semester_cn_validation_pending.py"
+    },
+    {
+      "source": "C_original/scripts/register_openharmony_docs_validation_pending.py",
+      "sha256": "a3c87286ef45bb19271e7cb1b1cacaf092427607566c5af5bd5af2690bc91123",
+      "published_as": "scripts/register_openharmony_docs_validation_pending.py"
+    },
+    {
+      "source": "C_original/scripts/register_pingcap_docs_cn_validation_pending.py",
+      "sha256": "92992d158c60318405ddc546cb3a1d3ceb05576f729aad441d35204873ccb7a8",
+      "published_as": "scripts/register_pingcap_docs_cn_validation_pending.py"
+    },
+    {
+      "source": "C_original/scripts/register_react_docs_validation_pending.py",
+      "sha256": "7d64f29121800c6e94e549aabc7dc86cdef710931e22d6f396a7e8513bbcefb9",
+      "published_as": "scripts/register_react_docs_validation_pending.py"
+    },
+    {
+      "source": "C_original/scripts/register_tensorflow_docs_l10n_validation_pending.py",
+      "sha256": "81a040fd6fcc31c04a9eb8b8e4155d53c5609f67d9ebac8056531e09cc76ff8a",
+      "published_as": "scripts/register_tensorflow_docs_l10n_validation_pending.py"
+    },
+    {
+      "source": "C_original/scripts/register_vite_docs_validation_pending.py",
+      "sha256": "cfd8eee3ff5a68237382d402cfdb990c3b0ed60b32da32333ec6536b93cb1621",
+      "published_as": "scripts/register_vite_docs_validation_pending.py"
+    },
+    {
+      "source": "C_original/scripts/register_wikimedia_r2.py",
+      "sha256": "91746c511d2f57f9efed58d9c73b7d4b22340c54fe53713900a740a9233b1852",
+      "published_as": "scripts/register_wikimedia_r2.py"
+    },
+    {
+      "source": "C_original/scripts/register_xiangshan_innovation_validation_pending.py",
+      "sha256": "c8b5354ce3dfa0a26660263e3cd85b694484e99bd3cf0517976667c6e23a99c3",
+      "published_as": "scripts/register_xiangshan_innovation_validation_pending.py"
+    },
+    {
+      "source": "C_original/scripts/withdraw_flink_validation_r1.py",
+      "sha256": "8ad0966d30675ffccdbacb35b3643433d8398f6660780adbfd15ed7c71b48c37",
+      "published_as": "scripts/withdraw_flink_validation_r1.py"
+    },
+    {
+      "source": "C_original/scripts/withdraw_paddle_validation_r1.py",
+      "sha256": "06a3044c00392c065271bc0b4b61470e935332be1363891670870e9ed02f1772",
+      "published_as": "scripts/withdraw_paddle_validation_r1.py"
+    },
+    {
+      "source": "C_original/scripts/withdraw_progit_superseded.py",
+      "sha256": "6469897b47fb11de46fb47af5c31544c32b3e9fb04ac64c5403d50f7ad5560d0",
+      "published_as": "scripts/withdraw_progit_superseded.py"
+    },
+    {
+      "source": "C_original/scripts/withdraw_seatunnel_validation_r1.py",
+      "sha256": "894f9d835a730eae84881371548ed4863e43afc6774c69f3b490cb05e2ce4e4b",
+      "published_as": "scripts/withdraw_seatunnel_validation_r1.py"
+    },
+    {
+      "source": "C_original/scripts/withdraw_validation_candidates.py",
+      "sha256": "be0d8859e3b00c77ebd71ba866d9b4e4cdc24160e13f8b0dec667c2da41d189b",
+      "published_as": "scripts/withdraw_validation_candidates.py"
+    },
+    {
+      "source": "C_original/petlm/finalize_generation_repair_r4_screen.py",
+      "published_as": "petlm/finalize_generation_repair_r4_screen.py",
+      "sha256": "a9f66df0323117f5e647503a2472f1e7656a39d89e59b20a525554ee92efd2a7"
+    },
+    {
+      "source": "C_original/petlm/prepare_generation_repair_r4_data.py",
+      "published_as": "petlm/prepare_generation_repair_r4_data.py",
+      "sha256": "5fba4d0683fc974f581aa25015d68878632dcba75130f5060af60962c2bc8231"
+    }
+  ]
+}
