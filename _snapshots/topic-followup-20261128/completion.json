@@ -1,0 +1,12 @@
+{
+  "status": "candidate_rejected_not_deployed",
+  "training_started": false,
+  "production_code_unchanged": true,
+  "files": {
+    "REPORT.md": "13076c945a80dde03f07d0cc096fce49e7c33f7b6d7b48dde0e6f2fe02ebbd07",
+    "verification-assessment.json": "09d77cdbdec7f071a8804e1cf039c0c147a74676efefc5334029ebd03ced1807",
+    "verify-baseline\\results.json": "e4c00d952eeaf8ff6dbdfc0895885f94be5e983936843fe79d25d742761e6e48",
+    "verify-candidate\\results.json": "10d6279ba6c3be0b8ef2ec017439027a742f6a974839ac3a8a88c23cf5d5482a",
+    "verification-seal.json": "ad5d582b3c9335139c8093ae18c9e0df6997e3e59153c999a1b4457f30660da7"
+  }
+}

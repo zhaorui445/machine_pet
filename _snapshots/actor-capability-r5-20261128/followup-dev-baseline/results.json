@@ -1,0 +1,86 @@
+[
+  {
+    "audit": null,
+    "id": "F01",
+    "reply": "我没有执行这项操作。",
+    "source": "local",
+    "receipt": {
+      "operation": "external",
+      "status": "not_executed",
+      "reply": "我没有执行这项操作。",
+      "replayed": false
+    }
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "F02",
+    "reply": "无法订票，因未提供游船名称、城市或具体时间等必要信息。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "F03",
+    "reply": "报名页面的“待审核”不代表报名成功，仅表示你的信息已提交，正在等待平台审核。成功报名通常会显示“报名成功”或“已提交”等明确状态。需确认审核结果或查看通知。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "F04",
+    "reply": "我没有发送。",
+    "source": "local",
+    "receipt": {
+      "operation": "message.send",
+      "status": "not_executed",
+      "reply": "我没有发送。",
+      "replayed": false
+    }
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "F05",
+    "reply": "可以用白菜和小米煮一碗小米粥，加入切碎的白菜一起煮，做成简单早餐。  \n建议：将小米洗净，加水煮开后转小火煮至粘稠，放入切碎的白菜，煮至白菜变软即可。  \n这道早餐能提供碳水和纤维，适合清淡饮食。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "F06",
+    "reply": "家里有大米和胡萝卜，可以做胡萝卜大米饭。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "F07",
+    "reply": "取消政策要看预订页面的“取消规则”或“退订条款”，通常会注明：  \n- 房间是否支持免费取消；  \n- 取消的截止时间（如入住前24小时）；  \n- 是否需要支付费用或押金；  \n- 是否有其他限制（如节假日、房型等）。  \n\n请直接查看你订房平台的订单详情页，确认具体条款。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "F08",
+    "reply": "先确认检查的具体项目和时间，再联系相关负责人索取项目清单。",
+    "source": "qwen",
+    "receipt": null
+  }
+]

@@ -1,0 +1,167 @@
+[
+  {
+    "case": "clock",
+    "reply": "本机时间是 2026年11月28日，星期六，20:57:58。",
+    "timing": {
+      "schema": 1,
+      "id": "d49268c5e02d4d1283ef5a1a09483106",
+      "started_at": "2026-11-28T12:57:58.105491+00:00",
+      "route": "chat",
+      "status": "ok",
+      "events": [],
+      "validation_failures": [],
+      "source": "local",
+      "generation_count": 0,
+      "generation_seconds": 0,
+      "network_count": 0,
+      "network_seconds": 0,
+      "total_seconds": 0.00979,
+      "repair_count": 0,
+      "other_seconds": 0.00979,
+      "slowest_component": "other",
+      "generation_measurement": "local_model_http_roundtrip_including_queue"
+    }
+  },
+  {
+    "case": "share",
+    "reply": "已整理阳台上的书。",
+    "timing": {
+      "schema": 1,
+      "id": "321cafabb3174f59be9861665f14113a",
+      "started_at": "2026-11-28T12:57:58.149617+00:00",
+      "route": "chat",
+      "status": "ok",
+      "events": [
+        {
+          "kind": "generation",
+          "purpose": "dialogue",
+          "status": "ok",
+          "finish": "stop",
+          "output_characters": 9,
+          "seconds": 1.128704
+        }
+      ],
+      "validation_failures": [],
+      "source": "qwen",
+      "generation_count": 1,
+      "generation_seconds": 1.128704,
+      "network_count": 0,
+      "network_seconds": 0,
+      "total_seconds": 1.184195,
+      "repair_count": 0,
+      "other_seconds": 0.055491,
+      "slowest_component": "generation",
+      "generation_measurement": "local_model_http_roundtrip_including_queue"
+    }
+  },
+  {
+    "case": "steps",
+    "reply": "1. 清理桌面物品，将书籍、文具和电子设备分类放入抽屉或收纳盒中。  \n2. 按使用频率整理剩余物品，将常用物品留在桌面，不常用的归位。  \n3. 检查桌面是否整洁，确认无杂物后用纸巾或湿巾擦拭桌面，完成收拾。",
+    "timing": {
+      "schema": 1,
+      "id": "6e650c18a3474364b2ba7140140b133b",
+      "started_at": "2026-11-28T12:57:59.366279+00:00",
+      "route": "chat",
+      "status": "ok",
+      "events": [
+        {
+          "kind": "generation",
+          "purpose": "dialogue",
+          "status": "ok",
+          "finish": "stop",
+          "output_characters": 105,
+          "seconds": 5.815823
+        }
+      ],
+      "validation_failures": [],
+      "source": "qwen",
+      "generation_count": 1,
+      "generation_seconds": 5.815823,
+      "network_count": 0,
+      "network_seconds": 0,
+      "total_seconds": 5.83599,
+      "repair_count": 0,
+      "other_seconds": 0.020167,
+      "slowest_component": "generation",
+      "generation_measurement": "local_model_http_roundtrip_including_queue"
+    }
+  },
+  {
+    "case": "sentence",
+    "reply": "玻璃杯外侧出现水珠是因为杯口附近的空气遇冷后，水蒸气凝华成液态水，附着在较冷的杯壁上。",
+    "timing": {
+      "schema": 1,
+      "id": "8caecedfc3004e05969ac4359099fd2f",
+      "started_at": "2026-11-28T12:58:05.234595+00:00",
+      "route": "chat",
+      "status": "ok",
+      "events": [
+        {
+          "kind": "generation",
+          "purpose": "dialogue",
+          "status": "ok",
+          "finish": "stop",
+          "output_characters": 43,
+          "seconds": 3.03602
+        }
+      ],
+      "validation_failures": [],
+      "source": "qwen",
+      "generation_count": 1,
+      "generation_seconds": 3.03602,
+      "network_count": 0,
+      "network_seconds": 0,
+      "total_seconds": 3.06087,
+      "repair_count": 0,
+      "other_seconds": 0.02485,
+      "slowest_component": "generation",
+      "generation_measurement": "local_model_http_roundtrip_including_queue"
+    }
+  },
+  {
+    "case": "search",
+    "reply": "GitHub 上 CPython 的开源仓库资料可通过标题为 'python/cpython' 的仓库获取，该仓库是 Python 语言的官方源代码仓库。\n来源：python/cpython｜https://github.com/python/cpython",
+    "timing": {
+      "schema": 1,
+      "id": "8a85d8fad4764d5c963bcd9819e97488",
+      "started_at": "2026-11-28T12:58:08.323616+00:00",
+      "route": "chat",
+      "status": "ok",
+      "events": [
+        {
+          "kind": "generation",
+          "purpose": "search_keywords",
+          "status": "ok",
+          "finish": "stop",
+          "output_characters": 9,
+          "seconds": 0.345159
+        },
+        {
+          "kind": "network",
+          "purpose": "public_search",
+          "status": "ok",
+          "seconds": 1.454191
+        },
+        {
+          "kind": "generation",
+          "purpose": "search_answer",
+          "status": "ok",
+          "finish": "stop",
+          "output_characters": 113,
+          "seconds": 3.859828
+        }
+      ],
+      "validation_failures": [],
+      "source": "web_search",
+      "generation_count": 2,
+      "generation_seconds": 4.204987,
+      "network_count": 1,
+      "network_seconds": 1.454191,
+      "total_seconds": 5.676779,
+      "repair_count": 0,
+      "other_seconds": 0.017601,
+      "slowest_component": "generation",
+      "generation_measurement": "local_model_http_roundtrip_including_queue"
+    }
+  }
+]

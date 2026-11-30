@@ -1,0 +1,7 @@
+{
+  "chat_instrumentation_active": true,
+  "model_ready": true,
+  "stored_record_counts_unchanged": true,
+  "timing_log": "E:\\机器\\data\\petlm\\previews\\xiaoman-audience-r1\\reply-timings.jsonl",
+  "production_test_chat_inserted": false
+}

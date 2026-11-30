@@ -1,0 +1,15 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+data/
+*.log
+*.zip
+*.db
+*.sqlite3
+
+runtime/
+_transfer-quarantine/
+_legacy/
+_snapshots/*/sources/
+.env

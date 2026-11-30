@@ -1,0 +1,1 @@
+{"schema": 1, "source": {"base_source": "fixed"}, "files": {"config.json": "3b693d0588dee9a2bd00cfa6514238525743f10ad1e76226ceeae1c21a25194a", "model.safetensors": "cce5e6054386e88e3313aa965215fb723f3b77110409229d164e0cd805f134d6", "tokenizer_config.json": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"}}

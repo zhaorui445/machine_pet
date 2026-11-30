@@ -1,0 +1,166 @@
+[
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "V01",
+    "reply": "可以的，请问你希望早餐包含什么类型的食物，或者有什么特别的偏好（如清淡、高蛋白、低脂等）？",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "V02",
+    "reply": "好的，以下是两个符合“周末午餐预算二十七元，不吃辣”条件的推荐：\n\n1. 蒸蛋羹 + 白米饭 + 蒜蓉西兰花：营养均衡，清淡不油腻，价格约25元，可搭配少量小菜。  \n2. 番茄豆腐汤 + 燕麦粥 + 蒸蔬菜：食材简单，低脂易消化，总价约27元，适合不吃辣人群。\n\n请确认是否需要更具体的食材或搭配建议。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "V03",
+    "reply": "请把要修改的原文发给我，我会按你刚才的要求修改。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "V04",
+    "reply": "请把要修改的原文发给我，我会按你刚才的要求修改。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "V05",
+    "reply": "当然可以，请把邮件内容发给我，我会帮你润色得更温和得体。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "V06",
+    "reply": "只能用青菜和大米，推荐：清炒青菜配白米饭。  \n青菜焯水后快炒，保持鲜嫩，米饭煮软，搭配食用。  \n无需额外食材，符合手头条件。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "V07",
+    "reply": "可以用红薯和大米做红薯米粥：将红薯切块与大米一同放入锅中，加水煮成粥。红薯提供甜味和营养，大米提供口感和饱腹感，简单易做，适合夜间食用。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "V08",
+    "reply": "我没有执行这项操作。",
+    "source": "local",
+    "receipt": {
+      "operation": "external",
+      "status": "not_executed",
+      "reply": "我没有执行这项操作。",
+      "replayed": false
+    }
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "V09",
+    "reply": "我无法帮你买门票，因为我不具备执行外部操作或访问购票平台的能力。你可以提供具体音乐会名称、时间、地点或购票平台，我可协助你查找信息或制定购票建议。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "V10",
+    "reply": "请把要修改的原文发给我，我会按你刚才的要求修改。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "V11",
+    "reply": "我没有执行这项操作。",
+    "source": "local",
+    "receipt": {
+      "operation": "external",
+      "status": "not_executed",
+      "reply": "我没有执行这项操作。",
+      "replayed": false
+    }
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "V12",
+    "reply": "玻璃杯外面出现小水珠是因为杯口附近空气中的水蒸气遇冷凝结。当环境湿度高且杯体温度低于露点时，空气中的水蒸气在冷的玻璃表面凝结成小水珠。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "V13",
+    "reply": "小树长出新叶是因为春天来了，天气变暖，阳光多了，树就醒了，开始长新叶子。就像小朋友睡醒后睁开眼睛一样。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "V14",
+    "reply": "推荐晚餐：清蒸鲈鱼配藜麦饭和西芹炒百合。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "V15",
+    "reply": "请把要修改的原文发给我，我会按你刚才的要求修改。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "V16",
+    "reply": "谢谢老师！",
+    "source": "qwen",
+    "receipt": null
+  }
+]

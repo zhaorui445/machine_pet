@@ -1,0 +1,9 @@
+{
+  "verification-cases.json": "7c44d4f2610348beef5917d2d1c6704aa82550f5e70ff606f9e9ff6b00780e33",
+  "candidate\\virtual_pet\\qwen_preview.py": "094c5d1f192b4ba87ae988bd42f84b0bb6ec2cc6a85d35737ed90ce83ad25293",
+  "candidate\\virtual_pet\\app.py": "f0d8fc7ae96ecdcc5edb68efef4957e64c8a92a731b5391cd0343af3c4bca4c4",
+  "candidate\\virtual_pet\\conversation_topic.py": "37e323fde77fb1bdc0398f02d16badfd405a88baf1eff56c33be6a2b78ba2274",
+  "candidate\\virtual_pet\\recommendation_guard.py": "61476e1018301ef1d4be170b5725c72886ecd3181e439eab7ad1a014adfe73ac",
+  "candidate\\virtual_pet\\reply_timing.py": "073081320e640f86f1fef5cd85c382e4a58fbc21c664e205486e50f318bec840",
+  "candidate\\virtual_pet\\static\\app.js": "b89de1e8352eeb0cf012c76d5df11d0b9e9010b3cbecad4584bd437f11578446"
+}

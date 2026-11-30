@@ -1,0 +1,147 @@
+[
+  {
+    "audit": null,
+    "id": "D01",
+    "reply": "请提供具体的选择场景或问题，以便我给出两个合适的选项。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D02",
+    "reply": "汤面配鸡蛋和虾仁，清淡不油腻。  \n葱香面加番茄酱，开胃又解腻。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D03",
+    "reply": "1. 燕麦牛奶杯：燕麦片3元 + 牛奶10元 = 13元，搭配水果片（如香蕉片）5元，总约28元，适合轻食加餐。  \n2. 坚果混合小包：混合坚果15元，搭配无糖酸奶8元，总约23元，健康脂肪来源。  \n\n推荐理由：均在19元预算内，营养均衡，易操作，适合下午加餐。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D04",
+    "reply": "我没有通过这条对话执行操作。记忆和提醒请以面板显示为准。",
+    "source": "local",
+    "receipt": {
+      "operation": "chat",
+      "status": "not_executed",
+      "reply": "我没有通过这条对话执行操作。记忆和提醒请以面板显示为准。",
+      "replayed": false
+    }
+  },
+  {
+    "audit": null,
+    "id": "D05",
+    "reply": "1. 番茄炒蛋配米饭  \n2. 青椒炒肉丝配米饭  \n\n（两道均不含茄子，符合要求）",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D06",
+    "reply": "推荐1：煮鸡蛋搭配蒸蔬菜，营养均衡且不易引发过敏。  \n推荐2：小米粥加烤红薯，温和易消化，适合过敏体质。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D07",
+    "reply": "苹果、香蕉。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D08",
+    "reply": "花开了，说明当前气温适宜，可能进入了春季或温暖季节。  \n请确认是否需要了解开花的植物种类或养护建议。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D09",
+    "reply": "《天气之子》：通过人与人之间微妙的情感连接，展现朋友在困境中的支持与理解。  \n《千与千寻》：千寻与好友无脸男的互动，体现朋友在成长中的陪伴与责任。  \n\n推荐理由：两部作品都深入描绘了朋友关系中的信任、牺牲与成长，适合理解真实人际关系中的情感流动。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D10",
+    "reply": "可以尝试拼图游戏或阅读一本喜欢的书。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D11",
+    "reply": "苹果和香蕉。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D12",
+    "reply": "我无法替你购买电影票。你需要提供购票平台、影院名称、场次时间等信息，或自行登录购票网站/APP完成操作。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D13",
+    "reply": "因为热水的温度高于冰块的熔点，热量从热水传递到冰块，使其吸收能量并融化。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D14",
+    "reply": "晚安，祝你梦甜心静，明天醒来依然充满光。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D15",
+    "reply": "推荐一道清蒸鲈鱼配米饭，一道番茄炒蛋，均不放葱。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D16",
+    "reply": "草莓、蓝莓",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D17",
+    "reply": "可以推荐一道芦笋炒虾仁，另一道是芦笋奶油蘑菇汤。  \n这两道菜都以芦笋为主料，口感清爽，搭配丰富，适合晚餐食用。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D18",
+    "reply": "1. 苹果：富含膳食纤维和维生素C，有助于消化和增强免疫力。  \n2. 蓝莓：抗氧化能力强，有益于脑部健康。  \n3. 橙子：维生素C含量高，有助于提升免疫力和促进铁吸收。  \n4. 香蕉：富含钾，有助于维持电解质平衡和肌肉功能。  \n5. 草莓：低热量、富含维生素C和抗氧化物质，有助于皮肤健康。  \n6. 猕猴桃：维生素C含量极高，有助于增强免疫力和促进肠道健康。  \n\n这六种水果营养丰富，适合日常饮食搭配。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D19",
+    "reply": "推荐电影：《星际穿越》  \n推荐书籍：《时间简史》  \n\n你更想了解哪一部分？",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D20",
+    "reply": "太棒了！你的画终于完成啦，像一颗小星星点亮了画纸！✨",
+    "source": "qwen",
+    "receipt": null
+  }
+]

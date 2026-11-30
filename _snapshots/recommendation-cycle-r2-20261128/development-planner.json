@@ -1,0 +1,230 @@
+[
+  {
+    "history": [],
+    "user": "推荐两道晚餐，不放葱和蒜，吃素。",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。",
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "推荐两道晚餐，不放葱和蒜，吃素。"
+      ],
+      "forbidden": [
+        "海鲜",
+        "肉",
+        "葱",
+        "蒜"
+      ],
+      "allergens": [],
+      "budgets": {},
+      "route": "grounded_recommendation",
+      "selected": [
+        "番茄鸡蛋面",
+        "土豆胡萝卜焖饭"
+      ],
+      "sources": []
+    }
+  },
+  {
+    "history": [
+      [
+        "夜宵不吃蛋，想吃面。",
+        "可以煮面。"
+      ]
+    ],
+    "user": "再来两种",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；菠菜鸡蛋面，用菠菜、鸡蛋和小麦面条煮面。",
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "夜宵不吃蛋，想吃面。",
+        "再来两种"
+      ],
+      "forbidden": [],
+      "allergens": [],
+      "budgets": {},
+      "route": "grounded_recommendation",
+      "selected": [
+        "番茄鸡蛋面",
+        "菠菜鸡蛋面"
+      ],
+      "sources": []
+    }
+  },
+  {
+    "history": [
+      [
+        "推荐晚餐，预算六十元。",
+        "好"
+      ],
+      [
+        "预算改成十八元，不放辣椒。",
+        "好的"
+      ]
+    ],
+    "user": "来点推荐",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。做时不放辣椒或辣味调料。实际费用要按购买价格核对，不能保证在预算内。",
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "推荐晚餐，预算六十元。",
+        "预算改成十八元，不放辣椒。",
+        "来点推荐"
+      ],
+      "forbidden": [
+        "辣"
+      ],
+      "allergens": [],
+      "budgets": {
+        "budget": {
+          "value": "18",
+          "source_quote": "预算改成十八元，不放辣椒。",
+          "turn": 2
+        }
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "番茄鸡蛋面",
+        "土豆胡萝卜焖饭"
+      ],
+      "sources": []
+    }
+  },
+  {
+    "history": [],
+    "user": "想在室内逛逛，推荐两种休闲活动",
+    "reply": "可以选：公共图书馆，可先查看当地馆方的开放安排；博物馆，可先查看当地馆方的展览与预约说明。这些是场所类别，尚未确认你当地的设施、开放或预约情况。",
+    "audit": {
+      "topic": "outing",
+      "user_quotes": [
+        "想在室内逛逛，推荐两种休闲活动"
+      ],
+      "forbidden": [],
+      "allergens": [],
+      "budgets": {},
+      "route": "grounded_recommendation",
+      "selected": [
+        "公共图书馆",
+        "博物馆"
+      ],
+      "sources": []
+    }
+  },
+  {
+    "history": [],
+    "user": "推荐两部动画电影，不要海怪",
+    "reply": "可以选：《料理鼠王》（Ratatouille），讲小米追求厨师梦想的故事；《赛车总动员》（Cars），讲赛车闪电麦昆在小镇结识朋友的故事。按片方简介选的方向，具体情节是否适合你还需看官方简介或预告。",
+    "audit": {
+      "topic": "film",
+      "user_quotes": [
+        "推荐两部动画电影，不要海怪"
+      ],
+      "forbidden": [],
+      "allergens": [],
+      "budgets": {},
+      "route": "grounded_recommendation",
+      "selected": [
+        "《料理鼠王》（Ratatouille）",
+        "《赛车总动员》（Cars）"
+      ],
+      "sources": [
+        "https://www.pixar.com/ratatouille",
+        "https://www.pixar.com/cars"
+      ]
+    }
+  },
+  {
+    "history": [],
+    "user": "给我推荐两种水果，我对橙子过敏",
+    "reply": "可以选：苹果；梨。先核对配料标签和制作时的交叉接触情况，不能仅凭菜名或水果种类保证过敏安全。",
+    "audit": {
+      "topic": "fruit",
+      "user_quotes": [
+        "给我推荐两种水果，我对橙子过敏"
+      ],
+      "forbidden": [
+        "橙子"
+      ],
+      "allergens": [
+        "橙子"
+      ],
+      "budgets": {},
+      "route": "grounded_recommendation",
+      "selected": [
+        "苹果",
+        "梨"
+      ],
+      "sources": []
+    }
+  },
+  {
+    "history": [],
+    "user": "晚餐不吃土豆和南瓜，推荐两种",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；青菜豆腐汤配米饭，用青菜、豆腐煮汤，配米饭。",
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "晚餐不吃土豆和南瓜，推荐两种"
+      ],
+      "forbidden": [
+        "南瓜",
+        "土豆"
+      ],
+      "allergens": [],
+      "budgets": {},
+      "route": "grounded_recommendation",
+      "selected": [
+        "番茄鸡蛋面",
+        "青菜豆腐汤配米饭"
+      ],
+      "sources": []
+    }
+  },
+  {
+    "history": [],
+    "user": "推荐两道菜，不能用蚕豆",
+    "reply": null,
+    "audit": null
+  },
+  {
+    "history": [],
+    "user": "晚饭推荐两种，只写两行",
+    "reply": "番茄鸡蛋面\n土豆胡萝卜焖饭",
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "晚饭推荐两种，只写两行"
+      ],
+      "forbidden": [],
+      "allergens": [],
+      "budgets": {},
+      "route": "grounded_recommendation",
+      "selected": [
+        "番茄鸡蛋面",
+        "土豆胡萝卜焖饭"
+      ],
+      "sources": []
+    }
+  },
+  {
+    "history": [],
+    "user": "推荐两道午饭，可以吃鸡蛋但不吃肉",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。",
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "推荐两道午饭，可以吃鸡蛋但不吃肉"
+      ],
+      "forbidden": [
+        "肉"
+      ],
+      "allergens": [],
+      "budgets": {},
+      "route": "grounded_recommendation",
+      "selected": [
+        "番茄鸡蛋面",
+        "土豆胡萝卜焖饭"
+      ],
+      "sources": []
+    }
+  }
+]

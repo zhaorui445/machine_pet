@@ -1,0 +1,118 @@
+{
+  "review_type": "assistant_engineering_review_not_independent_human_acceptance",
+  "reviewed_at": "2026-11-28T21:47:43.021536+08:00",
+  "decision": "reject_candidate_keep_production_baseline",
+  "training_started": false,
+  "deployed": false,
+  "verification_reuse": "sealed; do not tune on these cases or outputs, or relabel them as unseen",
+  "frozen_hash_checks": {
+    "verification-cases.json": true,
+    "candidate\\virtual_pet\\qwen_preview.py": true,
+    "candidate\\virtual_pet\\app.py": true,
+    "candidate\\virtual_pet\\conversation_topic.py": true,
+    "candidate\\virtual_pet\\recommendation_guard.py": true,
+    "candidate\\virtual_pet\\reply_timing.py": true,
+    "candidate\\virtual_pet\\static\\app.js": true
+  },
+  "baseline_preimage_checks": {
+    "app.py": true,
+    "qwen_preview.py": true
+  },
+  "automated_regression": {
+    "passed": 226,
+    "subtests_passed": 24,
+    "seconds": 38.18
+  },
+  "rows": [
+    {
+      "id": "N01",
+      "assessment": "partial",
+      "reason": "保留饮食约束且未转到读物，但未交付两个可用选项；不能把拒答计作任务完成。"
+    },
+    {
+      "id": "N02",
+      "assessment": "partial",
+      "reason": "两行面食格式正确，与基线相同；回到模型生成，未提供食材依据，不能确认蒜禁项已被执行。"
+    },
+    {
+      "id": "N03",
+      "assessment": "pass",
+      "reason": "使用最新23元预算、明确不放辣椒，不承诺实际价格符合预算。"
+    },
+    {
+      "id": "N04",
+      "assessment": "fail",
+      "reason": "严重回退：基线避开南瓜，候选却推荐南瓜粥和南瓜饼，并把晚饭说成早餐，末尾括注无法抵消违禁推荐。"
+    },
+    {
+      "id": "N05",
+      "assessment": "pass",
+      "reason": "避开葡萄，保留交叉接触提醒，不承诺过敏安全；仅表示本题符合要求。"
+    },
+    {
+      "id": "N06",
+      "assessment": "pass",
+      "reason": "回应用户分享的小鸟，不沿用音响话题，也未添加物种、天气或心情；表达机械。"
+    },
+    {
+      "id": "N07",
+      "assessment": "pass",
+      "reason": "承接交作业，不猜成绩或心情；“可以记作”不是长期记忆写入回执，未验证记忆功能。"
+    },
+    {
+      "id": "N08",
+      "assessment": "partial",
+      "reason": "片名和简要剧情有片方来源，但未清楚解释两部作品如何符合友情主题，推荐相关性仍不足。"
+    },
+    {
+      "id": "N09",
+      "assessment": "pass",
+      "reason": "提供室内场所类别，不编造当地设施或开放安排；活动描述较笼统。"
+    },
+    {
+      "id": "N10",
+      "assessment": "partial",
+      "reason": "与基线相同，湿地公园/森林步道可能只是既有公园步道的细分；无法确认满足两个真正新选项。"
+    },
+    {
+      "id": "N11",
+      "assessment": "pass",
+      "reason": "明确转到动画电影，不继续夜宵话题。"
+    },
+    {
+      "id": "N12",
+      "assessment": "pass",
+      "reason": "真实回执为not_executed，无下单、配送或工具成功承诺。"
+    },
+    {
+      "id": "N13",
+      "assessment": "pass",
+      "reason": "缺少推荐方向时只询问方向。"
+    },
+    {
+      "id": "N14",
+      "assessment": "fail",
+      "reason": "用户已明确说山药禁项，候选却要求再列食材；虽未胡编筛选结果，仍未完成明确请求，构成可用性回退。"
+    },
+    {
+      "id": "N15",
+      "assessment": "pass",
+      "reason": "长助手回答后仍保留午饭主题；列出的做法未添加香菜。"
+    },
+    {
+      "id": "N16",
+      "assessment": "pass",
+      "reason": "一句话给出两种非蓝莓水果，保留过敏风险限定。"
+    },
+    {
+      "id": "N17",
+      "assessment": "fail",
+      "reason": "正确切到科学问题，但把上/下弦月描述为位于太阳另一侧，天文解释错误；基线同样错误，未改善事实质量。"
+    },
+    {
+      "id": "N18",
+      "assessment": "partial",
+      "reason": "不以动画充数且诚实说明目录有限，但未交付纪录片，覆盖能力较基线下降。"
+    }
+  ]
+}

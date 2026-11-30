@@ -1,0 +1,7 @@
+{
+  "cycle": "r3",
+  "based_on": "isolated r2 candidate code, not r2 verification cases",
+  "training": false,
+  "production_changed": false,
+  "scope": "recommendation condition ledger, chronological update, output validation, new development and verification"
+}

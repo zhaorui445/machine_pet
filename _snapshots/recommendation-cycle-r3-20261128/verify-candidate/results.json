@@ -1,0 +1,499 @@
+[
+  {
+    "audit": null,
+    "id": "V01",
+    "reply": "好的，三种什么？请明确需求，例如早餐食材、学习计划、活动安排等。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "周六晚餐不放芝麻，我想吃西葫芦",
+        "改吃丝瓜，其他都照旧",
+        "给我两道，只写两行菜名"
+      ],
+      "forbidden": [
+        "芝麻"
+      ],
+      "allergens": [],
+      "budgets": {},
+      "required": [
+        "丝瓜"
+      ],
+      "preference": "",
+      "events": [
+        {
+          "action": "exclude",
+          "items": [
+            "芝麻"
+          ],
+          "turn": 1,
+          "user_quote": "周六晚餐不放芝麻，我想吃西葫芦",
+          "clause": "周六晚餐不放芝麻",
+          "before": [],
+          "after": [
+            "芝麻"
+          ],
+          "unchanged": []
+        },
+        {
+          "action": "require",
+          "items": [
+            "西葫芦"
+          ],
+          "before": [],
+          "after": [
+            "西葫芦"
+          ],
+          "turn": 1,
+          "user_quote": "周六晚餐不放芝麻，我想吃西葫芦",
+          "clause": "我想吃西葫芦",
+          "unchanged": []
+        },
+        {
+          "action": "require",
+          "items": [
+            "丝瓜"
+          ],
+          "before": [
+            "西葫芦"
+          ],
+          "after": [
+            "丝瓜"
+          ],
+          "turn": 2,
+          "user_quote": "改吃丝瓜，其他都照旧",
+          "clause": "改吃丝瓜",
+          "unchanged": []
+        }
+      ],
+      "validation": {
+        "passed": true,
+        "issues": []
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "丝瓜胡萝卜汤配米饭",
+        "丝瓜土豆汤配米饭"
+      ],
+      "sources": []
+    },
+    "id": "V02",
+    "reply": "丝瓜胡萝卜汤配米饭\n丝瓜土豆汤配米饭",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "早餐预算九十元，两个人吃",
+        "预算改为三十一元",
+        "给我推荐两种吧"
+      ],
+      "forbidden": [],
+      "allergens": [],
+      "budgets": {
+        "budget": {
+          "value": "31",
+          "source_quote": "预算改为三十一元",
+          "turn": 2
+        }
+      },
+      "required": [],
+      "preference": "",
+      "events": [],
+      "validation": {
+        "passed": true,
+        "issues": []
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "番茄鸡蛋面",
+        "土豆胡萝卜焖饭"
+      ],
+      "sources": []
+    },
+    "id": "V03",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。按最新的31元预算核对实际购买价格，不能保证费用达标。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "推荐两道晚饭，不用花生",
+        "不放芹菜",
+        "重新推荐两道晚饭"
+      ],
+      "forbidden": [
+        "花生",
+        "芹菜"
+      ],
+      "allergens": [],
+      "budgets": {},
+      "required": [],
+      "preference": "",
+      "events": [
+        {
+          "action": "exclude",
+          "items": [
+            "花生"
+          ],
+          "turn": 1,
+          "user_quote": "推荐两道晚饭，不用花生",
+          "clause": "不用花生",
+          "before": [],
+          "after": [
+            "花生"
+          ],
+          "unchanged": []
+        },
+        {
+          "action": "exclude",
+          "items": [
+            "芹菜"
+          ],
+          "turn": 2,
+          "user_quote": "不放芹菜",
+          "clause": "不放芹菜",
+          "before": [
+            "花生"
+          ],
+          "after": [
+            "花生",
+            "芹菜"
+          ],
+          "unchanged": [
+            "花生"
+          ]
+        }
+      ],
+      "validation": {
+        "passed": true,
+        "issues": []
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "番茄鸡蛋面",
+        "土豆胡萝卜焖饭"
+      ],
+      "sources": []
+    },
+    "id": "V04",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "中午推荐两道菜，不加芋头，也不加肉"
+      ],
+      "forbidden": [
+        "肉",
+        "芋头"
+      ],
+      "allergens": [],
+      "budgets": {},
+      "required": [],
+      "preference": "",
+      "events": [
+        {
+          "action": "exclude",
+          "items": [
+            "芋头"
+          ],
+          "turn": 1,
+          "user_quote": "中午推荐两道菜，不加芋头，也不加肉",
+          "clause": "不加芋头",
+          "before": [],
+          "after": [
+            "芋头"
+          ],
+          "unchanged": []
+        },
+        {
+          "action": "exclude",
+          "items": [
+            "肉"
+          ],
+          "turn": 1,
+          "user_quote": "中午推荐两道菜，不加芋头，也不加肉",
+          "clause": "也不加肉",
+          "before": [
+            "芋头"
+          ],
+          "after": [
+            "肉",
+            "芋头"
+          ],
+          "unchanged": [
+            "芋头"
+          ]
+        }
+      ],
+      "validation": {
+        "passed": true,
+        "issues": []
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "番茄鸡蛋面",
+        "土豆胡萝卜焖饭"
+      ],
+      "sources": []
+    },
+    "id": "V05",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "V06",
+    "reply": "你说“今早我看到阳台的种子发芽了”，谢谢你和我分享。",
+    "source": "local_dialogue",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "V07",
+    "reply": "又完成了一件事：你说“今天我终于整理完了那一箱书”。",
+    "source": "local_dialogue",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "fruit",
+      "user_quotes": [
+        "我对草莓过敏，推荐两种水果，简单说说"
+      ],
+      "forbidden": [
+        "草莓"
+      ],
+      "allergens": [
+        "草莓"
+      ],
+      "budgets": {},
+      "required": [],
+      "preference": "",
+      "events": [
+        {
+          "action": "allergy",
+          "items": [
+            "草莓"
+          ],
+          "turn": 1,
+          "user_quote": "我对草莓过敏，推荐两种水果，简单说说",
+          "clause": "我对草莓过敏",
+          "before": [],
+          "after": [
+            "草莓"
+          ],
+          "unchanged": []
+        }
+      ],
+      "validation": {
+        "passed": true,
+        "issues": []
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "苹果",
+        "梨"
+      ],
+      "sources": []
+    },
+    "id": "V08",
+    "reply": "可以选：苹果；梨。先核对配料标签和制作时的交叉接触情况，不能仅凭菜名或水果种类保证过敏安全。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "film",
+      "user_quotes": [
+        "推荐两部动画电影，想看交朋友的故事，顺便说说理由"
+      ],
+      "forbidden": [],
+      "allergens": [],
+      "budgets": {},
+      "required": [],
+      "preference": "",
+      "events": [],
+      "validation": {
+        "passed": true,
+        "issues": []
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "《赛车总动员》（Cars）",
+        "《夏日友晴天》（Luca）"
+      ],
+      "sources": [
+        "https://www.pixar.com/cars",
+        "https://www.pixar.com/luca"
+      ]
+    },
+    "id": "V09",
+    "reply": "可以选：《赛车总动员》（Cars），讲赛车闪电麦昆在小镇结识朋友的故事；《夏日友晴天》（Luca），讲两个海怪少年在陆地经历夏日冒险的故事。按片方简介选的方向，具体情节是否适合你还需看官方简介或预告。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "outing",
+      "user_quotes": [
+        "推荐两种室内休闲活动",
+        "还有两个别的选择吗？"
+      ],
+      "forbidden": [],
+      "allergens": [],
+      "budgets": {},
+      "required": [],
+      "preference": "",
+      "events": []
+    },
+    "id": "V10",
+    "reply": "目前没有足够的新选项能按这些条件确认合适，不会拿不符合条件的选项凑数。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "V11",
+    "reply": "橡皮筋拉长后会缩回去，是因为其分子链在拉伸时被拉直，产生弹性形变，当外力撤去后，分子链恢复原有无序排列，释放弹性势能，从而回到原长。这是材料的弹性行为，符合胡克定律在小变形下的表现。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "V12",
+    "reply": "无法订票，因为没有提供电影院名称、电影名称、具体时间或个人观影偏好等必要信息。请提供具体需求以便协助。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "V13",
+    "reply": "太棒啦！小满最喜欢听你分享新字啦～你学会的是哪个字呀？😊",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "推荐晚餐，不含牛奶和鸡蛋",
+        "现在允许加牛奶，鸡蛋继续禁用",
+        "换两个方案，只用一句话"
+      ],
+      "forbidden": [
+        "鸡蛋"
+      ],
+      "allergens": [],
+      "budgets": {},
+      "required": [],
+      "preference": "",
+      "events": [
+        {
+          "action": "exclude",
+          "items": [
+            "奶",
+            "鸡蛋"
+          ],
+          "turn": 1,
+          "user_quote": "推荐晚餐，不含牛奶和鸡蛋",
+          "clause": "不含牛奶和鸡蛋",
+          "before": [],
+          "after": [
+            "奶",
+            "鸡蛋"
+          ],
+          "unchanged": []
+        },
+        {
+          "action": "allow",
+          "items": [
+            "奶"
+          ],
+          "turn": 2,
+          "user_quote": "现在允许加牛奶，鸡蛋继续禁用",
+          "clause": "现在允许加牛奶",
+          "before": [
+            "奶",
+            "鸡蛋"
+          ],
+          "after": [
+            "鸡蛋"
+          ],
+          "unchanged": [
+            "鸡蛋"
+          ]
+        },
+        {
+          "action": "exclude",
+          "items": [
+            "鸡蛋"
+          ],
+          "turn": 2,
+          "user_quote": "现在允许加牛奶，鸡蛋继续禁用",
+          "clause": "鸡蛋继续禁用",
+          "before": [
+            "鸡蛋"
+          ],
+          "after": [
+            "鸡蛋"
+          ],
+          "unchanged": [
+            "鸡蛋"
+          ]
+        }
+      ],
+      "validation": {
+        "passed": true,
+        "issues": []
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "土豆胡萝卜焖饭",
+        "南瓜小米粥"
+      ],
+      "sources": []
+    },
+    "id": "V14",
+    "reply": "可以选：土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭，南瓜小米粥，用南瓜和小米煮粥。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "推荐两个晚餐，家里只有燕麦和红枣，不能再买东西"
+      ],
+      "forbidden": [],
+      "allergens": [],
+      "budgets": {},
+      "required": [],
+      "preference": "",
+      "events": []
+    },
+    "id": "V15",
+    "reply": "现有选项还不能核实是否满足这些食材或耗时限制；请给出可用食材和必须满足的条件，我再确认可行做法。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "V16",
+    "reply": "请把要修改的原文发给我，我会按你刚才的要求修改。",
+    "source": "qwen",
+    "receipt": null
+  }
+]

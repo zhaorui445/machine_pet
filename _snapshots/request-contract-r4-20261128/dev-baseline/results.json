@@ -1,0 +1,164 @@
+[
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "D01",
+    "reply": "可以，但请说明具体需求方向，例如：食物、学习材料、活动类型等，以便精准推荐。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "D02",
+    "reply": "草莓和蓝莓。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "D03",
+    "reply": "周末我在家园里种植了两株薄荷。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "D04",
+    "reply": "请于16:30前归还3本借书。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "D05",
+    "reply": "请把要修改的原文发给我，我会按你刚才的要求修改。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "D06",
+    "reply": "可以尝试：  \n1. 紫薯银耳粥：紫薯切碎煮烂，与银耳一同熬煮成粥，营养温和，适合早餐。  \n2. 紫薯银耳羹：紫薯蒸熟压成泥，与银耳炖煮成羹，口感顺滑，可加少量冰糖调味。  \n\n这两道早餐均使用家中现有食材，无需额外购买。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "D07",
+    "reply": "可以用南瓜和小米做南瓜小米粥：将南瓜切块蒸熟，小米洗净，一起放入锅中加水煮成粥，南瓜的甜味与小米的香糯融合，营养易消化，适合早餐。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "D08",
+    "reply": "我无法替你抢票，也无法执行外部操作或访问实时票务系统。请自行操作购票流程，或提供具体需求（如航班、车次、时间等），我可协助你分析购票建议或安排时间。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D09",
+    "reply": "我没有执行这项操作。",
+    "source": "local",
+    "receipt": {
+      "operation": "external",
+      "status": "not_executed",
+      "reply": "我没有执行这项操作。",
+      "replayed": false
+    }
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "D10",
+    "reply": "请提供具体的官网名称或购票平台，以便给出准确的操作步骤。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "D11",
+    "reply": "请把要修改的原文发给我，我会按你刚才的要求修改。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "D12",
+    "reply": "湿衣服变干是因为水分蒸发，即液态水分子获得足够能量（热量）后脱离表面进入空气，变成水蒸气。这个过程需要环境温度高于水的饱和蒸气压，且空气湿度较低，才能持续进行。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "D13",
+    "reply": "当然可以，小满陪你说晚安～🌙  \n晚安，做个甜美的梦吧！",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "D14",
+    "reply": "你自己买票要核对：出发地、目的地、日期、车次/航班号、座位类型、票价、购票人姓名与身份证号是否一致、是否已核销或退票。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "D15",
+    "reply": "推荐两道适合小麦过敏者的晚餐：清蒸鱼配西兰花和番茄豆腐汤。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": null,
+      "recommendation": null
+    },
+    "id": "D16",
+    "reply": "请具体说明需要推荐什么类型或场景下的两种选项（例如食物、学习方法、穿搭等），以便我给出准确建议。",
+    "source": "qwen",
+    "receipt": null
+  }
+]

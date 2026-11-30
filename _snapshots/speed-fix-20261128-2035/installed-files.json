@@ -1,0 +1,8 @@
+{
+  "virtual_pet/desktop.pyw": "cdc9afce74b00ebd6f539b58ab46fb13db135f0c062931a4c5f607959be65435",
+  "virtual_pet/app.py": "14a3533e046691cdbc9062f6b1d7a932805ff9c85fb99c94030d86d8b03c3a82",
+  "virtual_pet/static/app.js": "e9dd9934df1eb8e85d9869596bd56d27d63c0c1068ddc74898e0a8b1d7201845",
+  "virtual_pet/qwen_preview.py": "625eb35b023763df17cc1afeacca65a0e5bc27c6d7b7e40810765cc394ec768b",
+  "petlm/try_current_chat.py": "da89c494387ad0246fa4196a0b3ef532fbfcade36af042b97894a1f6df1f0d1f",
+  "petlm/inference_cache.py": "044f24ed706036a145442b6df248e42fad8f73d085809afc476b54ad130dfae7"
+}

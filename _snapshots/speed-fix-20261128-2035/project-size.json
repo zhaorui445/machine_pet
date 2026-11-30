@@ -1,0 +1,55 @@
+{
+  "total_bytes": 224918138445,
+  "folders": {
+    "(root files)": {
+      "bytes": 92426,
+      "files": 31
+    },
+    ".pytest_cache": {
+      "bytes": 1278453,
+      "files": 5
+    },
+    ".venv": {
+      "bytes": 4770562007,
+      "files": 25825
+    },
+    ".vscode": {
+      "bytes": 6940,
+      "files": 4
+    },
+    "configs": {
+      "bytes": 3774,
+      "files": 15
+    },
+    "data": {
+      "bytes": 217408473307,
+      "files": 39962
+    },
+    "petlm": {
+      "bytes": 5876940,
+      "files": 415
+    },
+    "tests": {
+      "bytes": 2033173,
+      "files": 318
+    },
+    "virtual_pet": {
+      "bytes": 2698772,
+      "files": 235
+    },
+    "_legacy": {
+      "bytes": 192813,
+      "files": 32
+    },
+    "_snapshots": {
+      "bytes": 1539789,
+      "files": 120
+    },
+    "_transfer-quarantine": {
+      "bytes": 2725380051,
+      "files": 1
+    }
+  },
+  "errors": [],
+  "seconds": 45.3
+}

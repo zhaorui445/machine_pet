@@ -1,0 +1,47 @@
+:root {
+  color-scheme: dark;
+  font-family: "Microsoft YaHei UI", "PingFang SC", system-ui, sans-serif;
+  color: #e7f6e9;
+  background: #131c1a;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; }
+header { display: flex; align-items: center; gap: 20px; padding: 22px 30px; }
+a { color: #c5ead2; text-decoration: none; font-size: 22px; }
+#connection { margin-left: auto; color: #a2b5a9; font-size: 13px; }
+button { font: inherit; color: #d3ecd9; border: 1px solid #3b5047; border-radius: 14px; background: #202f28; padding: 12px 22px; cursor: pointer; }
+button:hover { background: #314c3d; }
+button:focus-visible, a:focus-visible { outline: 3px solid #b6ebca; outline-offset: 4px; }
+button:disabled { opacity: .4; cursor: wait; }
+main { display: grid; justify-items: center; padding: 3vh 20px 30px; }
+.screen { position: relative; width: min(560px, 85vw); aspect-ratio: 1.5; border-radius: 38%; background: #203b30; box-shadow: 0 18px 90px #09130f; overflow: hidden; }
+.face { position: absolute; inset: 0; animation: breathe 4s ease-in-out infinite; }
+.eyes { position: absolute; top: 32%; left: 23%; right: 23%; display: flex; justify-content: space-between; height: 23%; }
+.eye { width: 19%; height: 100%; border-radius: 45%; background: #c0f7cf; box-shadow: 0 0 24px #6cad7a55; transform-origin: center; animation: blink 6s infinite; }
+.mouth { position: absolute; width: 14%; height: 8%; top: 65%; left: 43%; border: 5px solid #c0f7cf; border-top: 0; border-radius: 0 0 40px 40px; }
+.cheek { position: absolute; width: 12%; height: 4%; border-radius: 50%; top: 61%; background: #cc9c8f; opacity: .5; }
+.left { left: 16%; } .right { right: 16%; }
+#expression { margin: 30px 0 7px; font-size: 26px; font-weight: 500; }
+.hint { margin: 0; font-size: 14px; color: #99afa1; }
+.buttons { display: flex; gap: 14px; margin-top: 30px; }
+#feedback { min-height: 20px; color: #99afa1; font-size: 12px; margin-top: 22px; }
+[data-expression="listening"] .eye { transform: scaleY(1.25); animation: none; }
+[data-expression="listening"] { outline: 3px solid #8acba6; outline-offset: 8px; }
+[data-expression="thinking"] .eyes { animation: glance 2s ease-in-out infinite; }
+[data-expression="speaking"] .mouth { animation: speak .35s ease-in-out infinite alternate; background: #c0f7cf; }
+[data-expression="happy"] .face { animation: nod .6s ease-in-out 3; }
+[data-expression="happy"] .eye { transform: scaleY(.4); animation: none; border-radius: 60% 60% 20% 20%; }
+[data-expression="resting"] .eye { transform: scaleY(.1); animation: none; }
+[data-expression="resting"] .mouth { transform: scale(.65); }
+[data-expression="alert"] { background: #5a482b; }
+[data-expression="alert"] .eye { animation: pulse .7s ease-in-out infinite alternate; }
+[data-expression="error"] .eye, [data-expression="disconnected"] .eye { transform: scaleY(.4); animation: none; }
+[data-expression="disconnected"] { opacity: .5; }
+@keyframes breathe { 50% { transform: translateY(-4px); } }
+@keyframes blink { 0%, 44%, 48%, 100% { transform: scaleY(1); } 46% { transform: scaleY(.12); } }
+@keyframes speak { to { transform: scaleY(1.8); } }
+@keyframes nod { 50% { transform: translateY(10px) rotate(-3deg); } }
+@keyframes glance { 50% { transform: translateX(14px); } }
+@keyframes pulse { to { opacity: .45; } }
+@media (max-width: 420px) { header { padding: 16px; gap: 12px; } button { padding: 10px 16px; } main { padding-top: 8vh; } }
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }

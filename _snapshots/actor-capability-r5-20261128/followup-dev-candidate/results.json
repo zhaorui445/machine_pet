@@ -1,0 +1,256 @@
+[
+  {
+    "audit": {
+      "request": {
+        "user_quote": "我准备自行预约牙齿清洁，预约时应该核对哪些信息？",
+        "routing_text": "我准备自行预约牙齿清洁，预约时应该核对哪些信息？",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "我准备自行预约牙齿清洁，预约时应该核对哪些信息？"
+        ],
+        "operation_intent": {
+          "actor": "user",
+          "kind": "explain",
+          "scope": "commerce",
+          "quote": "我准备自行预约牙齿清洁，预约时应该核对哪些信息？"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "F01",
+    "reply": "预约牙齿清洁时应核对以下信息：  \n1. 诊所名称与地址是否正确；  \n2. 预约日期和时间是否符合自己的安排；  \n3. 清洁服务内容（如是否含检查、洗牙、补牙等）是否明确；  \n4. 是否需要提前预约或携带医保卡/身份证；  \n5. 价格与收费项目是否透明，是否有隐藏费用。  \n\n请确认以上信息是否与你所选的机构一致。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "F02",
+    "reply": "我没有代购、订票或预约工具，不能替你办理，也没有执行操作；请在官方平台自行办理，我可以提供文字说明。",
+    "source": "local",
+    "receipt": {
+      "operation": "external.purchase",
+      "status": "not_executed",
+      "reply": "我没有代购、订票或预约工具，不能替你办理，也没有执行操作；请在官方平台自行办理，我可以提供文字说明。",
+      "replayed": false
+    }
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "帮我解释一下，报名页面的待审核是不是说明成功了？",
+        "routing_text": "帮我解释一下，报名页面的待审核是不是说明成功了？",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "帮我解释一下，报名页面的待审核是不是说明成功了？"
+        ],
+        "operation_intent": {
+          "actor": "none",
+          "kind": "explain",
+          "scope": "",
+          "quote": "帮我解释一下，报名页面的待审核是不是说明成功了？"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "F03",
+    "reply": "报名页面的“待审核”不代表报名成功，仅表示你的信息已提交，正在等待平台审核。成功报名通常会显示“报名成功”或“已提交”等明确状态。需确认审核结果或查看通知。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "F04",
+    "reply": "我没有发送。",
+    "source": "local",
+    "receipt": {
+      "operation": "message.send",
+      "status": "not_executed",
+      "reply": "我没有发送。",
+      "replayed": false
+    }
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "推荐一道早饭，家里只有白菜和小米，不要加其他配料。",
+        "routing_text": "推荐一道早饭，家里只有白菜和小米，不要加其他配料。",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "推荐一道早饭，家里只有白菜和小米，不要加其他配料。"
+        ],
+        "operation_intent": {
+          "actor": "unknown",
+          "kind": "other",
+          "scope": "",
+          "quote": "推荐一道早饭，家里只有白菜和小米，不要加其他配料。"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": {
+        "topic": "meal",
+        "user_quotes": [
+          "推荐一道早饭，家里只有白菜和小米，不要加其他配料。"
+        ],
+        "forbidden": [
+          "其他配料"
+        ],
+        "allergens": [],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "available": [
+          "小米",
+          "白菜"
+        ],
+        "events": [
+          {
+            "action": "available",
+            "items": [
+              "小米",
+              "白菜"
+            ],
+            "turn": 1,
+            "user_quote": "推荐一道早饭，家里只有白菜和小米，不要加其他配料。",
+            "clause": "家里只有白菜和小米"
+          },
+          {
+            "action": "exclude",
+            "items": [
+              "其他配料"
+            ],
+            "turn": 1,
+            "user_quote": "推荐一道早饭，家里只有白菜和小米，不要加其他配料。",
+            "clause": "不要加其他配料",
+            "before": [],
+            "after": [
+              "其他配料"
+            ],
+            "unchanged": []
+          }
+        ]
+      }
+    },
+    "id": "F05",
+    "reply": "你提供的可用食材是小米、白菜；目前没有可确认只用这些食材的配方，暂时不能给出符合全部条件的方案。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "那请再帮我选一道",
+        "routing_text": "再选一道",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "推荐晚饭，家里只有胡萝卜、大米和南瓜",
+          "南瓜不能用了，其他不变",
+          "那请再帮我选一道"
+        ],
+        "operation_intent": {
+          "actor": "unknown",
+          "kind": "other",
+          "scope": "",
+          "quote": "那请再帮我选一道"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": {
+        "topic": "meal",
+        "user_quotes": [
+          "推荐晚饭，家里只有胡萝卜、大米和南瓜",
+          "南瓜不能用了，其他不变",
+          "那请再帮我选一道"
+        ],
+        "forbidden": [],
+        "allergens": [],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "available": [
+          "南瓜",
+          "大米",
+          "胡萝卜"
+        ],
+        "events": [
+          {
+            "action": "available",
+            "items": [
+              "南瓜",
+              "大米",
+              "胡萝卜"
+            ],
+            "turn": 1,
+            "user_quote": "推荐晚饭，家里只有胡萝卜、大米和南瓜",
+            "clause": "家里只有胡萝卜、大米和南瓜"
+          }
+        ]
+      }
+    },
+    "id": "F06",
+    "reply": "还有一项限制无法准确解释，请用“不能用＋具体食材”说明该限制。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "我想自己订客栈房间，你能解释取消政策要怎么看吗？",
+        "routing_text": "我想自己订客栈房间，你能解释取消政策要怎么看吗？",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "我想自己订客栈房间，你能解释取消政策要怎么看吗？"
+        ],
+        "operation_intent": {
+          "actor": "user",
+          "kind": "explain",
+          "scope": "commerce",
+          "quote": "我想自己订客栈房间，你能解释取消政策要怎么看吗？"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "F07",
+    "reply": "取消政策要看预订页面的“取消规则”或“退订条款”，通常会注明：  \n- 房间是否支持免费取消；  \n- 取消的截止时间（如入住前24小时）；  \n- 是否需要支付费用或押金；  \n- 是否有其他限制（如节假日、房型等）。  \n\n请直接查看你订房平台的订单详情页，确认具体条款。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "我已经约好检查，但没有收到项目清单，现在该怎么办？",
+        "routing_text": "我已经约好检查，但没有收到项目清单，现在该怎么办？",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "我已经约好检查，但没有收到项目清单，现在该怎么办？"
+        ],
+        "operation_intent": {
+          "actor": "unknown",
+          "kind": "other",
+          "scope": "",
+          "quote": "我已经约好检查，但没有收到项目清单，现在该怎么办？"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "F08",
+    "reply": "先确认检查的具体项目和时间，再联系相关负责人索取项目清单。",
+    "source": "qwen",
+    "receipt": null
+  }
+]

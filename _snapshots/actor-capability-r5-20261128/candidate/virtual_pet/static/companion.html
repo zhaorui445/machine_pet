@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="pet-token" content="__PET_TOKEN__">
+  <title>小满 · 桌面表情</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/companion.css">
+  <script src="/companion.js" defer></script>
+</head>
+<body>
+  <header><a href="/?desktop=1">小满</a><span id="connection" role="status">正在连接</span><button id="fullscreen" type="button">全屏</button></header>
+  <main>
+    <div class="stage">
+      <button class="screen" id="screen" data-expression="idle" type="button" aria-label="摸摸小满">
+        <span class="face" aria-hidden="true">
+          <span class="brows"><i></i><i></i></span>
+          <span class="gaze"><span class="eyes"><span class="eye"><i class="pupil"></i></span><span class="eye"><i class="pupil"></i></span></span></span>
+          <span class="cheek left"></span><span class="cheek right"></span>
+          <span class="mouth"><i class="tongue"></i></span>
+        </span>
+        <span class="hand" aria-hidden="true"></span>
+        <span class="cookie" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="effects" aria-hidden="true"><i class="heart">♥</i><i class="sparkle">✦</i><i class="note">♪</i><i class="sleep">z z Z</i><i class="thought">•••</i></span>
+      </button>
+    </div>
+    <p id="expression" aria-live="polite">今天想玩点什么？</p>
+    <p class="hint">移动鼠标看它的眼神，轻点脸颊摸摸头。</p>
+    <div class="buttons" role="group" aria-label="互动按钮">
+      <button type="button" data-button="hello">打招呼</button>
+      <button type="button" data-button="touch">摸摸头</button>
+      <button type="button" data-button="snack">吃点心</button>
+      <button type="button" data-button="tease">逗一逗</button>
+      <button type="button" data-button="dance">跳个舞</button>
+      <button type="button" data-button="rest">休息</button>
+      <button type="button" data-button="wake">唤醒</button>
+    </div>
+    <p id="feedback" role="status"></p>
+    <footer>电脑端模拟 · 语音和提醒表情与聊天窗口同步</footer>
+  </main>
+</body>
+</html>

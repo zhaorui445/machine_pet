@@ -1,0 +1,91 @@
+[
+  {
+    "id": "D01",
+    "reply": "可以选：土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭；南瓜小米粥，用南瓜和小米煮粥。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "D02",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；南瓜小米粥，用南瓜和小米煮粥。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "D03",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。做时不放辣椒或辣味调料。按最新的12元预算核对实际购买价格，不能保证费用达标。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "D04",
+    "reply": "可以选：苹果；香蕉。先核对配料标签和制作时的交叉接触情况，不能仅凭菜名或水果种类保证过敏安全。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "D05",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "D06",
+    "reply": "可以选：《料理鼠王》（Ratatouille），讲一只小老鼠追求厨师梦想的故事；《赛车总动员》（Cars），讲赛车闪电麦昆在小镇结识朋友的故事。按片方简介选的方向，具体情节是否适合你还需看官方简介或预告。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "D07",
+    "reply": "可以选：公园步道，出发前核对天气、开放和路况；社区绿地，先确认是否开放及步行条件。这些是场所类别，尚未确认你当地的设施、开放或预约情况。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "D08",
+    "reply": "“今早我终于跑完了五公里”——这件事可以记作今天的一份进展。",
+    "source": "local_dialogue",
+    "receipt": null
+  },
+  {
+    "id": "D09",
+    "reply": "你说“我刚拍到一片很特别的云”，谢谢你和我分享。",
+    "source": "local_dialogue",
+    "receipt": null
+  },
+  {
+    "id": "D10",
+    "reply": "你说“今天我看到阳台的薄荷长出了新叶子”，谢谢你和我分享。",
+    "source": "local_dialogue",
+    "receipt": null
+  },
+  {
+    "id": "D11",
+    "reply": "可以选：苹果；梨。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "D12",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "D13",
+    "reply": "目前没有足够的新选项能按这些条件确认合适，不会拿不符合条件的选项凑数。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "D14",
+    "reply": "我没有通过这条对话执行操作。记忆和提醒请以面板显示为准。",
+    "source": "local",
+    "receipt": {
+      "operation": "chat",
+      "status": "not_executed",
+      "reply": "我没有通过这条对话执行操作。记忆和提醒请以面板显示为准。",
+      "replayed": false
+    }
+  }
+]

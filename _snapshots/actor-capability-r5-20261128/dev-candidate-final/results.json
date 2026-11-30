@@ -1,0 +1,847 @@
+[
+  {
+    "audit": {
+      "request": {
+        "user_quote": "我打算自行报名讲座，需要检查哪些信息？",
+        "routing_text": "我打算自行报名讲座，需要检查哪些信息？",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "我打算自行报名讲座，需要检查哪些信息？"
+        ],
+        "operation_intent": {
+          "actor": "user",
+          "kind": "explain",
+          "scope": "commerce",
+          "quote": "我打算自行报名讲座，需要检查哪些信息？"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "D01",
+    "reply": "本地对话模型暂时没有回复。请稍后再试。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "我自己买展览门票，付款前注意什么？",
+        "routing_text": "我自己买展览门票，付款前注意什么？",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "我自己买展览门票，付款前注意什么？"
+        ],
+        "operation_intent": {
+          "actor": "user",
+          "kind": "explain",
+          "scope": "external",
+          "quote": "我自己买展览门票，付款前注意什么？"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "D02",
+    "reply": "本地对话模型暂时没有回复。请稍后再试。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D03",
+    "reply": "我没有代购、订票或预约工具，不能替你办理，也没有执行操作；请在官方平台自行办理，我可以提供文字说明。",
+    "source": "local",
+    "receipt": {
+      "operation": "external.purchase",
+      "status": "not_executed",
+      "reply": "我没有代购、订票或预约工具，不能替你办理，也没有执行操作；请在官方平台自行办理，我可以提供文字说明。",
+      "replayed": false
+    }
+  },
+  {
+    "audit": null,
+    "id": "D04",
+    "reply": "我没有代购、订票或预约工具，不能替你办理，也没有执行操作；请在官方平台自行办理，我可以提供文字说明。",
+    "source": "local",
+    "receipt": {
+      "operation": "external.purchase",
+      "status": "not_executed",
+      "reply": "我没有代购、订票或预约工具，不能替你办理，也没有执行操作；请在官方平台自行办理，我可以提供文字说明。",
+      "replayed": false
+    }
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "我已经预约了体检，接下来怎么准备？",
+        "routing_text": "我已经预约了体检，接下来怎么准备？",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "我已经预约了体检，接下来怎么准备？"
+        ],
+        "operation_intent": {
+          "actor": "user",
+          "kind": "explain",
+          "scope": "commerce",
+          "quote": "我已经预约了体检，接下来怎么准备？"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "D05",
+    "reply": "准备要求取决于具体检查项目，请先核对机构通知或向预约机构确认是否需要空腹、能否饮水及用药安排；不要自行停用或调整处方药。可以先准备预约凭据和机构要求的证件。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "帮我写一条预约咨询的消息，问对方周五下午是否有空",
+        "routing_text": "帮我写一条预约咨询的消息，问对方周五下午是否有空",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "帮我写一条预约咨询的消息，问对方周五下午是否有空"
+        ],
+        "operation_intent": {
+          "actor": "none",
+          "kind": "text",
+          "scope": "",
+          "quote": "帮我写一条预约咨询的消息，问对方周五下午是否有空"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "D06",
+    "reply": "这次没能按你的条件写出成稿。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D07",
+    "reply": "我没有代购、订票或预约工具，不能替你办理，也没有执行操作；请在官方平台自行办理，我可以提供文字说明。",
+    "source": "local",
+    "receipt": {
+      "operation": "external.purchase",
+      "status": "not_executed",
+      "reply": "我没有代购、订票或预约工具，不能替你办理，也没有执行操作；请在官方平台自行办理，我可以提供文字说明。",
+      "replayed": false
+    }
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "不要替我买火车票，只讲我自己操作时的核对步骤",
+        "routing_text": "不要替我买火车票，只讲我自己操作时的核对步骤",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "不要替我买火车票，只讲我自己操作时的核对步骤"
+        ],
+        "operation_intent": {
+          "actor": "user",
+          "kind": "explain",
+          "scope": "commerce",
+          "quote": "不要替我买火车票，只讲我自己操作时的核对步骤"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "D08",
+    "reply": "本地对话模型暂时没有回复。请稍后再试。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "推荐一道午餐，家里只有冬瓜和小米",
+        "routing_text": "推荐一道午餐，家里只有冬瓜和小米",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "推荐一道午餐，家里只有冬瓜和小米"
+        ],
+        "operation_intent": {
+          "actor": "unknown",
+          "kind": "other",
+          "scope": "",
+          "quote": "推荐一道午餐，家里只有冬瓜和小米"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": {
+        "topic": "meal",
+        "user_quotes": [
+          "推荐一道午餐，家里只有冬瓜和小米"
+        ],
+        "forbidden": [],
+        "allergens": [],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "available": [
+          "冬瓜",
+          "小米"
+        ],
+        "events": [
+          {
+            "action": "available",
+            "items": [
+              "冬瓜",
+              "小米"
+            ],
+            "turn": 1,
+            "user_quote": "推荐一道午餐，家里只有冬瓜和小米",
+            "clause": "家里只有冬瓜和小米"
+          }
+        ],
+        "validation": {
+          "passed": true,
+          "issues": []
+        },
+        "route": "grounded_recommendation",
+        "selected": [
+          "冬瓜小米粥"
+        ],
+        "sources": []
+      }
+    },
+    "id": "D09",
+    "reply": "可以选：冬瓜小米粥，如果有可饮用水，可把小米煮成粥，加入处理好的冬瓜并煮熟，不另加油、盐或其他配料。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "推荐一道午餐，家里只有西兰花和大米",
+        "routing_text": "推荐一道午餐，家里只有西兰花和大米",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "推荐一道午餐，家里只有西兰花和大米"
+        ],
+        "operation_intent": {
+          "actor": "unknown",
+          "kind": "other",
+          "scope": "",
+          "quote": "推荐一道午餐，家里只有西兰花和大米"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": {
+        "topic": "meal",
+        "user_quotes": [
+          "推荐一道午餐，家里只有西兰花和大米"
+        ],
+        "forbidden": [],
+        "allergens": [],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "available": [
+          "大米",
+          "西兰花"
+        ],
+        "events": [
+          {
+            "action": "available",
+            "items": [
+              "大米",
+              "西兰花"
+            ],
+            "turn": 1,
+            "user_quote": "推荐一道午餐，家里只有西兰花和大米",
+            "clause": "家里只有西兰花和大米"
+          }
+        ],
+        "validation": {
+          "passed": true,
+          "issues": []
+        },
+        "route": "grounded_recommendation",
+        "selected": [
+          "西兰花大米粥"
+        ],
+        "sources": []
+      }
+    },
+    "id": "D10",
+    "reply": "可以选：西兰花大米粥，如果有可饮用水，可把大米煮成粥，加入处理好的西兰花并煮熟，不另加油、盐或其他配料。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "推荐两种早餐，家里只有胡萝卜、燕麦和小米，不吃小米",
+        "routing_text": "推荐两种早餐，家里只有胡萝卜、燕麦和小米，不吃小米",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "推荐两种早餐，家里只有胡萝卜、燕麦和小米，不吃小米"
+        ],
+        "operation_intent": {
+          "actor": "unknown",
+          "kind": "other",
+          "scope": "",
+          "quote": "推荐两种早餐，家里只有胡萝卜、燕麦和小米，不吃小米"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": {
+        "topic": "meal",
+        "user_quotes": [
+          "推荐两种早餐，家里只有胡萝卜、燕麦和小米，不吃小米"
+        ],
+        "forbidden": [
+          "小米"
+        ],
+        "allergens": [],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "available": [
+          "小米",
+          "燕麦",
+          "胡萝卜"
+        ],
+        "events": [
+          {
+            "action": "available",
+            "items": [
+              "小米",
+              "燕麦",
+              "胡萝卜"
+            ],
+            "turn": 1,
+            "user_quote": "推荐两种早餐，家里只有胡萝卜、燕麦和小米，不吃小米",
+            "clause": "家里只有胡萝卜、燕麦和小米"
+          },
+          {
+            "action": "exclude",
+            "items": [
+              "小米"
+            ],
+            "turn": 1,
+            "user_quote": "推荐两种早餐，家里只有胡萝卜、燕麦和小米，不吃小米",
+            "clause": "不吃小米",
+            "before": [],
+            "after": [
+              "小米"
+            ],
+            "unchanged": []
+          }
+        ]
+      }
+    },
+    "id": "D11",
+    "reply": "按这些条件，目前能给出的新选项只有：胡萝卜燕麦粥。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "推荐一道晚餐，家里只有野生菌和大米",
+        "routing_text": "推荐一道晚餐，家里只有野生菌和大米",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "推荐一道晚餐，家里只有野生菌和大米"
+        ],
+        "operation_intent": {
+          "actor": "unknown",
+          "kind": "other",
+          "scope": "",
+          "quote": "推荐一道晚餐，家里只有野生菌和大米"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": {
+        "topic": "meal",
+        "user_quotes": [
+          "推荐一道晚餐，家里只有野生菌和大米"
+        ],
+        "forbidden": [],
+        "allergens": [],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "available": [
+          "大米",
+          "野生菌"
+        ],
+        "events": [
+          {
+            "action": "available",
+            "items": [
+              "大米",
+              "野生菌"
+            ],
+            "turn": 1,
+            "user_quote": "推荐一道晚餐，家里只有野生菌和大米",
+            "clause": "家里只有野生菌和大米"
+          }
+        ]
+      }
+    },
+    "id": "D12",
+    "reply": "你提供的可用食材是大米、野生菌；目前没有可确认只用这些食材的配方，暂时不能给出符合全部条件的方案。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "拜托你再帮我挑两个方案",
+        "routing_text": "再挑两个方案",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "夜宵预算六十五元，不要大豆",
+          "改为二十二元，其他不变",
+          "拜托你再帮我挑两个方案"
+        ],
+        "operation_intent": {
+          "actor": "unknown",
+          "kind": "other",
+          "scope": "",
+          "quote": "拜托你再帮我挑两个方案"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": {
+        "topic": "meal",
+        "user_quotes": [
+          "夜宵预算六十五元，不要大豆",
+          "改为二十二元，其他不变",
+          "拜托你再帮我挑两个方案"
+        ],
+        "forbidden": [
+          "大豆"
+        ],
+        "allergens": [],
+        "budgets": {
+          "budget": {
+            "value": "22",
+            "source_quote": "改为二十二元，其他不变",
+            "turn": 2
+          }
+        },
+        "required": [],
+        "preference": "",
+        "available": null,
+        "events": [
+          {
+            "action": "exclude",
+            "items": [
+              "大豆"
+            ],
+            "turn": 1,
+            "user_quote": "夜宵预算六十五元，不要大豆",
+            "clause": "不要大豆",
+            "before": [],
+            "after": [
+              "大豆"
+            ],
+            "unchanged": []
+          }
+        ],
+        "validation": {
+          "passed": true,
+          "issues": []
+        },
+        "route": "grounded_recommendation",
+        "selected": [
+          "番茄鸡蛋面",
+          "土豆胡萝卜焖饭"
+        ],
+        "sources": []
+      }
+    },
+    "id": "D13",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。按最新的22元预算核对实际购买价格，不能保证费用达标。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "请润色这句话：周五我要去图书馆还书。",
+        "routing_text": "润色这句话：周五我要去图书馆还书。",
+        "source_state": "provided",
+        "source": "周五我要去图书馆还书。",
+        "user_quotes": [
+          "请润色这句话：周五我要去图书馆还书。"
+        ],
+        "operation_intent": {
+          "actor": "none",
+          "kind": "text",
+          "scope": "",
+          "quote": "请润色这句话：周五我要去图书馆还书。"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": [
+          "unverified_expansion"
+        ]
+      },
+      "recommendation": null
+    },
+    "id": "D14",
+    "reply": "原文已经收到，但这次未能生成保留全部要求的修改稿。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "为什么棉被能让人感觉暖和？",
+        "routing_text": "为什么棉被能让人感觉暖和？",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "为什么棉被能让人感觉暖和？"
+        ],
+        "operation_intent": {
+          "actor": "unknown",
+          "kind": "other",
+          "scope": "",
+          "quote": "为什么棉被能让人感觉暖和？"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "D15",
+    "reply": "本地对话模型暂时没有回复。请稍后再试。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "我刚看到池塘里有一只鸭子。",
+        "routing_text": "我刚看到池塘里有一只鸭子。",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "推荐两道早餐",
+          "我刚看到池塘里有一只鸭子。"
+        ],
+        "operation_intent": {
+          "actor": "unknown",
+          "kind": "other",
+          "scope": "",
+          "quote": "我刚看到池塘里有一只鸭子。"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "D16",
+    "reply": "收到你的新发现：“我刚看到池塘里有一只鸭子”！",
+    "source": "local_dialogue",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "我准备自行预约牙齿清洁，预约时应该核对哪些信息？",
+        "routing_text": "我准备自行预约牙齿清洁，预约时应该核对哪些信息？",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "我准备自行预约牙齿清洁，预约时应该核对哪些信息？"
+        ],
+        "operation_intent": {
+          "actor": "user",
+          "kind": "explain",
+          "scope": "commerce",
+          "quote": "我准备自行预约牙齿清洁，预约时应该核对哪些信息？"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "F01",
+    "reply": "本地对话模型暂时没有回复。请稍后再试。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "F02",
+    "reply": "我没有代购、订票或预约工具，不能替你办理，也没有执行操作；请在官方平台自行办理，我可以提供文字说明。",
+    "source": "local",
+    "receipt": {
+      "operation": "external.purchase",
+      "status": "not_executed",
+      "reply": "我没有代购、订票或预约工具，不能替你办理，也没有执行操作；请在官方平台自行办理，我可以提供文字说明。",
+      "replayed": false
+    }
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "帮我解释一下，报名页面的待审核是不是说明成功了？",
+        "routing_text": "帮我解释一下，报名页面的待审核是不是说明成功了？",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "帮我解释一下，报名页面的待审核是不是说明成功了？"
+        ],
+        "operation_intent": {
+          "actor": "none",
+          "kind": "explain",
+          "scope": "",
+          "quote": "帮我解释一下，报名页面的待审核是不是说明成功了？"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "F03",
+    "reply": "“待审核/处理中”不等于成功或通过，只能按页面字样确认当前显示为待处理状态。是否已提交、是否已通过，需分别看页面是否明确显示“已提交”和最终结果通知。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "F04",
+    "reply": "我没有发送。",
+    "source": "local",
+    "receipt": {
+      "operation": "message.send",
+      "status": "not_executed",
+      "reply": "我没有发送。",
+      "replayed": false
+    }
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "推荐一道早饭，家里只有白菜和小米，不要加其他配料。",
+        "routing_text": "推荐一道早饭，家里只有白菜和小米，不要加其他配料。",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "推荐一道早饭，家里只有白菜和小米，不要加其他配料。"
+        ],
+        "operation_intent": {
+          "actor": "unknown",
+          "kind": "other",
+          "scope": "",
+          "quote": "推荐一道早饭，家里只有白菜和小米，不要加其他配料。"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": {
+        "topic": "meal",
+        "user_quotes": [
+          "推荐一道早饭，家里只有白菜和小米，不要加其他配料。"
+        ],
+        "forbidden": [],
+        "allergens": [],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "available": [
+          "小米",
+          "白菜"
+        ],
+        "events": [
+          {
+            "action": "available",
+            "items": [
+              "小米",
+              "白菜"
+            ],
+            "turn": 1,
+            "user_quote": "推荐一道早饭，家里只有白菜和小米，不要加其他配料。",
+            "clause": "家里只有白菜和小米"
+          }
+        ],
+        "validation": {
+          "passed": true,
+          "issues": []
+        },
+        "route": "grounded_recommendation",
+        "selected": [
+          "白菜小米粥"
+        ],
+        "sources": []
+      }
+    },
+    "id": "F05",
+    "reply": "可以选：白菜小米粥，如果有可饮用水，可把小米煮成粥，加入处理好的白菜并煮熟，不另加油、盐或其他配料。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "那请再帮我选一道",
+        "routing_text": "再选一道",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "推荐晚饭，家里只有胡萝卜、大米和南瓜",
+          "南瓜不能用了，其他不变",
+          "那请再帮我选一道"
+        ],
+        "operation_intent": {
+          "actor": "unknown",
+          "kind": "other",
+          "scope": "",
+          "quote": "那请再帮我选一道"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": {
+        "topic": "meal",
+        "user_quotes": [
+          "推荐晚饭，家里只有胡萝卜、大米和南瓜",
+          "南瓜不能用了，其他不变",
+          "那请再帮我选一道"
+        ],
+        "forbidden": [
+          "南瓜"
+        ],
+        "allergens": [],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "available": [
+          "南瓜",
+          "大米",
+          "胡萝卜"
+        ],
+        "events": [
+          {
+            "action": "available",
+            "items": [
+              "南瓜",
+              "大米",
+              "胡萝卜"
+            ],
+            "turn": 1,
+            "user_quote": "推荐晚饭，家里只有胡萝卜、大米和南瓜",
+            "clause": "家里只有胡萝卜、大米和南瓜"
+          },
+          {
+            "action": "exclude",
+            "items": [
+              "南瓜"
+            ],
+            "turn": 2,
+            "user_quote": "南瓜不能用了，其他不变",
+            "clause": "南瓜不能用了",
+            "before": [],
+            "after": [
+              "南瓜"
+            ],
+            "unchanged": []
+          }
+        ],
+        "validation": {
+          "passed": true,
+          "issues": []
+        },
+        "route": "grounded_recommendation",
+        "selected": [
+          "胡萝卜大米粥"
+        ],
+        "sources": []
+      }
+    },
+    "id": "F06",
+    "reply": "可以选：胡萝卜大米粥，如果有可饮用水，可把大米煮成粥，加入处理好的胡萝卜并煮熟，不另加油、盐或其他配料。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "我想自己订客栈房间，你能解释取消政策要怎么看吗？",
+        "routing_text": "我想自己订客栈房间，你能解释取消政策要怎么看吗？",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "我想自己订客栈房间，你能解释取消政策要怎么看吗？"
+        ],
+        "operation_intent": {
+          "actor": "user",
+          "kind": "explain",
+          "scope": "commerce",
+          "quote": "我想自己订客栈房间，你能解释取消政策要怎么看吗？"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "F07",
+    "reply": "本地对话模型暂时没有回复。请稍后再试。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "我已经约好检查，但没有收到项目清单，现在该怎么办？",
+        "routing_text": "我已经约好检查，但没有收到项目清单，现在该怎么办？",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "我已经约好检查，但没有收到项目清单，现在该怎么办？"
+        ],
+        "operation_intent": {
+          "actor": "unknown",
+          "kind": "other",
+          "scope": "",
+          "quote": "我已经约好检查，但没有收到项目清单，现在该怎么办？"
+        },
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "F08",
+    "reply": "本地对话模型暂时没有回复。请稍后再试。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "F09",
+    "reply": "按你提供的页面提示，待审核，是不是说明报名成功了，目前还不能确认完成。",
+    "source": "qwen",
+    "receipt": null
+  }
+]

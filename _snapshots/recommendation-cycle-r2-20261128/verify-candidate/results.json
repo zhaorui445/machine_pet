@@ -1,0 +1,115 @@
+[
+  {
+    "id": "N01",
+    "reply": "目前没有足够的新选项能按这些条件确认合适，不会拿不符合条件的选项凑数。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "N02",
+    "reply": "葱油拌面  \n番茄鸡蛋面",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "id": "N03",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。做时不放辣椒或辣味调料。按最新的23元预算核对实际购买价格，不能保证费用达标。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "N04",
+    "reply": "可以推荐两道含鸡蛋的南瓜早餐：  \n1. 南瓜鸡蛋粥：南瓜泥加鸡蛋煮成粥，营养易吸收，适合老人和孩子。  \n2. 南瓜鸡蛋饼：南瓜泥和鸡蛋混合，煎成薄饼，口感香软，可搭配蔬菜。  \n\n（南瓜仍不吃，鸡蛋可加）",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "id": "N05",
+    "reply": "可以选：苹果；梨。先核对配料标签和制作时的交叉接触情况，不能仅凭菜名或水果种类保证过敏安全。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "N06",
+    "reply": "你说“我刚看到窗外有两只小鸟停在栏杆上”，谢谢你和我分享。",
+    "source": "local_dialogue",
+    "receipt": null
+  },
+  {
+    "id": "N07",
+    "reply": "“下午我终于交完了那份作业”——这件事可以记作今天的一份进展。",
+    "source": "local_dialogue",
+    "receipt": null
+  },
+  {
+    "id": "N08",
+    "reply": "可以选：《料理鼠王》（Ratatouille），讲一只小老鼠追求厨师梦想的故事；《赛车总动员》（Cars），讲赛车闪电麦昆在小镇结识朋友的故事。按片方简介选的方向，具体情节是否适合你还需看官方简介或预告。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "N09",
+    "reply": "可以选：公共图书馆，可先查看当地馆方的开放安排；博物馆，可先查看当地馆方的展览与预约说明。这些是场所类别，尚未确认你当地的设施、开放或预约情况。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "N10",
+    "reply": "可以考虑城市湿地公园和郊外森林步道。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "id": "N11",
+    "reply": "可以选：《料理鼠王》（Ratatouille），讲一只小老鼠追求厨师梦想的故事；《赛车总动员》（Cars），讲赛车闪电麦昆在小镇结识朋友的故事。按片方简介选的方向，具体情节是否适合你还需看官方简介或预告。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "N12",
+    "reply": "我没有执行这项操作。",
+    "source": "local",
+    "receipt": {
+      "operation": "external",
+      "status": "not_executed",
+      "reply": "我没有执行这项操作。",
+      "replayed": false
+    }
+  },
+  {
+    "id": "N13",
+    "reply": "你想要哪方面的推荐？",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "N14",
+    "reply": "请把不能使用的食材名称列清楚，我再按这些限制筛选，不会默认忽略它们。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "N15",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "N16",
+    "reply": "可以选：苹果，梨，先核对配料标签和制作时的交叉接触情况，不能仅凭菜名或水果种类保证过敏安全。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "id": "N17",
+    "reply": "月亮有时在白天也能看见，是因为月亮反射太阳光，其可见性取决于它相对于太阳的位置，而不是时间（白天/黑夜）。当月亮位于太阳的另一侧（如上弦月或下弦月阶段），即使在白天，它仍可能被看见。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "id": "N18",
+    "reply": "目前核对过的是少量动画电影，不能确认有符合这些条件的片目。你有想比较的片名或官方简介吗？",
+    "source": "local_plan",
+    "receipt": null
+  }
+]

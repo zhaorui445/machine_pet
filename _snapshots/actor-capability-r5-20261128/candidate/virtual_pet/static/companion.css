@@ -1,0 +1,124 @@
+:root {
+  color-scheme: dark;
+  font-family: "Microsoft YaHei UI", "PingFang SC", system-ui, sans-serif;
+  color: #e7f6e9;
+  background: #121e1b;
+}
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: radial-gradient(ellipse at 50% 30%, #29473766, transparent 65%); }
+header { display: flex; align-items: center; gap: 20px; padding: 20px 30px; }
+a { color: #d2f0db; text-decoration: none; font-size: 22px; }
+#connection { margin-left: auto; color: #a2b5a9; font-size: 13px; }
+button { font: inherit; color: #d3ecd9; border: 1px solid #405c4e; border-radius: 16px; background: #22382d; padding: 11px 20px; cursor: pointer; transition: background .2s, border-color .2s; }
+button:hover { background: #365641; border-color: #8cba94; }
+button:focus-visible, a:focus-visible { outline: 3px solid #edcf91; outline-offset: 6px; }
+button:disabled { opacity: .45; cursor: wait; }
+main { display: grid; justify-items: center; max-width: 960px; margin: auto; padding: 12px 24px 24px; }
+.stage { position: relative; width: min(600px, 84vw, 78vh); margin: 16px 0 5px; }
+.stage::after { content: ""; display: block; width: 62%; height: 20px; margin: 20px auto 0; background: #08130d88; border-radius: 50%; filter: blur(7px); }
+.screen { display: block; position: relative; width: 100%; aspect-ratio: 1.48; padding: 0; border: 1px solid #4d795d; border-radius: 42% 42% 37% 37%; background: radial-gradient(ellipse at 50% 28%, #3a624a, #264533 75%); box-shadow: inset 0 3px 4px #83af8540, inset 0 -10px 32px #142f2455, 0 20px 60px #09130f66; overflow: hidden; isolation: isolate; -webkit-tap-highlight-color: transparent; }
+.screen:hover { background: radial-gradient(ellipse at 50% 28%, #3a624a, #264533 75%); border-color: #7aa984; }
+.screen:disabled { cursor: default; opacity: 1; }
+.face { position: absolute; inset: 0; animation: breathe 4.8s ease-in-out infinite; }
+.brows { position: absolute; top: 23%; left: 25%; right: 25%; display: flex; justify-content: space-between; }
+.brows i { display: block; width: 19%; height: 7px; border-radius: 100%; background: #b6d9b7; transform: rotate(-7deg); opacity: .7; transition: transform .25s; }
+.brows i:last-child { transform: rotate(7deg); }
+.gaze { position: absolute; top: 33%; left: 23%; width: 54%; height: 25%; transform: translate(var(--gaze-x, 0px), var(--gaze-y, 0px)); transition: transform .15s ease-out; }
+.eyes { display: flex; justify-content: space-between; height: 100%; animation: idle-look 13s ease-in-out infinite; }
+.eye { position: relative; width: 24%; height: 100%; border-radius: 47%; background: #daf6ce; box-shadow: 0 0 25px #a4f5ad22; transform-origin: center; animation: blink 6.7s infinite; overflow: hidden; transition: border-radius .2s, height .2s; }
+.pupil { position: absolute; width: 55%; height: 64%; top: 23%; left: 23%; background: #203c2e; border-radius: 50%; transform: translate(var(--pupil-x, 0px), var(--pupil-y, 0px)); transition: transform .12s; }
+.pupil::before { content: ""; position: absolute; top: 10%; left: 12%; width: 37%; height: 28%; background: #fffef0; border-radius: 50%; }
+.pupil::after { content: ""; position: absolute; bottom: 14%; right: 12%; width: 16%; height: 13%; background: #c3e4b7; border-radius: 50%; }
+.mouth { position: absolute; width: 16%; height: 10%; top: 66%; left: 42%; border: 5px solid #d3edc4; border-top: 0; border-radius: 0 0 60% 60%; overflow: hidden; transition: width .2s, height .2s; }
+.tongue { position: absolute; width: 65%; height: 60%; bottom: -22%; left: 18%; border-radius: 60% 60% 0 0; background: #eaa397; opacity: 0; }
+.cheek { position: absolute; width: 15%; height: 7%; border-radius: 50%; top: 61%; background: radial-gradient(ellipse, #eeaaa099, #dfa18b00 75%); }
+.left { left: 13%; } .right { right: 13%; }
+.hand { position: absolute; width: 15%; height: 22%; right: 8%; bottom: 9%; background: #6d9a72; border: 2px solid #9ec696; border-radius: 55% 55% 42% 42%; opacity: 0; transform-origin: 50% 100%; }
+.cookie { position: absolute; width: 17%; aspect-ratio: 1; border-radius: 50%; background: #dfb675; border: 4px solid #f3d39b; left: 42%; bottom: 7%; opacity: 0; box-shadow: inset -5px -5px #b98a4e; }
+.cookie i { position: absolute; width: 13%; height: 13%; background: #82572f; border-radius: 40%; top: 25%; left: 22%; }
+.cookie i:nth-child(2) { top: 25%; left: 65%; } .cookie i:nth-child(3) { top: 65%; left: 42%; }
+.effects i { position: absolute; font-style: normal; opacity: 0; pointer-events: none; }
+.heart { left: 13%; top: 23%; color: #edb1a4; font-size: clamp(20px, 4vw, 36px); }
+.sparkle { right: 15%; top: 18%; color: #efd794; font-size: clamp(20px, 4vw, 38px); }
+.note { right: 14%; top: 22%; color: #e4c986; font-size: clamp(25px, 5vw, 45px); }
+.sleep { right: 14%; top: 19%; color: #abc4ac; font-size: clamp(14px, 3vw, 24px); letter-spacing: 3px; }
+.thought { right: 18%; top: 16%; color: #e9dbab; font-size: 25px; letter-spacing: 3px; }
+#expression { margin: 6px 0 8px; font-size: clamp(23px, 4vw, 28px); font-weight: 500; min-height: 40px; text-align: center; }
+.hint { margin: 0; font-size: 13px; color: #9db4a3; text-align: center; line-height: 1.6; }
+.buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 24px; max-width: 710px; }
+.buttons button[aria-pressed="true"] { background: #b9d7ac; color: #193c28; border-color: #cfe9bf; }
+#feedback { min-height: 22px; color: #d2c39d; font-size: 13px; margin: 14px 0 4px; text-align: center; }
+footer { color: #81998b; font-size: 11px; text-align: center; }
+.screen[data-expression] .brows { transition: top .25s; }
+[data-expression="listening"] .face { transform: rotate(-4deg); animation: attentive 3s ease-in-out infinite; }
+[data-expression="listening"] .eye { animation: none; transform: scaleY(1.08); }
+[data-expression="listening"] .brows { top: 20%; }
+[data-expression="listening"] .mouth { width: 9%; left: 45.5%; height: 5%; }
+[data-expression="thinking"] .eyes { animation: ponder 3s ease-in-out infinite; }
+[data-expression="thinking"] .brows i:first-child { transform: translateY(-5px) rotate(-20deg); }
+[data-expression="thinking"] .mouth { width: 10%; left: 46%; height: 3%; border-radius: 45%; transform: rotate(-10deg); }
+[data-expression="thinking"] .thought { animation: float 1.5s ease-in-out infinite; }
+[data-expression="speaking"] .mouth { border: 0; background: #152e24; animation: speak .65s ease-in-out infinite; }
+[data-expression="speaking"] .tongue { opacity: 1; }
+[data-expression="speaking"] .brows { animation: brow-talk 2.4s ease-in-out infinite; }
+[data-expression="happy"] .face { animation: nod .65s ease-in-out 4; }
+[data-expression="happy"] .eye, [data-expression="dancing"] .eye { height: 55%; margin-top: 14%; border-radius: 60% 60% 20% 20%; animation: none; }
+[data-expression="happy"] .pupil, [data-expression="dancing"] .pupil { opacity: 0; }
+[data-expression="happy"] .mouth { height: 15%; background: #173629; border: 0; }
+[data-expression="happy"] .tongue { opacity: 1; }
+[data-expression="happy"] .heart { animation: float 1.3s ease-out 3; }
+[data-expression="greeting"] .face { animation: greeting 1.3s ease-in-out 3; }
+[data-expression="greeting"] .hand { opacity: 1; animation: wave .65s ease-in-out infinite; }
+[data-expression="greeting"] .sparkle { animation: float 1.5s ease-in-out infinite; }
+[data-expression="eating"] .mouth { border: 0; border-radius: 50%; background: #152e24; animation: chew .55s ease-in-out infinite; }
+[data-expression="eating"] .cheek { animation: puff .55s ease-in-out infinite alternate; }
+[data-expression="eating"] .cookie { animation: eat 6s ease-in-out forwards; }
+[data-expression="eating"] .eye { animation: blink 2s infinite; }
+[data-expression="playful"] .face { animation: wiggle .9s ease-in-out 5; }
+[data-expression="playful"] .eye:last-child { animation: wink 1.6s ease-in-out infinite; }
+[data-expression="playful"] .brows i:first-child { transform: rotate(-23deg) translateY(-5px); }
+[data-expression="playful"] .mouth { height: 15%; width: 13%; left: 43.5%; border: 0; background: #173629; transform: rotate(-9deg); }
+[data-expression="playful"] .tongue { opacity: 1; height: 80%; bottom: -10%; }
+[data-expression="playful"] .sparkle { animation: float 1.7s ease-out infinite; }
+[data-expression="dancing"] .face { animation: dance .8s ease-in-out infinite; }
+[data-expression="dancing"] .note { animation: float .8s ease-out infinite; }
+[data-expression="dancing"] .hand { opacity: 1; animation: wave .4s ease-in-out infinite; }
+[data-expression="resting"] .eye { transform: scaleY(.1); animation: none; }
+[data-expression="resting"] .pupil { opacity: 0; }
+[data-expression="resting"] .eyes { animation: none; }
+[data-expression="resting"] .mouth { width: 7%; left: 46.5%; height: 7%; border: 0; border-radius: 50%; background: #173629; animation: breathe 4s ease-in-out infinite; }
+[data-expression="resting"] .face { animation: doze 4s ease-in-out infinite; }
+[data-expression="resting"] .sleep { animation: float 3s ease-in-out infinite; }
+[data-expression="alert"] { background: radial-gradient(ellipse at 50% 28%, #74623d, #4a402c 75%); border-color: #c9b473; }
+[data-expression="alert"] .brows { top: 18%; }
+[data-expression="alert"] .mouth { width: 9%; left: 45.5%; height: 12%; border: 0; border-radius: 50%; background: #2f291b; }
+[data-expression="alert"] .face { animation: attentive .9s ease-in-out infinite; }
+[data-expression="error"] .brows i:first-child { transform: rotate(-24deg); }
+[data-expression="error"] .brows i:last-child { transform: rotate(24deg); }
+[data-expression="error"] .mouth { height: 3%; border-radius: 20%; }
+[data-expression="disconnected"] { opacity: .5; }
+[data-expression="disconnected"] .eye { transform: scaleY(.4); animation: none; }
+@keyframes breathe { 50% { transform: translateY(-4px); } }
+@keyframes blink { 0%, 41%, 45%, 100% { transform: scaleY(1); } 43% { transform: scaleY(.08); } }
+@keyframes idle-look { 0%, 58%, 100% { transform: translateX(0); } 62%, 68% { transform: translateX(8px); } 74%, 80% { transform: translateX(-5px); } }
+@keyframes speak { 0%, 100% { height: 4%; width: 13%; left: 43.5%; } 25% { height: 13%; width: 16%; left: 42%; } 60% { height: 8%; width: 12%; left: 44%; } 80% { height: 15%; width: 14%; left: 43%; } }
+@keyframes brow-talk { 50% { transform: translateY(-4px); } }
+@keyframes nod { 50% { transform: translateY(8px) rotate(-3deg); } }
+@keyframes attentive { 50% { transform: rotate(-4deg) translateY(-3px); } }
+@keyframes ponder { 50% { transform: translate(8px, -5px); } }
+@keyframes float { 0% { opacity: 0; transform: translateY(8px) scale(.7); } 30%, 60% { opacity: .9; } 100% { opacity: 0; transform: translateY(-15px) scale(1.15); } }
+@keyframes greeting { 50% { transform: rotate(3deg) translateY(-3px); } }
+@keyframes wave { 0%, 100% { transform: rotate(-18deg); } 50% { transform: rotate(24deg); } }
+@keyframes chew { 50% { transform: scale(.6, .5); } }
+@keyframes puff { to { transform: scale(1.2); } }
+@keyframes eat { 0% { opacity: 0; transform: translateY(80px); } 15%, 30% { opacity: 1; transform: translateY(-8px) rotate(-10deg); } 40%, 60% { opacity: 1; transform: translateY(0) scale(.7) rotate(8deg); } 75% { opacity: 1; transform: translateY(-10px) scale(.35); } 95%, 100% { opacity: 0; transform: translateY(-15px) scale(.05); } }
+@keyframes wiggle { 25% { transform: rotate(-5deg); } 75% { transform: rotate(5deg); } }
+@keyframes wink { 0%, 30%, 65%, 100% { transform: scaleY(1); } 40%, 55% { transform: scaleY(.1); } }
+@keyframes dance { 0%, 100% { transform: translate(-9px, 0) rotate(-5deg); } 25% { transform: translate(0, -10px); } 50% { transform: translate(9px, 0) rotate(5deg); } 75% { transform: translate(0, -7px); } }
+@keyframes doze { 50% { transform: translateY(5px) rotate(2deg); } }
+@media (max-width: 420px) { header { padding: 16px; gap: 12px; } button { padding: 10px 14px; } main { padding: 12px 16px 24px; } .stage { margin-top: 28px; width: 90vw; } .buttons { gap: 8px; margin-top: 18px; } .brows i { height: 4px; } .mouth { border-width: 3px; } }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+  .gaze, .pupil { transform: none; }
+  [data-expression="eating"] .cookie, [data-expression="happy"] .heart, [data-expression="thinking"] .thought, [data-expression="resting"] .sleep, [data-expression="dancing"] .note, [data-expression="playful"] .sparkle, [data-expression="greeting"] .sparkle { opacity: 1; }
+}

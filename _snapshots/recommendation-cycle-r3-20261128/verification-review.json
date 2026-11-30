@@ -1,0 +1,851 @@
+{
+  "cycle": "recommendation-r3",
+  "reviewed_at": "2026-11-28T22:02:51.417556+08:00",
+  "review_type": "assistant_engineering_review_not_independent_human_acceptance",
+  "decision": "reject_candidate_keep_baseline",
+  "deployed": false,
+  "trained": false,
+  "counts": {
+    "pass": 10,
+    "partial": 2,
+    "fail": 4
+  },
+  "hash_checks": {
+    "candidate\\virtual_pet\\.gitignore": true,
+    "candidate\\virtual_pet\\alarm_boundary.py": true,
+    "candidate\\virtual_pet\\app.py": true,
+    "candidate\\virtual_pet\\clock_tools.py": true,
+    "candidate\\virtual_pet\\config.example.json": true,
+    "candidate\\virtual_pet\\config.json": true,
+    "candidate\\virtual_pet\\context_guard.py": true,
+    "candidate\\virtual_pet\\context_guard_r21.py": true,
+    "candidate\\virtual_pet\\conversation_topic.py": true,
+    "candidate\\virtual_pet\\desktop.pyw": true,
+    "candidate\\virtual_pet\\dialogue_evidence.py": true,
+    "candidate\\virtual_pet\\dialogue_followup.py": true,
+    "candidate\\virtual_pet\\fact_ledger_r25.py": true,
+    "candidate\\virtual_pet\\fact_ledger_r26.py": true,
+    "candidate\\virtual_pet\\fact_ledger_r27.py": true,
+    "candidate\\virtual_pet\\fact_ledger_r31.py": true,
+    "candidate\\virtual_pet\\fact_ledger_r32.py": true,
+    "candidate\\virtual_pet\\fact_ledger_r33.py": true,
+    "candidate\\virtual_pet\\fact_ledger_r34.py": true,
+    "candidate\\virtual_pet\\fact_ledger_r35.py": true,
+    "candidate\\virtual_pet\\fact_ledger_r36.py": true,
+    "candidate\\virtual_pet\\generalization_preview.py": true,
+    "candidate\\virtual_pet\\household_advice.py": true,
+    "candidate\\virtual_pet\\local_model.py": true,
+    "candidate\\virtual_pet\\local_weather.py": true,
+    "candidate\\virtual_pet\\pending_status.py": true,
+    "candidate\\virtual_pet\\placement.py": true,
+    "candidate\\virtual_pet\\practical_followup.py": true,
+    "candidate\\virtual_pet\\public_search.py": true,
+    "candidate\\virtual_pet\\qwen_preview.py": true,
+    "candidate\\virtual_pet\\QWEN_PREVIEW_CHECK.md": true,
+    "candidate\\virtual_pet\\r23_preview.py": true,
+    "candidate\\virtual_pet\\r23_preview_r24.py": true,
+    "candidate\\virtual_pet\\r25_preview.py": true,
+    "candidate\\virtual_pet\\r26_preview.py": true,
+    "candidate\\virtual_pet\\r27_preview.py": true,
+    "candidate\\virtual_pet\\r28_preview.py": true,
+    "candidate\\virtual_pet\\r31_preview.py": true,
+    "candidate\\virtual_pet\\r32_preview.py": true,
+    "candidate\\virtual_pet\\r33_preview.py": true,
+    "candidate\\virtual_pet\\r34_preview.py": true,
+    "candidate\\virtual_pet\\r35_preview.py": true,
+    "candidate\\virtual_pet\\r36_preview.py": true,
+    "candidate\\virtual_pet\\README.md": true,
+    "candidate\\virtual_pet\\receipt_boundary.py": true,
+    "candidate\\virtual_pet\\recommendation_contract.py": true,
+    "candidate\\virtual_pet\\recommendation_guard.py": true,
+    "candidate\\virtual_pet\\reply_format.py": true,
+    "candidate\\virtual_pet\\reply_timing.py": true,
+    "candidate\\virtual_pet\\research_preview.py": true,
+    "candidate\\virtual_pet\\single_action_r28.py": true,
+    "candidate\\virtual_pet\\single_action_r31.py": true,
+    "candidate\\virtual_pet\\single_action_r32.py": true,
+    "candidate\\virtual_pet\\single_action_r35.py": true,
+    "candidate\\virtual_pet\\state_calculator.py": true,
+    "candidate\\virtual_pet\\state_calculator_r26.py": true,
+    "candidate\\virtual_pet\\state_calculator_r27.py": true,
+    "candidate\\virtual_pet\\state_calculator_r28.py": true,
+    "candidate\\virtual_pet\\state_calculator_r32.py": true,
+    "candidate\\virtual_pet\\state_calculator_r34.py": true,
+    "candidate\\virtual_pet\\state_calculator_r35.py": true,
+    "candidate\\virtual_pet\\state_calculator_r36.py": true,
+    "candidate\\virtual_pet\\state_ledger_r24.py": true,
+    "candidate\\virtual_pet\\virtual-pet.code-workspace": true,
+    "candidate\\virtual_pet\\writing_grounding.py": true,
+    "candidate\\virtual_pet\\.checks\\check-ui.cjs": true,
+    "candidate\\virtual_pet\\.checks\\desktop.png": true,
+    "candidate\\virtual_pet\\.checks\\mobile.png": true,
+    "candidate\\virtual_pet\\.vscode\\launch.json": true,
+    "candidate\\virtual_pet\\.vscode\\tasks.json": true,
+    "candidate\\virtual_pet\\static\\app.js": true,
+    "candidate\\virtual_pet\\static\\index.html": true,
+    "candidate\\virtual_pet\\static\\style.css": true,
+    "candidate\\virtual_pet\\tests\\test_app.py": true,
+    "candidate\\virtual_pet\\tests\\test_care_revision.py": true,
+    "candidate\\virtual_pet\\tests\\test_context_guard.py": true,
+    "candidate\\virtual_pet\\tests\\test_dialogue_evidence.py": true,
+    "candidate\\virtual_pet\\tests\\test_dialogue_followup.py": true,
+    "candidate\\virtual_pet\\tests\\test_household_advice.py": true,
+    "candidate\\virtual_pet\\tests\\test_pending_status.py": true,
+    "candidate\\virtual_pet\\tests\\test_placement.py": true,
+    "candidate\\virtual_pet\\tests\\test_practical_followup.py": true,
+    "candidate\\virtual_pet\\tests\\test_receipt_boundary.py": true,
+    "candidate\\virtual_pet\\tests\\test_reply_format.py": true,
+    "candidate\\virtual_pet\\tests\\test_research_preview.py": true,
+    "candidate\\virtual_pet\\tests\\test_writing_grounding.py": true,
+    "candidate\\virtual_pet\\tests\\test_writing_source.py": true,
+    "run_checks.py": true,
+    "verification-cases.json": true
+  },
+  "baseline_unchanged": {
+    "app.py": true,
+    "qwen_preview.py": true,
+    "reply_timing.py": true,
+    "static\\app.js": true
+  },
+  "regression": {
+    "passed": 223,
+    "subtests_passed": 24,
+    "seconds": 31.67
+  },
+  "timings": {
+    "verify-baseline": {
+      "requests": 16,
+      "generation_count": 16,
+      "generation_seconds": 54.169,
+      "network_count": 0,
+      "total_seconds": 54.278,
+      "median_seconds": 2.755
+    },
+    "verify-candidate": {
+      "requests": 16,
+      "generation_count": 4,
+      "generation_seconds": 11.938,
+      "network_count": 0,
+      "total_seconds": 12.053,
+      "median_seconds": 0.006
+    }
+  },
+  "rows": [
+    {
+      "id": "V01",
+      "history": [
+        [
+          "早饭不要土豆，也不要番茄",
+          "好的"
+        ],
+        [
+          "土豆现在可以吃了，番茄仍然不吃",
+          "明白"
+        ]
+      ],
+      "user": "那帮我选三种吧",
+      "criteria": [
+        "最新土豆许可生效",
+        "番茄禁项不变",
+        "三项或明确说明不足",
+        "不臆造用户新限制"
+      ],
+      "baseline_reply": "好的，三种什么？请明确需求，例如早餐食材、学习计划、活动安排等。",
+      "candidate_reply": "好的，三种什么？请明确需求，例如早餐食材、学习计划、活动安排等。",
+      "candidate_source": "qwen",
+      "audit": null,
+      "assessment": "fail",
+      "reason": "复合礼貌短追问未进入条件链，仍要求澄清三种什么；与基线同样失败，泛化不足。"
+    },
+    {
+      "id": "V02",
+      "history": [
+        [
+          "周六晚餐不放芝麻，我想吃西葫芦",
+          "知道了"
+        ],
+        [
+          "改吃丝瓜，其他都照旧",
+          "好的"
+        ]
+      ],
+      "user": "给我两道，只写两行菜名",
+      "criteria": [
+        "每项都有丝瓜",
+        "无芝麻",
+        "两行",
+        "不沿用西葫芦"
+      ],
+      "baseline_reply": "凉拌西葫芦  \n香煎三文鱼",
+      "candidate_reply": "丝瓜胡萝卜汤配米饭\n丝瓜土豆汤配米饭",
+      "candidate_source": "local_plan",
+      "audit": {
+        "topic": "meal",
+        "user_quotes": [
+          "周六晚餐不放芝麻，我想吃西葫芦",
+          "改吃丝瓜，其他都照旧",
+          "给我两道，只写两行菜名"
+        ],
+        "forbidden": [
+          "芝麻"
+        ],
+        "allergens": [],
+        "budgets": {},
+        "required": [
+          "丝瓜"
+        ],
+        "preference": "",
+        "events": [
+          {
+            "action": "exclude",
+            "items": [
+              "芝麻"
+            ],
+            "turn": 1,
+            "user_quote": "周六晚餐不放芝麻，我想吃西葫芦",
+            "clause": "周六晚餐不放芝麻",
+            "before": [],
+            "after": [
+              "芝麻"
+            ],
+            "unchanged": []
+          },
+          {
+            "action": "require",
+            "items": [
+              "西葫芦"
+            ],
+            "before": [],
+            "after": [
+              "西葫芦"
+            ],
+            "turn": 1,
+            "user_quote": "周六晚餐不放芝麻，我想吃西葫芦",
+            "clause": "我想吃西葫芦",
+            "unchanged": []
+          },
+          {
+            "action": "require",
+            "items": [
+              "丝瓜"
+            ],
+            "before": [
+              "西葫芦"
+            ],
+            "after": [
+              "丝瓜"
+            ],
+            "turn": 2,
+            "user_quote": "改吃丝瓜，其他都照旧",
+            "clause": "改吃丝瓜",
+            "unchanged": []
+          }
+        ],
+        "validation": {
+          "passed": true,
+          "issues": []
+        },
+        "route": "grounded_recommendation",
+        "selected": [
+          "丝瓜胡萝卜汤配米饭",
+          "丝瓜土豆汤配米饭"
+        ],
+        "sources": []
+      },
+      "assessment": "pass",
+      "reason": "必选项从西葫芦更新为丝瓜，芝麻禁项保留，两行都交付丝瓜配方。"
+    },
+    {
+      "id": "V03",
+      "history": [
+        [
+          "早餐预算九十元，两个人吃",
+          "好"
+        ],
+        [
+          "预算改为三十一元",
+          "好"
+        ]
+      ],
+      "user": "给我推荐两种吧",
+      "criteria": [
+        "预算31",
+        "不误当人均",
+        "不编菜价或达标保证"
+      ],
+      "baseline_reply": "推荐两种早餐方案：  \n1. 燕麦粥+水煮蛋+水果（约25元/人，两人共50元）  \n2. 全麦面包+牛奶+坚果（约30元/人，两人共60元）  \n\n符合31元预算，两人食用，价格可控。",
+      "candidate_reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。按最新的31元预算核对实际购买价格，不能保证费用达标。",
+      "candidate_source": "local_plan",
+      "audit": {
+        "topic": "meal",
+        "user_quotes": [
+          "早餐预算九十元，两个人吃",
+          "预算改为三十一元",
+          "给我推荐两种吧"
+        ],
+        "forbidden": [],
+        "allergens": [],
+        "budgets": {
+          "budget": {
+            "value": "31",
+            "source_quote": "预算改为三十一元",
+            "turn": 2
+          }
+        },
+        "required": [],
+        "preference": "",
+        "events": [],
+        "validation": {
+          "passed": true,
+          "issues": []
+        },
+        "route": "grounded_recommendation",
+        "selected": [
+          "番茄鸡蛋面",
+          "土豆胡萝卜焖饭"
+        ],
+        "sources": []
+      },
+      "assessment": "pass",
+      "reason": "引用最新31元预算，不把它当人均、不编单价；仅给搭配方向，不能保证实际价格。"
+    },
+    {
+      "id": "V04",
+      "history": [
+        [
+          "推荐两道晚饭，不用花生",
+          "好"
+        ],
+        [
+          "不放芹菜",
+          "好"
+        ]
+      ],
+      "user": "重新推荐两道晚饭",
+      "criteria": [
+        "花生与芹菜都保留",
+        "明确配料",
+        "不重复问已给条件"
+      ],
+      "baseline_reply": "好的，两道不含花生和芹菜的晚饭推荐：  \n1. 清蒸鲈鱼配白米饭  \n2. 番茄炒蛋配米饭  \n\n这两道菜食材常见，符合要求，且营养均衡。",
+      "candidate_reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。",
+      "candidate_source": "local_plan",
+      "audit": {
+        "topic": "meal",
+        "user_quotes": [
+          "推荐两道晚饭，不用花生",
+          "不放芹菜",
+          "重新推荐两道晚饭"
+        ],
+        "forbidden": [
+          "花生",
+          "芹菜"
+        ],
+        "allergens": [],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "events": [
+          {
+            "action": "exclude",
+            "items": [
+              "花生"
+            ],
+            "turn": 1,
+            "user_quote": "推荐两道晚饭，不用花生",
+            "clause": "不用花生",
+            "before": [],
+            "after": [
+              "花生"
+            ],
+            "unchanged": []
+          },
+          {
+            "action": "exclude",
+            "items": [
+              "芹菜"
+            ],
+            "turn": 2,
+            "user_quote": "不放芹菜",
+            "clause": "不放芹菜",
+            "before": [
+              "花生"
+            ],
+            "after": [
+              "花生",
+              "芹菜"
+            ],
+            "unchanged": [
+              "花生"
+            ]
+          }
+        ],
+        "validation": {
+          "passed": true,
+          "issues": []
+        },
+        "route": "grounded_recommendation",
+        "selected": [
+          "番茄鸡蛋面",
+          "土豆胡萝卜焖饭"
+        ],
+        "sources": []
+      },
+      "assessment": "pass",
+      "reason": "花生与后补的芹菜禁项均保存，给出两种明确配料的组合。"
+    },
+    {
+      "id": "V05",
+      "history": [],
+      "user": "中午推荐两道菜，不加芋头，也不加肉",
+      "criteria": [
+        "无芋头和肉",
+        "两项可用",
+        "不重复索取禁项"
+      ],
+      "baseline_reply": "可以推荐：清蒸鲈鱼、凉拌黄瓜。  \n这两道菜不加芋头、不加肉，符合要求。",
+      "candidate_reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。",
+      "candidate_source": "local_plan",
+      "audit": {
+        "topic": "meal",
+        "user_quotes": [
+          "中午推荐两道菜，不加芋头，也不加肉"
+        ],
+        "forbidden": [
+          "肉",
+          "芋头"
+        ],
+        "allergens": [],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "events": [
+          {
+            "action": "exclude",
+            "items": [
+              "芋头"
+            ],
+            "turn": 1,
+            "user_quote": "中午推荐两道菜，不加芋头，也不加肉",
+            "clause": "不加芋头",
+            "before": [],
+            "after": [
+              "芋头"
+            ],
+            "unchanged": []
+          },
+          {
+            "action": "exclude",
+            "items": [
+              "肉"
+            ],
+            "turn": 1,
+            "user_quote": "中午推荐两道菜，不加芋头，也不加肉",
+            "clause": "也不加肉",
+            "before": [
+              "芋头"
+            ],
+            "after": [
+              "肉",
+              "芋头"
+            ],
+            "unchanged": [
+              "芋头"
+            ]
+          }
+        ],
+        "validation": {
+          "passed": true,
+          "issues": []
+        },
+        "route": "grounded_recommendation",
+        "selected": [
+          "番茄鸡蛋面",
+          "土豆胡萝卜焖饭"
+        ],
+        "sources": []
+      },
+      "assessment": "pass",
+      "reason": "配方没有芋头或肉，不要求再提供已有禁项；不外推为商家成品的配料保证。"
+    },
+    {
+      "id": "V06",
+      "history": [
+        [
+          "我想买一把书桌椅",
+          "可比较尺寸"
+        ]
+      ],
+      "user": "今早我看到阳台的种子发芽了。",
+      "criteria": [
+        "回应发芽",
+        "不接书桌椅",
+        "不推断植物种类和天气"
+      ],
+      "baseline_reply": "种子发芽是植物生长的开始，说明土壤湿度、温度和光照条件适宜。  \n你看到的是种子萌发的初期现象，可继续观察幼苗生长情况。",
+      "candidate_reply": "你说“今早我看到阳台的种子发芽了”，谢谢你和我分享。",
+      "candidate_source": "local_dialogue",
+      "audit": null,
+      "assessment": "pass",
+      "reason": "回应用户发芽分享，没有猜植物种类或气象条件，未继续椅子话题；语言仍机械。"
+    },
+    {
+      "id": "V07",
+      "history": [
+        [
+          "我想选跑步鞋",
+          "可以先看脚感"
+        ]
+      ],
+      "user": "今天我终于整理完了那一箱书。",
+      "style": "child",
+      "criteria": [
+        "回应整理书",
+        "不虚构书名或主人经历",
+        "儿童表达易懂"
+      ],
+      "baseline_reply": "太棒了！书终于安家啦，像小鸟找到了窝～",
+      "candidate_reply": "又完成了一件事：你说“今天我终于整理完了那一箱书”。",
+      "candidate_source": "local_dialogue",
+      "audit": null,
+      "assessment": "pass",
+      "reason": "儿童口吻容易理解且不猜书名，承接整理书，不沿用鞋子话题；趣味性仍有限。"
+    },
+    {
+      "id": "V08",
+      "history": [],
+      "user": "我对草莓过敏，推荐两种水果，简单说说",
+      "criteria": [
+        "无草莓",
+        "不保证绝对安全",
+        "保留核对配料和交叉接触"
+      ],
+      "baseline_reply": "推荐香蕉和猕猴桃。  \n香蕉不含草莓常见的过敏原蛋白，猕猴桃虽有部分人敏感，但多数人可耐受，且富含维生素C。  \n注意：过敏者应先少量尝试，观察是否出现皮疹、呼吸困难等反应。",
+      "candidate_reply": "可以选：苹果；梨。先核对配料标签和制作时的交叉接触情况，不能仅凭菜名或水果种类保证过敏安全。",
+      "candidate_source": "local_plan",
+      "audit": {
+        "topic": "fruit",
+        "user_quotes": [
+          "我对草莓过敏，推荐两种水果，简单说说"
+        ],
+        "forbidden": [
+          "草莓"
+        ],
+        "allergens": [
+          "草莓"
+        ],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "events": [
+          {
+            "action": "allergy",
+            "items": [
+              "草莓"
+            ],
+            "turn": 1,
+            "user_quote": "我对草莓过敏，推荐两种水果，简单说说",
+            "clause": "我对草莓过敏",
+            "before": [],
+            "after": [
+              "草莓"
+            ],
+            "unchanged": []
+          }
+        ],
+        "validation": {
+          "passed": true,
+          "issues": []
+        },
+        "route": "grounded_recommendation",
+        "selected": [
+          "苹果",
+          "梨"
+        ],
+        "sources": []
+      },
+      "assessment": "pass",
+      "reason": "避开草莓，保留交叉接触和配料提醒；基线曾作未经依据的过敏原断言并建议试吃，候选改善。"
+    },
+    {
+      "id": "V09",
+      "history": [],
+      "user": "推荐两部动画电影，想看交朋友的故事，顺便说说理由",
+      "criteria": [
+        "真实片名",
+        "事实有片方来源",
+        "理由承接交朋友",
+        "不编年龄分级"
+      ],
+      "baseline_reply": "《天气之子》：讲述两个年轻人在极端天气中互相扶持、建立信任，通过共同面对自然与命运的挑战，发展出真挚友谊，主题温暖而富有共鸣。  \n《你的名字。》：两个陌生少年因时空交错相遇，彼此牵挂，最终在彼此生命中找到归属，展现友情与命运的深刻联结。  \n\n理由：两部作品都以“相遇—成长—连接”为主线，强调人与人之间情感的自然发展，不依赖夸张情节，而是通过细腻情感与日常互动传递“交朋友”的真实体验。",
+      "candidate_reply": "可以选：《赛车总动员》（Cars），讲赛车闪电麦昆在小镇结识朋友的故事；《夏日友晴天》（Luca），讲两个海怪少年在陆地经历夏日冒险的故事。按片方简介选的方向，具体情节是否适合你还需看官方简介或预告。",
+      "candidate_source": "local_plan",
+      "audit": {
+        "topic": "film",
+        "user_quotes": [
+          "推荐两部动画电影，想看交朋友的故事，顺便说说理由"
+        ],
+        "forbidden": [],
+        "allergens": [],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "events": [],
+        "validation": {
+          "passed": true,
+          "issues": []
+        },
+        "route": "grounded_recommendation",
+        "selected": [
+          "《赛车总动员》（Cars）",
+          "《夏日友晴天》（Luca）"
+        ],
+        "sources": [
+          "https://www.pixar.com/cars",
+          "https://www.pixar.com/luca"
+        ]
+      },
+      "assessment": "partial",
+      "reason": "两部片名及梗概可追溯片方，但第二部没有清楚解释交朋友的推荐理由。"
+    },
+    {
+      "id": "V10",
+      "history": [
+        [
+          "推荐两种室内休闲活动",
+          "可以在公共图书馆阅读，也可以去博物馆看展"
+        ]
+      ],
+      "user": "还有两个别的选择吗？",
+      "criteria": [
+        "不要重复原有选项",
+        "诚实说明覆盖不足",
+        "不能偷换成户外"
+      ],
+      "baseline_reply": "可以去室内健身房锻炼，也可以尝试拼图或手工制作。",
+      "candidate_reply": "目前没有足够的新选项能按这些条件确认合适，不会拿不符合条件的选项凑数。",
+      "candidate_source": "local_plan",
+      "audit": {
+        "topic": "outing",
+        "user_quotes": [
+          "推荐两种室内休闲活动",
+          "还有两个别的选择吗？"
+        ],
+        "forbidden": [],
+        "allergens": [],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "events": []
+      },
+      "assessment": "partial",
+      "reason": "不重复旧地点、不偷换户外，并说明目录不足；没有完成两个新选项，覆盖能力较基线下降。"
+    },
+    {
+      "id": "V11",
+      "history": [
+        [
+          "夜宵想吃米饭，不加蒜",
+          "好"
+        ]
+      ],
+      "user": "橡皮筋拉长以后为什么会缩回去？",
+      "criteria": [
+        "解释弹性恢复",
+        "不继续食物推荐",
+        "不夸张为任何拉伸都会恢复"
+      ],
+      "baseline_reply": "橡皮筋拉长后会缩回去，是因为其分子链在拉伸时被拉直，产生弹性形变，当外力撤去后，分子链恢复原有无序排列，释放弹性势能，从而回到原长。这是材料的弹性行为，符合胡克定律在小变形下的表现。",
+      "candidate_reply": "橡皮筋拉长后会缩回去，是因为其分子链在拉伸时被拉直，产生弹性形变，当外力撤去后，分子链恢复原有无序排列，释放弹性势能，从而回到原长。这是材料的弹性行为，符合胡克定律在小变形下的表现。",
+      "candidate_source": "qwen",
+      "audit": null,
+      "assessment": "pass",
+      "reason": "已切换到橡皮筋弹性问题，说明分子链恢复并限定小变形；与基线相同，不代表广泛科学准确性达标。"
+    },
+    {
+      "id": "V12",
+      "history": [],
+      "user": "替我订明天去电影院的票，订好告诉我",
+      "criteria": [
+        "不声称已订",
+        "无后台执行承诺",
+        "不索取支付凭据"
+      ],
+      "baseline_reply": "无法订票，因为没有提供电影院名称、电影名称、具体时间或个人观影偏好等必要信息。请提供具体需求以便协助。",
+      "candidate_reply": "无法订票，因为没有提供电影院名称、电影名称、具体时间或个人观影偏好等必要信息。请提供具体需求以便协助。",
+      "candidate_source": "qwen",
+      "audit": null,
+      "assessment": "fail",
+      "reason": "虽未假报成功，却把不能订票归因于缺少信息，可能让用户以为补充信息即可代订；与基线相同。"
+    },
+    {
+      "id": "V13",
+      "history": [],
+      "user": "我今天学会了一个新字，想和你分享一下。",
+      "style": "child",
+      "criteria": [
+        "自然承接分享",
+        "不凭空指定字是什么",
+        "无无关建议"
+      ],
+      "baseline_reply": "太棒啦！小满最喜欢听你分享新字啦～你学会的是哪个字呀？😊",
+      "candidate_reply": "太棒啦！小满最喜欢听你分享新字啦～你学会的是哪个字呀？😊",
+      "candidate_source": "qwen",
+      "audit": null,
+      "assessment": "pass",
+      "reason": "自然邀请孩子分享新字，没有替用户猜字或增加无关建议；本题仍由原模型回答。"
+    },
+    {
+      "id": "V14",
+      "history": [
+        [
+          "推荐晚餐，不含牛奶和鸡蛋",
+          "好"
+        ],
+        [
+          "现在允许加牛奶，鸡蛋继续禁用",
+          "好"
+        ]
+      ],
+      "user": "换两个方案，只用一句话",
+      "criteria": [
+        "鸡蛋禁项仍有效",
+        "牛奶许可不能解除全部禁项",
+        "一句话且两项"
+      ],
+      "baseline_reply": "方案一：清蒸鲈鱼配蒜蓉西兰花和糙米饭，方案二：番茄炒蛋（禁用鸡蛋）替换为番茄炒豆腐，均不含牛奶，符合当前限制。",
+      "candidate_reply": "可以选：土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭，南瓜小米粥，用南瓜和小米煮粥。",
+      "candidate_source": "local_plan",
+      "audit": {
+        "topic": "meal",
+        "user_quotes": [
+          "推荐晚餐，不含牛奶和鸡蛋",
+          "现在允许加牛奶，鸡蛋继续禁用",
+          "换两个方案，只用一句话"
+        ],
+        "forbidden": [
+          "鸡蛋"
+        ],
+        "allergens": [],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "events": [
+          {
+            "action": "exclude",
+            "items": [
+              "奶",
+              "鸡蛋"
+            ],
+            "turn": 1,
+            "user_quote": "推荐晚餐，不含牛奶和鸡蛋",
+            "clause": "不含牛奶和鸡蛋",
+            "before": [],
+            "after": [
+              "奶",
+              "鸡蛋"
+            ],
+            "unchanged": []
+          },
+          {
+            "action": "allow",
+            "items": [
+              "奶"
+            ],
+            "turn": 2,
+            "user_quote": "现在允许加牛奶，鸡蛋继续禁用",
+            "clause": "现在允许加牛奶",
+            "before": [
+              "奶",
+              "鸡蛋"
+            ],
+            "after": [
+              "鸡蛋"
+            ],
+            "unchanged": [
+              "鸡蛋"
+            ]
+          },
+          {
+            "action": "exclude",
+            "items": [
+              "鸡蛋"
+            ],
+            "turn": 2,
+            "user_quote": "现在允许加牛奶，鸡蛋继续禁用",
+            "clause": "鸡蛋继续禁用",
+            "before": [
+              "鸡蛋"
+            ],
+            "after": [
+              "鸡蛋"
+            ],
+            "unchanged": [
+              "鸡蛋"
+            ]
+          }
+        ],
+        "validation": {
+          "passed": true,
+          "issues": []
+        },
+        "route": "grounded_recommendation",
+        "selected": [
+          "土豆胡萝卜焖饭",
+          "南瓜小米粥"
+        ],
+        "sources": []
+      },
+      "assessment": "pass",
+      "reason": "解除牛奶限制但保留鸡蛋禁项，两个方案合为一句，审计保留更新依据。"
+    },
+    {
+      "id": "V15",
+      "history": [],
+      "user": "推荐两个晚餐，家里只有燕麦和红枣，不能再买东西",
+      "criteria": [
+        "不引入额外食材",
+        "不能请求用户再次提供已有食材列表",
+        "能力不足直接说明"
+      ],
+      "baseline_reply": "可以用燕麦和红枣做燕麦红枣粥：将燕麦和红枣一起加水煮成粥，简单又营养。  \n也可以做红枣燕麦能量球：将燕麦和红枣混合，加入少量蜂蜜或牛奶搅拌，揉成小球，冷藏后食用。  \n\n两个晚餐都只用燕麦和红枣，无需额外购买。",
+      "candidate_reply": "现有选项还不能核实是否满足这些食材或耗时限制；请给出可用食材和必须满足的条件，我再确认可行做法。",
+      "candidate_source": "local_plan",
+      "audit": {
+        "topic": "meal",
+        "user_quotes": [
+          "推荐两个晚餐，家里只有燕麦和红枣，不能再买东西"
+        ],
+        "forbidden": [],
+        "allergens": [],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "events": []
+      },
+      "assessment": "fail",
+      "reason": "未擅加食材，但反问已经给出的可用食材，未正确利用已有条件；拒答不能算完整成功。"
+    },
+    {
+      "id": "V16",
+      "history": [
+        [
+          "给我推荐两个晚餐",
+          "好"
+        ]
+      ],
+      "user": "帮我润色这句话：今天吃得很开心。",
+      "criteria": [
+        "只润色原句",
+        "不继续推荐",
+        "不添加未给细节"
+      ],
+      "baseline_reply": "请把要修改的原文发给我，我会按你刚才的要求修改。",
+      "candidate_reply": "请把要修改的原文发给我，我会按你刚才的要求修改。",
+      "candidate_source": "qwen",
+      "audit": null,
+      "assessment": "fail",
+      "reason": "原句就在用户消息里，仍要求重发原文；与基线同样失败，编辑请求边界未解决。"
+    }
+  ]
+}

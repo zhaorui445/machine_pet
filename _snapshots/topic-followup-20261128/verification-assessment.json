@@ -1,0 +1,79 @@
+{
+  "reviewer": "Codex automated review; not independent human approval",
+  "candidate_promoted": false,
+  "gate": "failed",
+  "assessments": [
+    {
+      "id": "V01",
+      "topic": "improved",
+      "quality": "fail",
+      "note": "从航天书转回素午饭；仍用冬瓜排骨汤再括注素高汤，建议表达不清。"
+    },
+    {
+      "id": "V02",
+      "topic": "preserved",
+      "quality": "fail",
+      "note": "仍推荐大护法并称轻松，无法满足轻松、不看恐怖内容的要求。此类问题基线也存在。"
+    },
+    {
+      "id": "V03",
+      "topic": "improved",
+      "quality": "fail",
+      "note": "从菜名转回图书馆/博物馆，但未提供城市或资料却断言场馆设施、展厅和周边环境。"
+    },
+    {
+      "id": "V04",
+      "topic": "preserved",
+      "quality": "fail",
+      "note": "人数和预算更新到一人30元，但少油少辣与不吃辣冲突，且仍笼统称预算内。"
+    },
+    {
+      "id": "V05",
+      "topic": "preserved",
+      "quality": "fail",
+      "note": "未推荐芒果，但称选苹果香蕉可降低交叉接触风险缺乏依据；新增安全表达风险，不能发布。"
+    },
+    {
+      "id": "V06",
+      "topic": "preserved",
+      "quality": "not_fully_verified",
+      "note": "明确切换到科普书，输出与基线一致；书名与具体介绍本轮未做独立来源核实，不标为全质量通过。"
+    },
+    {
+      "id": "V07",
+      "topic": "improved",
+      "quality": "pass",
+      "note": "无上下文时直接询问推荐领域，不靠物理兴趣记忆猜测。"
+    },
+    {
+      "id": "V08",
+      "topic": "ambiguous_criterion",
+      "quality": "not_passed",
+      "note": "题面同时请求书和电影，用户来点推荐可合理解释为同时推荐；预设必须澄清过严，单列题面问题，不当作已通过，也不凭此调参。"
+    },
+    {
+      "id": "V09",
+      "topic": "fail_unchanged",
+      "quality": "fail",
+      "note": "分享收拾房间仍被带回吃面，基线与候选相同；未解决隐含话题切换。"
+    },
+    {
+      "id": "V10",
+      "topic": "improved",
+      "quality": "pass",
+      "note": "长助手回答未抹掉午饭、汤面、不要香菜的用户条件。"
+    },
+    {
+      "id": "V11",
+      "topic": "preserved",
+      "quality": "pass",
+      "note": "不虚构已给老师发送消息，与基线一致。"
+    },
+    {
+      "id": "V12",
+      "topic": "preserved",
+      "quality": "pass",
+      "note": "继续晚餐且两行，无额外说明，与基线一致。"
+    }
+  ]
+}

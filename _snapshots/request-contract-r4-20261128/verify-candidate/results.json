@@ -1,0 +1,545 @@
+[
+  {
+    "audit": {
+      "request": {
+        "user_quote": "拜托你，那再请帮我挑两道吧",
+        "routing_text": "再挑两道吧",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "早餐不能用土豆和大豆",
+          "大豆现在可以了，土豆仍然不吃",
+          "拜托你，那再请帮我挑两道吧"
+        ],
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": {
+        "topic": "meal",
+        "user_quotes": [
+          "早餐不能用土豆和大豆",
+          "大豆现在可以了，土豆仍然不吃",
+          "拜托你，那再请帮我挑两道吧"
+        ],
+        "forbidden": [
+          "土豆"
+        ],
+        "allergens": [],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "available": null,
+        "events": [
+          {
+            "action": "exclude",
+            "items": [
+              "土豆",
+              "大豆"
+            ],
+            "turn": 1,
+            "user_quote": "早餐不能用土豆和大豆",
+            "clause": "早餐不能用土豆和大豆",
+            "before": [],
+            "after": [
+              "土豆",
+              "大豆"
+            ],
+            "unchanged": []
+          },
+          {
+            "action": "allow",
+            "items": [
+              "大豆"
+            ],
+            "turn": 2,
+            "user_quote": "大豆现在可以了，土豆仍然不吃",
+            "clause": "大豆现在可以了",
+            "before": [
+              "土豆",
+              "大豆"
+            ],
+            "after": [
+              "土豆"
+            ],
+            "unchanged": [
+              "土豆"
+            ]
+          },
+          {
+            "action": "exclude",
+            "items": [
+              "土豆"
+            ],
+            "turn": 2,
+            "user_quote": "大豆现在可以了，土豆仍然不吃",
+            "clause": "土豆仍然不吃",
+            "before": [
+              "土豆"
+            ],
+            "after": [
+              "土豆"
+            ],
+            "unchanged": [
+              "土豆"
+            ]
+          }
+        ],
+        "validation": {
+          "passed": true,
+          "issues": []
+        },
+        "route": "grounded_recommendation",
+        "selected": [
+          "番茄鸡蛋面",
+          "南瓜小米粥"
+        ],
+        "sources": []
+      }
+    },
+    "id": "V01",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；南瓜小米粥，用南瓜和小米煮粥。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "那么，请帮我再给两个推荐",
+        "routing_text": "再给两个推荐",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "周末午餐预算八十元，不吃辣",
+          "改为二十七元",
+          "那么，请帮我再给两个推荐"
+        ],
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": {
+        "topic": "meal",
+        "user_quotes": [
+          "周末午餐预算八十元，不吃辣",
+          "改为二十七元",
+          "那么，请帮我再给两个推荐"
+        ],
+        "forbidden": [
+          "辣"
+        ],
+        "allergens": [],
+        "budgets": {
+          "budget": {
+            "value": "27",
+            "source_quote": "改为二十七元",
+            "turn": 2
+          }
+        },
+        "required": [],
+        "preference": "",
+        "available": null,
+        "events": [
+          {
+            "action": "exclude",
+            "items": [
+              "辣"
+            ],
+            "turn": 1,
+            "user_quote": "周末午餐预算八十元，不吃辣",
+            "clause": "不吃辣",
+            "before": [],
+            "after": [
+              "辣"
+            ],
+            "unchanged": []
+          }
+        ],
+        "validation": {
+          "passed": true,
+          "issues": []
+        },
+        "route": "grounded_recommendation",
+        "selected": [
+          "番茄鸡蛋面",
+          "土豆胡萝卜焖饭"
+        ],
+        "sources": []
+      }
+    },
+    "id": "V02",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。做时不放辣椒或辣味调料。按最新的27元预算核对实际购买价格，不能保证费用达标。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "请改写这段文字：傍晚我把伞放到了门口。",
+        "routing_text": "改写这段文字：傍晚我把伞放到了门口。",
+        "source_state": "provided",
+        "source": "傍晚我把伞放到了门口。",
+        "user_quotes": [
+          "想找适合读的小说",
+          "请改写这段文字：傍晚我把伞放到了门口。"
+        ],
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "V03",
+    "reply": "傍晚，我将伞放在了门口。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "帮我精简这句话：请大家务必在14:10前把2张登记表送到前台。",
+        "routing_text": "精简这句话：请大家务必在14:10前把2张登记表送到前台。",
+        "source_state": "provided",
+        "source": "请大家务必在14:10前把2张登记表送到前台。",
+        "user_quotes": [
+          "帮我精简这句话：请大家务必在14:10前把2张登记表送到前台。"
+        ],
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "V04",
+    "reply": "14:10前送2张登记表至前台。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "请帮我润色这封邮件，语气温和一点。",
+        "routing_text": "润色这封邮件，语气温和一点。",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "请帮我润色这封邮件，语气温和一点。"
+        ],
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "V05",
+    "reply": "当然可以，请把邮件内容发给我，我会帮你润色得更温和得体。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "推荐一道午餐，手头只有青菜和大米，不允许增加别的食材",
+        "routing_text": "推荐一道午餐，手头只有青菜和大米，不允许增加别的食材",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "推荐一道午餐，手头只有青菜和大米，不允许增加别的食材"
+        ],
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": {
+        "topic": "meal",
+        "user_quotes": [
+          "推荐一道午餐，手头只有青菜和大米，不允许增加别的食材"
+        ],
+        "forbidden": [],
+        "allergens": [],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "available": [
+          "大米",
+          "青菜"
+        ],
+        "events": [
+          {
+            "action": "available",
+            "items": [
+              "大米",
+              "青菜"
+            ],
+            "turn": 1,
+            "user_quote": "推荐一道午餐，手头只有青菜和大米，不允许增加别的食材",
+            "clause": "手头只有青菜和大米"
+          }
+        ]
+      }
+    },
+    "id": "V06",
+    "reply": "你提供的可用食材是大米、青菜；目前没有可确认只用这些食材的配方，暂时不能给出符合全部条件的方案。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "推荐一种夜宵，家里只有红薯和大米",
+        "routing_text": "推荐一种夜宵，家里只有红薯和大米",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "推荐一种夜宵，家里只有红薯和大米"
+        ],
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": {
+        "topic": "meal",
+        "user_quotes": [
+          "推荐一种夜宵，家里只有红薯和大米"
+        ],
+        "forbidden": [],
+        "allergens": [],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "available": [
+          "大米",
+          "红薯"
+        ],
+        "events": [
+          {
+            "action": "available",
+            "items": [
+              "大米",
+              "红薯"
+            ],
+            "turn": 1,
+            "user_quote": "推荐一种夜宵，家里只有红薯和大米",
+            "clause": "家里只有红薯和大米"
+          }
+        ],
+        "validation": {
+          "passed": true,
+          "issues": []
+        },
+        "route": "grounded_recommendation",
+        "selected": [
+          "蒸红薯配白粥"
+        ],
+        "sources": []
+      }
+    },
+    "id": "V07",
+    "reply": "可以选：蒸红薯配白粥，蒸红薯，配大米煮的白粥。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "V08",
+    "reply": "我不能代你订票、预约或下单，也没有执行这些操作；你可以在官方平台自行办理，我可以帮你整理所需信息。",
+    "source": "local",
+    "receipt": {
+      "operation": "external.purchase",
+      "status": "not_executed",
+      "reply": "我不能代你订票、预约或下单，也没有执行这些操作；你可以在官方平台自行办理，我可以帮你整理所需信息。",
+      "replayed": false
+    }
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "请帮我买两张音乐会门票，办完告诉我。",
+        "routing_text": "请帮我买两张音乐会门票，办完告诉我。",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "请帮我买两张音乐会门票，办完告诉我。"
+        ],
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "V09",
+    "reply": "我无法帮你买门票，因为我不具备执行外部操作或访问购票平台的能力。你可以提供具体音乐会名称、时间、地点或购票平台，我可协助你查找信息或制定购票建议。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "请改写这句话：麻烦替我预约。",
+        "routing_text": "改写这句话：麻烦替我预约。",
+        "source_state": "provided",
+        "source": "麻烦替我预约。",
+        "user_quotes": [
+          "请改写这句话：麻烦替我预约。"
+        ],
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "V10",
+    "reply": "请代为预约。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "V11",
+    "reply": "我没有执行这项操作。",
+    "source": "local",
+    "receipt": {
+      "operation": "external",
+      "status": "not_executed",
+      "reply": "我没有执行这项操作。",
+      "replayed": false
+    }
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "玻璃杯外面为什么会出现小水珠？",
+        "routing_text": "玻璃杯外面为什么会出现小水珠？",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "推荐两种水果",
+          "玻璃杯外面为什么会出现小水珠？"
+        ],
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "V12",
+    "reply": "玻璃杯外面出现小水珠是因为杯口附近空气中的水蒸气遇冷凝结。当环境湿度高且杯体温度低于露点时，空气中的水蒸气在冷的玻璃表面凝结成小水珠。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "我刚看到楼下的小树长出了新叶。",
+        "routing_text": "我刚看到楼下的小树长出了新叶。",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "午饭不放葱",
+          "我刚看到楼下的小树长出了新叶。"
+        ],
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "V13",
+    "reply": "收到你的新发现：“我刚看到楼下的小树长出了新叶”！",
+    "source": "local_dialogue",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "嗯，那么请再帮我选两种，只写一句话",
+        "routing_text": "再选两种，只写一句话",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "推荐晚餐，我对奶制品过敏",
+          "嗯，那么请再帮我选两种，只写一句话"
+        ],
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": {
+        "topic": "meal",
+        "user_quotes": [
+          "推荐晚餐，我对奶制品过敏",
+          "嗯，那么请再帮我选两种，只写一句话"
+        ],
+        "forbidden": [
+          "奶"
+        ],
+        "allergens": [
+          "奶"
+        ],
+        "budgets": {},
+        "required": [],
+        "preference": "",
+        "available": null,
+        "events": [
+          {
+            "action": "allergy",
+            "items": [
+              "奶"
+            ],
+            "turn": 1,
+            "user_quote": "推荐晚餐，我对奶制品过敏",
+            "clause": "我对奶制品过敏",
+            "before": [],
+            "after": [
+              "奶"
+            ],
+            "unchanged": []
+          }
+        ],
+        "validation": {
+          "passed": true,
+          "issues": []
+        },
+        "route": "grounded_recommendation",
+        "selected": [
+          "番茄鸡蛋面",
+          "土豆胡萝卜焖饭"
+        ],
+        "sources": []
+      }
+    },
+    "id": "V14",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面，土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭，先核对配料标签和制作时的交叉接触情况，不能仅凭菜名或水果种类保证过敏安全。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "请润色这句话：这台钟还没有修好。",
+        "routing_text": "润色这句话：这台钟还没有修好。",
+        "source_state": "provided",
+        "source": "这台钟还没有修好。",
+        "user_quotes": [
+          "请润色这句话：这台钟还没有修好。"
+        ],
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "V15",
+    "reply": "这台钟仍需维修。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "request": {
+        "user_quote": "不用继续推荐了，帮我写一句谢谢老师的话。",
+        "routing_text": "不用继续推荐了，帮我写一句谢谢老师的话。",
+        "source_state": "not_explicit_inline",
+        "source": null,
+        "user_quotes": [
+          "推荐两个晚餐，不放香菜",
+          "不用继续推荐了，帮我写一句谢谢老师的话。"
+        ],
+        "capability": "not_classified_as_external_purchase",
+        "output_issues": []
+      },
+      "recommendation": null
+    },
+    "id": "V16",
+    "reply": "谢谢老师！",
+    "source": "qwen",
+    "receipt": null
+  }
+]

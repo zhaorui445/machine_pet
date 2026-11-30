@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="pet-token" content="__PET_TOKEN__">
+  <title>小满 · 桌面表情</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="/companion.css">
+  <script src="/companion.js" defer></script>
+</head>
+<body>
+  <header><a href="/?desktop=1">小满</a><span id="connection" role="status">正在连接</span><button id="fullscreen" type="button">全屏</button></header>
+  <main>
+    <div class="screen" id="screen" data-expression="idle" role="img" aria-label="小满待机表情">
+      <div class="face"><div class="eyes"><span class="eye"></span><span class="eye"></span></div><div class="mouth"></div></div>
+      <span class="cheek left"></span><span class="cheek right"></span>
+    </div>
+    <p id="expression" aria-live="polite">等你说话</p>
+    <p class="hint">在聊天窗口说话，表情会跟随变化。</p>
+    <div class="buttons" role="group" aria-label="模拟实体按钮">
+      <button type="button" data-button="touch">摸摸头</button>
+      <button type="button" data-button="rest">休息</button>
+      <button type="button" data-button="wake">唤醒</button>
+    </div>
+    <p id="feedback" role="status">电脑端模拟 · 设备待连接</p>
+  </main>
+</body>
+</html>

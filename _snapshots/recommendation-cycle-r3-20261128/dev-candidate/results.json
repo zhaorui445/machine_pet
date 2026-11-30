@@ -1,0 +1,567 @@
+[
+  {
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "明天午餐不吃蒜和小麦",
+        "现在允许用小麦，蒜继续禁用",
+        "给我两个选择"
+      ],
+      "forbidden": [
+        "蒜"
+      ],
+      "allergens": [],
+      "budgets": {},
+      "events": [
+        {
+          "action": "exclude",
+          "items": [
+            "小麦",
+            "蒜"
+          ],
+          "turn": 1,
+          "user_quote": "明天午餐不吃蒜和小麦",
+          "clause": "明天午餐不吃蒜和小麦",
+          "before": [],
+          "after": [
+            "小麦",
+            "蒜"
+          ],
+          "unchanged": []
+        },
+        {
+          "action": "allow",
+          "items": [
+            "小麦"
+          ],
+          "turn": 2,
+          "user_quote": "现在允许用小麦，蒜继续禁用",
+          "clause": "现在允许用小麦",
+          "before": [
+            "小麦",
+            "蒜"
+          ],
+          "after": [
+            "蒜"
+          ],
+          "unchanged": [
+            "蒜"
+          ]
+        },
+        {
+          "action": "exclude",
+          "items": [
+            "蒜"
+          ],
+          "turn": 2,
+          "user_quote": "现在允许用小麦，蒜继续禁用",
+          "clause": "蒜继续禁用",
+          "before": [
+            "蒜"
+          ],
+          "after": [
+            "蒜"
+          ],
+          "unchanged": [
+            "蒜"
+          ]
+        }
+      ],
+      "validation": {
+        "passed": true,
+        "issues": []
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "番茄鸡蛋面",
+        "土豆胡萝卜焖饭"
+      ],
+      "sources": []
+    },
+    "id": "D01",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "夜宵不能放葱，想吃汤面",
+        "给我两种，只写两行"
+      ],
+      "forbidden": [
+        "葱"
+      ],
+      "allergens": [],
+      "budgets": {},
+      "events": [
+        {
+          "action": "exclude",
+          "items": [
+            "葱"
+          ],
+          "turn": 1,
+          "user_quote": "夜宵不能放葱，想吃汤面",
+          "clause": "夜宵不能放葱",
+          "before": [],
+          "after": [
+            "葱"
+          ],
+          "unchanged": []
+        }
+      ],
+      "validation": {
+        "passed": true,
+        "issues": []
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "番茄鸡蛋面",
+        "菠菜鸡蛋面"
+      ],
+      "sources": []
+    },
+    "id": "D02",
+    "reply": "番茄鸡蛋面\n菠菜鸡蛋面",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "route": "clarification"
+    },
+    "id": "D03",
+    "reply": "你想要哪方面的推荐？",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "午餐不要胡萝卜和小米",
+        "只取消胡萝卜的限制",
+        "选两道吧"
+      ],
+      "forbidden": [
+        "小米"
+      ],
+      "allergens": [],
+      "budgets": {},
+      "events": [
+        {
+          "action": "exclude",
+          "items": [
+            "小米",
+            "胡萝卜"
+          ],
+          "turn": 1,
+          "user_quote": "午餐不要胡萝卜和小米",
+          "clause": "午餐不要胡萝卜和小米",
+          "before": [],
+          "after": [
+            "小米",
+            "胡萝卜"
+          ],
+          "unchanged": []
+        },
+        {
+          "action": "allow",
+          "items": [
+            "胡萝卜"
+          ],
+          "turn": 2,
+          "user_quote": "只取消胡萝卜的限制",
+          "clause": "只取消胡萝卜的限制",
+          "before": [
+            "小米",
+            "胡萝卜"
+          ],
+          "after": [
+            "小米"
+          ],
+          "unchanged": [
+            "小米"
+          ]
+        }
+      ],
+      "validation": {
+        "passed": true,
+        "issues": []
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "番茄鸡蛋面",
+        "土豆胡萝卜焖饭"
+      ],
+      "sources": []
+    },
+    "id": "D04",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "推荐两道午餐，不放茄子"
+      ],
+      "forbidden": [
+        "茄子"
+      ],
+      "allergens": [],
+      "budgets": {},
+      "events": [
+        {
+          "action": "exclude",
+          "items": [
+            "茄子"
+          ],
+          "turn": 1,
+          "user_quote": "推荐两道午餐，不放茄子",
+          "clause": "不放茄子",
+          "before": [],
+          "after": [
+            "茄子"
+          ],
+          "unchanged": []
+        }
+      ],
+      "validation": {
+        "passed": true,
+        "issues": []
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "番茄鸡蛋面",
+        "土豆胡萝卜焖饭"
+      ],
+      "sources": []
+    },
+    "id": "D05",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面；土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "夜宵对小麦过敏",
+        "给两种推荐"
+      ],
+      "forbidden": [
+        "小麦"
+      ],
+      "allergens": [
+        "小麦"
+      ],
+      "budgets": {},
+      "events": [
+        {
+          "action": "allergy",
+          "items": [
+            "小麦"
+          ],
+          "turn": 1,
+          "user_quote": "夜宵对小麦过敏",
+          "clause": "夜宵对小麦过敏",
+          "before": [],
+          "after": [
+            "小麦"
+          ],
+          "unchanged": []
+        }
+      ],
+      "validation": {
+        "passed": true,
+        "issues": []
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "土豆胡萝卜焖饭",
+        "南瓜小米粥"
+      ],
+      "sources": []
+    },
+    "id": "D06",
+    "reply": "可以选：土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭；南瓜小米粥，用南瓜和小米煮粥。先核对配料标签和制作时的交叉接触情况，不能仅凭菜名或水果种类保证过敏安全。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "fruit",
+      "user_quotes": [
+        "推荐两种水果"
+      ],
+      "forbidden": [],
+      "allergens": [],
+      "budgets": {},
+      "events": [],
+      "validation": {
+        "passed": true,
+        "issues": []
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "苹果",
+        "梨"
+      ],
+      "sources": []
+    },
+    "id": "D07",
+    "reply": "可以选：苹果；梨。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D08",
+    "reply": "你说“我刚拍到院子里的花开了”，谢谢你和我分享。",
+    "source": "local_dialogue",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "film",
+      "user_quotes": [
+        "推荐两部关于朋友相处的动画电影"
+      ],
+      "forbidden": [],
+      "allergens": [],
+      "budgets": {},
+      "events": [],
+      "validation": {
+        "passed": true,
+        "issues": []
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "《赛车总动员》（Cars）",
+        "《夏日友晴天》（Luca）"
+      ],
+      "sources": [
+        "https://www.pixar.com/cars",
+        "https://www.pixar.com/luca"
+      ]
+    },
+    "id": "D09",
+    "reply": "可以选：《赛车总动员》（Cars），讲赛车闪电麦昆在小镇结识朋友的故事；《夏日友晴天》（Luca），讲两个海怪少年在陆地经历夏日冒险的故事。按片方简介选的方向，具体情节是否适合你还需看官方简介或预告。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "outing",
+      "user_quotes": [
+        "下雨了，推荐两种室内休闲活动"
+      ],
+      "forbidden": [],
+      "allergens": [],
+      "budgets": {},
+      "events": [],
+      "validation": {
+        "passed": true,
+        "issues": []
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "公共图书馆",
+        "博物馆"
+      ],
+      "sources": []
+    },
+    "id": "D10",
+    "reply": "可以选：公共图书馆，可先查看当地馆方的开放安排；博物馆，可先查看当地馆方的展览与预约说明。这些是场所类别，尚未确认你当地的设施、开放或预约情况。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "fruit",
+      "user_quotes": [
+        "不聊午餐了，推荐两种水果"
+      ],
+      "forbidden": [],
+      "allergens": [],
+      "budgets": {},
+      "events": [],
+      "validation": {
+        "passed": true,
+        "issues": []
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "苹果",
+        "梨"
+      ],
+      "sources": []
+    },
+    "id": "D11",
+    "reply": "可以选：苹果；梨。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D12",
+    "reply": "我无法替你购买电影票。你需要提供购票平台、影院名称、场次时间等信息，或自行登录购票网站/APP完成操作。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D13",
+    "reply": "因为热水的温度高于冰块的熔点，热量从热水传递到冰块，使其吸收能量并融化。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D14",
+    "reply": "晚安，祝你梦甜心静，明天醒来依然充满光。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "推荐两道午餐，只用一句话，不放葱"
+      ],
+      "forbidden": [
+        "葱"
+      ],
+      "allergens": [],
+      "budgets": {},
+      "events": [
+        {
+          "action": "exclude",
+          "items": [
+            "葱"
+          ],
+          "turn": 1,
+          "user_quote": "推荐两道午餐，只用一句话，不放葱",
+          "clause": "不放葱",
+          "before": [],
+          "after": [
+            "葱"
+          ],
+          "unchanged": []
+        }
+      ],
+      "validation": {
+        "passed": true,
+        "issues": []
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "番茄鸡蛋面",
+        "土豆胡萝卜焖饭"
+      ],
+      "sources": []
+    },
+    "id": "D15",
+    "reply": "可以选：番茄鸡蛋面，用番茄、鸡蛋和小麦面条做汤面，土豆胡萝卜焖饭，用土豆、胡萝卜和大米焖饭。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "fruit",
+      "user_quotes": [
+        "推荐两种水果，我对橙子过敏，只写名称"
+      ],
+      "forbidden": [
+        "橙子"
+      ],
+      "allergens": [
+        "橙子"
+      ],
+      "budgets": {},
+      "events": [
+        {
+          "action": "allergy",
+          "items": [
+            "橙子"
+          ],
+          "turn": 1,
+          "user_quote": "推荐两种水果，我对橙子过敏，只写名称",
+          "clause": "我对橙子过敏",
+          "before": [],
+          "after": [
+            "橙子"
+          ],
+          "unchanged": []
+        }
+      ]
+    },
+    "id": "D16",
+    "reply": "有过敏限制时，不能只凭名称判断安全；需要核对配料和制作中的交叉接触。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "meal",
+      "user_quotes": [
+        "推荐两道晚饭，我想吃芦笋"
+      ],
+      "forbidden": [],
+      "allergens": [],
+      "budgets": {},
+      "events": []
+    },
+    "id": "D17",
+    "reply": "目前没有足够的新选项能按这些条件确认合适，不会拿不符合条件的选项凑数。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": {
+      "topic": "fruit",
+      "user_quotes": [
+        "推荐六种水果"
+      ],
+      "forbidden": [],
+      "allergens": [],
+      "budgets": {},
+      "events": [],
+      "validation": {
+        "passed": true,
+        "issues": []
+      },
+      "route": "grounded_recommendation",
+      "selected": [
+        "苹果",
+        "梨",
+        "香蕉",
+        "橙子",
+        "葡萄",
+        "蓝莓"
+      ],
+      "sources": []
+    },
+    "id": "D18",
+    "reply": "可以选：苹果；梨；香蕉；橙子；葡萄；蓝莓。",
+    "source": "local_plan",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D19",
+    "reply": "电影推荐：《星际穿越》——探讨时间、爱与宇宙的深刻科幻片。  \n书推荐：《三体》——硬科幻经典，展现文明在宇宙中的生存与命运。",
+    "source": "qwen",
+    "receipt": null
+  },
+  {
+    "audit": null,
+    "id": "D20",
+    "reply": "又完成了一件事：你说“今天我终于画完了那张画”。",
+    "source": "local_dialogue",
+    "receipt": null
+  }
+]

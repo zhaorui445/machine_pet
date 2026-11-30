@@ -1,0 +1,6 @@
+{
+  "first_attempt": "failed before any generation because seal writing script had syntax error",
+  "candidate_edits_after_case_creation": false,
+  "empty_failed_directories_preserved": true,
+  "seal_created_before_successful_run": true
+}
